@@ -71,9 +71,15 @@ for (const { lang, texts, lexicon, curriculum, verbs, hanzi } of corpora) {
         lang: lang.id,
         voice: lang.tts.voice,
         rate: lang.tts.rate,
+        // How timings map onto words. 'words': one spoken word per written word
+        // (Spanish). 'chars': the voice groups characters its own way, so timings
+        // are mapped by character position instead (Chinese).
+        align: lang.tokenizer === 'segmented' ? 'chars' : 'words',
         texts: texts.map((t) => ({
           id: t.id,
-          body: t.body,
+          // What the voice reads. A segmented text loses its authoring spaces,
+          // which would otherwise be read as pauses between every word.
+          speak: lang.tokenizer === 'segmented' ? t.body.replace(/[^\S\n]+/g, '') : t.body,
           bodyHash: t.bodyHash,
           words: t.tokens.flatMap((x) => (x.k === 'w' ? [x.s] : [])),
           hasAudio: Boolean(t.audio),

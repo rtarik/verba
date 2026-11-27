@@ -211,8 +211,24 @@ Each step is one commit and leaves the site working.
   **A limit to know:** the pinyin check catches readings a character *cannot* have (长 as
   chāng), not the wrong one of two real readings (长城 written zhǎngchéng). That still needs a
   reader's eye, as does the voice's pronunciation (§2.4).
-- [ ] **4. Chinese audio.** Character-position alignment in `tts.py`. Exit: the karaoke highlight
+- [x] **4. Chinese audio.** Character-position alignment in `tts.py`. Exit: the karaoke highlight
   tracks the sample text against the audio clock.
+  *Done.* The manifest now tells `tts.py` how to align (`words` for Spanish, `chars` for Chinese)
+  and gives it the text with the authoring spaces removed, so the voice does not pause between
+  every word. 我叫王明 came back as 42 pieces for 49 words, 23s, with the exact-text check
+  passing.
+  **Checked against the audio itself:** the MP3 was decoded (`afconvert`) and its pauses found
+  by energy. There were 14 pauses for 14 clause-initial words, and every clause start fell
+  within 84 ms of where the speech resumed. Every timing comes about 70 ms *early*, and the
+  Spanish audio shows the same lead at its sentence starts, so it comes from Microsoft's reported
+  offsets rather than the alignment. For a highlight, slightly early is the better side to err on.
+  **Draft courses now open on the dev server** (`isOpen()` in `content.ts`), shown as "draft, dev
+  only" in the switch. The production build compiles the check to `status === 'live'`, so the
+  published site still lists Chinese as coming soon. The MP3 and the draft texts are deployed,
+  though nothing links to them.
+  On the dev server, playing the text and sampling the highlight 14 times showed the word whose
+  time span contained the audio clock every time. The page itself is still the Spanish reader
+  (Latin reading font, no pinyin), which is step 5.
 - [ ] **5. Chinese reader.** Font, pinyin above characters with the three modes, hover card with
   character breakdown, library, grammar and stats per course, Practice hidden for Chinese. Exit:
   the sample text reads end to end on desktop and phone, in light and dark.

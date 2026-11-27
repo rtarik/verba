@@ -44,9 +44,16 @@ export interface GrammarDoc {
 
 /** Every course, planned ones included, in id order. */
 export const languages = languagesJson as Language[]
-export const liveLanguages = languages.filter((l) => l.status === 'live')
 export const DEFAULT_LANG = 'es'
 export const languageById = (id: string) => languages.find((l) => l.id === id)
+
+/**
+ * Whether a course can be opened. Live courses always; draft courses only on
+ * the dev server, so one can be read and played while it is being built
+ * without appearing on the published site.
+ */
+export const isOpen = (l: Language | undefined): l is Language =>
+  l?.status === 'live' || (import.meta.env.DEV && l?.status === 'draft')
 
 type IndexJson = { units: Unit[]; texts: LibraryEntry[] }
 
@@ -154,12 +161,12 @@ function buildCourse(meta: Language): Course {
 
 const courses = new Map<string, Course>()
 
-/** A live course by id. Throws for an unknown or planned course. */
+/** An open course by id (see isOpen). Throws for any other. */
 export function getCourse(lang: string): Course {
   const hit = courses.get(lang)
   if (hit) return hit
   const meta = languageById(lang)
-  if (!meta || meta.status !== 'live') throw new Error(`No live course "${lang}"`)
+  if (!isOpen(meta)) throw new Error(`No open course "${lang}"`)
   const course = buildCourse(meta)
   courses.set(lang, course)
   return course

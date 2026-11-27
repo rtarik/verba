@@ -51,6 +51,54 @@ async def synth(body: str, voice: str, rate: str):
     return bytes(audio), events
 
 
+def is_han(c: str) -> bool:
+    """Han characters and 〇 — the same set the TypeScript tokenizer calls words."""
+    o = ord(c)
+    return c == "〇" or 0x4E00 <= o <= 0x9FFF or 0x3400 <= o <= 0x4DBF or 0x20000 <= o <= 0x3134F or 0xF900 <= o <= 0xFAFF
+
+
+def align_by_chars(words: list[str], events: list[dict]) -> tuple[list[float] | None, str]:
+    """Word start times for a text the voice segments its own way (Chinese).
+
+    The voice reports pieces like "我是中国人" or "小 | 张都" that need not
+    match the written words, and can even straddle a boundary between two of
+    them. So both sides are reduced to characters: each character gets a time,
+    spread evenly across the piece that contains it, and each written word
+    starts when its first character does.
+
+    The safety net is as strict as the Spanish word count: the characters the
+    voice reports, joined, must equal the text's characters exactly, or no
+    timings are produced at all.
+    """
+    char_times: list[float] = []
+    spoken = []
+    for e in events:
+        piece = [c for c in e["text"] if is_han(c)]
+        for k, c in enumerate(piece):
+            char_times.append(e["start"] + e["dur"] * k / len(piece))
+            spoken.append(c)
+    written = [c for w in words for c in w]
+    if spoken != written:
+        return None, report_char_drift(written, spoken)
+
+    starts, at = [], 0
+    for w in words:
+        starts.append(round(char_times[at], 3))
+        at += len(w)
+    return starts, ""
+
+
+def report_char_drift(written: list[str], spoken: list[str]) -> str:
+    """Show where the spoken characters stopped matching the written ones."""
+    i = next((k for k in range(max(len(written), len(spoken)))
+              if k >= len(written) or k >= len(spoken) or written[k] != spoken[k]), 0)
+    lo = max(0, i - 6)
+    return (f"{len(spoken)} spoken characters for {len(written)} written.\n"
+            f"    written: …{''.join(written[lo:i + 6])}…\n"
+            f"    spoken:  …{''.join(spoken[lo:i + 6])}…\n"
+            f"    first difference at character {i}. Most often a digit or a Latin letter, which the checker refuses.")
+
+
 def report_drift(text_id: str, words: list[str], events: list[dict]) -> str:
     """Explain exactly where the spoken sequence stopped matching the written one."""
     lines = [
@@ -111,6 +159,7 @@ async def run_course(manifest: dict, args) -> tuple[int, list[str], int, bool]:
     lang = manifest["lang"]
     voice = args.voice or manifest["voice"]
     rate = args.rate or manifest["rate"]
+    align = manifest.get("align", "words")
     texts = manifest["texts"]
     if args.only:
         texts = [t for t in texts if t["id"] == args.only]
@@ -134,14 +183,20 @@ async def run_course(manifest: dict, args) -> tuple[int, list[str], int, bool]:
                 continue
 
         print(f"  synthesizing {tid} ({len(words)} words) ...", flush=True)
-        audio, events = await synth(entry["body"], voice, rate)
+        audio, events = await synth(entry["speak"], voice, rate)
 
-        if len(events) != len(words):
-            failures.append(report_drift(tid, words, events))
-            continue
+        if align == "chars":
+            starts, problem = align_by_chars(words, events)
+            if starts is None:
+                failures.append(f"{tid}: {problem}")
+                continue
+        else:
+            if len(events) != len(words):
+                failures.append(report_drift(tid, words, events))
+                continue
+            starts = [round(e["start"], 3) for e in events]
 
         mp3.write_bytes(audio)
-        starts = [round(e["start"], 3) for e in events]
         last = events[-1]
         sidecar.write_text(json.dumps({
             "id": tid,
@@ -152,7 +207,7 @@ async def run_course(manifest: dict, args) -> tuple[int, list[str], int, bool]:
             "bodyHash": entry["bodyHash"],
         }, indent=2, ensure_ascii=False))
         made += 1
-        print(f"    -> {mp3.relative_to(ROOT)}  {len(audio)/1024:.0f} KB  {starts[-1]:.1f}s")
+        print(f"    -> {mp3.relative_to(ROOT)}  {len(audio)/1024:.0f} KB  {starts[-1]:.1f}s  ({len(events)} pieces for {len(words)} words)")
 
     return made, failures, skipped, bool(texts)
 

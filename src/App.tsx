@@ -6,7 +6,7 @@ import Grammar from './routes/Grammar'
 import Practice from './routes/Practice'
 import Stats from './routes/Stats'
 import { ThemeToggle } from './components/ThemeToggle'
-import { DEFAULT_LANG, getCourse, languageById, languages } from './lib/content'
+import { DEFAULT_LANG, getCourse, isOpen, languageById, languages } from './lib/content'
 import { CourseProvider, useCourse, useCoursePath } from './lib/course'
 import { lastCourse, rememberCourse } from './lib/storage'
 
@@ -22,7 +22,7 @@ export default function App() {
 /** "/" opens the course the reader was last in. */
 function ToLastCourse() {
   const last = lastCourse()
-  const lang = last && languageById(last)?.status === 'live' ? last : DEFAULT_LANG
+  const lang = last && isOpen(languageById(last)) ? last : DEFAULT_LANG
   return <Navigate to={`/${lang}`} replace />
 }
 
@@ -30,17 +30,17 @@ function CourseLayout() {
   const { lang = '' } = useParams()
   const location = useLocation()
   const meta = languageById(lang)
-  const live = meta?.status === 'live'
+  const open = isOpen(meta)
 
   useEffect(() => {
-    if (live) rememberCourse(lang)
-  }, [lang, live])
+    if (open) rememberCourse(lang)
+  }, [lang, open])
 
   // Links from before there were two courses (#/read/<id>, #/grammar, ...)
   // have no course prefix. They were all Spanish.
   if (!meta) return <Navigate to={`/${DEFAULT_LANG}${location.pathname}${location.search}`} replace />
-  // A planned course has no content yet; the switch lists it as coming soon.
-  if (!live) return <Navigate to={`/${DEFAULT_LANG}`} replace />
+  // A planned or draft course is not open yet; the switch lists it as coming soon.
+  if (!open) return <Navigate to={`/${DEFAULT_LANG}`} replace />
 
   return (
     <CourseProvider course={getCourse(lang)}>
@@ -126,8 +126,9 @@ function CourseSwitch() {
         className="absolute inset-0 cursor-pointer opacity-0"
       >
         {languages.map((l) => (
-          <option key={l.id} value={l.id} disabled={l.status !== 'live'}>
-            {l.nativeName} · {l.name}{l.status !== 'live' ? ' (coming soon)' : ''}
+          <option key={l.id} value={l.id} disabled={!isOpen(l)}>
+            {l.nativeName} · {l.name}
+            {!isOpen(l) ? ' (coming soon)' : l.status === 'draft' ? ' (draft, dev only)' : ''}
           </option>
         ))}
       </select>
