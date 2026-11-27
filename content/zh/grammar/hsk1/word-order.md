@@ -52,3 +52,19 @@ The place follows 去, 来 and 回 directly:
 | `我去学校。` | I go to school. |
 | `我回家。` | I go home. |
 | `你今天没来学校。` | You didn't come to school today. |
+
+## 和 + person + 一起: with someone
+
+`我和李月一起去书店。` I go to the bookshop with Li Yue. Like 也 and 都, **一起** goes right
+before the verb.
+
+## Two verbs in a row
+
+Chinese strings verbs together with no "to" or "and" between them. The order is the order of
+events:
+
+| | |
+|---|---|
+| `我来中国学汉语。` | I've come to China to study Chinese (purpose: come, then study). |
+| `我们去买一些吧。` | Let's go and buy some. |
+| `我们坐车去吧。` | Let's go by bus (the way you go comes first: sit-vehicle, go). |

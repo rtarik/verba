@@ -42,3 +42,11 @@ What it can never do is go at the end: ~~我起床六点半~~.
 
 Words like `今天`, `明天`, `晚上` and the days of the week follow the same rule:
 `星期六和星期天我不上课。`, `晚上十点我睡觉。`
+
+## Minutes
+
+| | |
+|---|---|
+| `九点二十（分）` | 9:20 — 分 (minute) can be left off |
+| `七点零五` | 7:05 — a single-digit minute takes 零 |
+| `两点` | two o'clock: 两, not 二, as with things you count |

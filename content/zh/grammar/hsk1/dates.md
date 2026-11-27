@@ -36,7 +36,8 @@ Month, then day, the reverse of British English. In speech the day takes **号**
 | `三月二十号` | 20 March |
 | `今天几月几号？` | What is the date today? |
 
-A year goes first of all, but that comes later.
+A year goes first of all, read digit by digit with **年**: `二〇二六年九月十八号`, 18 September 2026
+("two-zero-two-six year"). In writing, dates usually use numerals: 2026年9月18日.
 
 ## Often no 是
 

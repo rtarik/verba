@@ -1,0 +1,33 @@
+{
+  "id": "hsk1-u5-02-tian-qi-zen-me-yang",
+  "level": "HSK1",
+  "unit": 5,
+  "order": 2,
+  "title": "天气怎么样？",
+  "titleEn": "What’s the weather like?",
+  "blurbEn": "Hot, cold and rain, and asking 怎么样.",
+  "grammarRefs": [
+    "zenme-zenmeyang",
+    "hen-adjectives"
+  ],
+  "body": "今天 天气 怎么样 ？ 早上 有点儿 冷 ， 白天 很 热 。\n\n昨天 下雨 了 ， 我们 都 没 出去 。 今天 没有 雨 ， 天气 真 好 ！\n\n北京 九 月 的 天气 不 冷 也 不 热 ， 我 很 喜欢 。\n\n你 那里 的 天气 怎么样 ？ 今天 下雨 吗 ？",
+  "translationEn": "What’s the weather like today? It’s a bit cold in the morning and hot in the day.\n\nYesterday it rained and none of us went out. Today there’s no rain, and the weather is lovely!\n\nIn September, Beijing is neither cold nor hot. I really like it.\n\nWhat’s the weather like where you are? Is it raining today?",
+  "newLemmas": [
+    "天气",
+    "怎么样",
+    "早上",
+    "冷",
+    "白天",
+    "热",
+    "下雨",
+    "雨",
+    "真"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "不 冷 也 不 热",
+      "gloss": "neither cold nor hot"
+    }
+  ]
+}

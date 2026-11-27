@@ -1,0 +1,35 @@
+{
+  "id": "hsk1-u5-05-zhe-ge-zi-zen-me-du",
+  "level": "HSK1",
+  "unit": 5,
+  "order": 5,
+  "title": "这个字怎么读？",
+  "titleEn": "How do you read this character?",
+  "blurbEn": "David’s Chinese class: asking how with 怎么.",
+  "grammarRefs": [
+    "zenme-zenmeyang",
+    "reading-chinese-text"
+  ],
+  "body": "大卫 在 学校 学习 汉语 。 今天 第一 节 课 ， 老师 问 大卫 ： “ 这 个 字 怎么 读 ？ ”\n\n大卫 不 知道 。 李月 说 ： “ 这 个 字 读 ‘ 好 ’ ， 是 ‘ 很 好 ’ 的 ‘ 好 ’ 。 ” 老师 说 ： “ 对 ！ ”\n\n下课 了 。 大卫 说 ： “ 汉语 很 好玩儿 ， 但是 汉字 太 多 了 ！ ”",
+  "translationEn": "David studies Chinese at school. In the first class today, the teacher asks him: \"How do you read this character?\"\n\nDavid doesn’t know. Li Yue says: \"It’s read hǎo, the hǎo in hěn hǎo.\" The teacher says: \"Right!\"\n\nClass is over. David says: \"Chinese is fun, but there are far too many characters!\"",
+  "newLemmas": [
+    "学习",
+    "汉语",
+    "第一",
+    "怎么",
+    "读",
+    "知道",
+    "对",
+    "下课",
+    "好玩儿",
+    "字"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "怎么 读",
+      "gloss": "how is it read?",
+      "note": "怎么 + verb asks for the way to do it."
+    }
+  ]
+}

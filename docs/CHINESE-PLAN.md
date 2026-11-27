@@ -62,7 +62,7 @@ texts grow longer so the share of new words in a text stays at about 5%.
 | Level | Units | Texts | New words per text | Text length (characters) | New characters per text |
 |---|---|---|---|---|---|
 | HSK 1 | 5 | 30 | ~10 (the first texts fewer) | 50–100 | ≤ 8 |
-| HSK 2 | 4 | 24 | ~12, including the rest of HSK 1 | 100–180 | ≤ 6 |
+| HSK 2 | 4 | 24 | ~12, including the rest of HSK 1 | 90–180 | ≤ 8 |
 | HSK 3 | 6 | 36 | ~14 | 180–320 | ≤ 8 |
 | HSK 4 | 8 | 48 | ~21 | 320–550 | ≤ 10 |
 | HSK 5 | 10 | 60 | ~27 | 550–850 | ≤ 8 |
@@ -71,8 +71,9 @@ texts grow longer so the share of new words in a text stays at about 5%.
 **43 units, 258 texts, about 5,400 words and 1,940 characters.** That is all of HSK 1–6. HSK
 7–9 (5,600 more words) is out of scope.
 
-Budgets are per course in `language.json` today. They become **per level**, as in the table,
-when HSK 2 is written.
+The limits are set per level in `language.json` (`budget.byLevel`): new words per text at most
+14 / 16 / 18 / 26 / 32 / 36, new characters at most 8 (10 at HSK 4), and the length ranges above.
+The content check warns on any text outside them.
 
 ### Where HSK 1 stands
 
@@ -339,8 +340,22 @@ Each step is one commit and leaves the site working.
   compiler now rejects a lexicon level the course does not have. Our pinyin matched the
   official pinyin on every listed word but one (学生 is xuéshēng, not xuésheng). `npm run
   content:hsk` reports coverage per level, and lists what is missing at a level.
-- [ ] 9. Unit 5 (finishes HSK 1: most of the 151 missing words), per-level budgets, the
-  curriculum outline redrawn for 43 units, then the **HSK 1 audit** against the official grammar list
+- [x] 9. Unit 5, per-level budgets, the 43-unit outline, and the **HSK 1 audit** against the
+  official grammar list.
+  *Done.* Unit 5 (我们一起去吧) adds 6 texts and 59 words, chosen by what they cost in new
+  characters. HSK 1 now covers **205 of the 300** official words. The other 95 need 26 more new
+  characters (时候 知道 衣服 穿 找 飞机 …) and go into the HSK 2 units, as planned. Every text is
+  within its level's limits, and the Chinese course builds with no warnings. New words now take
+  their level straight from the official list, so levels are no longer guessed.
+  The outline in `curriculum.json` has all 43 units, drawn from the official grammar points of
+  each level. Levels HSK 5 and 6 are added, so the library shows the whole route.
+  **Official grammar audit (70 HSK 1 points):** most were covered. Eleven small gaps were
+  filled in existing pages: A不A questions (想不想, 有没有), 零 and 千, minutes and 两点, years,
+  ordinals with 第, 非常 beside 很/真/太, 不要, 呢 for an action in progress, 和…一起, two
+  verbs in a row (来中国学汉语), verb + 一下, and the word parts 小- 第- -们 -边. Three new pages
+  came with Unit 5: 吧/可以/请, 怎么/怎么样, 正在. One point waits on purpose: separable verbs
+  (睡觉, 上课) are listed at HSK 1, but no text splits one yet, and Unit 15 covers them.
+  The official grammar list is kept at `content/zh/reference/hsk-2025-grammar.csv`.
 - [ ] 10. HSK 2 (4 units), then **audit**
 - [ ] 11. HSK 3 (6 units), then **audit**
 - [ ] 12. HSK 4 (8 units), then **audit**

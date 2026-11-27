@@ -1,0 +1,38 @@
+{
+  "id": "hsk1-u5-01-wo-men-yi-qi-qu-ba",
+  "level": "HSK1",
+  "unit": 5,
+  "order": 1,
+  "title": "我们一起去吧",
+  "titleEn": "Let’s go together",
+  "blurbEn": "A Saturday plan: suggesting with 吧, agreeing with 可以.",
+  "grammarRefs": [
+    "ba-keyi",
+    "zhe-na"
+  ],
+  "body": "星期六 上午 ， 李月 给 我 打 电话 。 “ 你 今天 有 时间 吗 ？ 我们 一起 去 书店 吧 ！ ”\n\n“ 好 啊 ！ 几 点 去 ？ ” “ 十 点 ， 可以 吗 ？ ” “ 可以 ！ ”\n\n那个 书店 有点儿 远 ， 我们 坐 车 去 吧 。 那里 的 书 很 多 ， 也 很 便宜 。",
+  "translationEn": "On Saturday morning, Li Yue calls me. \"Do you have time today? Let’s go to the bookshop together!\"\n\n\"Sure! What time?\" \"Ten o’clock, is that OK?\" \"Fine!\"\n\nThat bookshop is a bit far; let’s take the bus. It has lots of books, and they’re cheap.",
+  "newLemmas": [
+    "上午",
+    "时间",
+    "一起",
+    "书店",
+    "吧",
+    "可以",
+    "那个",
+    "有点儿",
+    "远",
+    "坐",
+    "车",
+    "那里",
+    "便宜"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "坐 车 去",
+      "gloss": "go by bus",
+      "note": "How you go comes before 去: \"sit vehicle go\"."
+    }
+  ]
+}

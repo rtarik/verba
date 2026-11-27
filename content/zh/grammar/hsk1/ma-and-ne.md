@@ -21,6 +21,18 @@ Take any statement and put **吗 ma** at the end:
 
 Answer with the verb or adjective: `是` / `不是`, `有` / (没有, coming later), `大` / `不大`.
 
+## Yes-or-no in one: 想不想, 有没有
+
+Instead of 吗, say the verb twice, with 不 between: the listener picks one half.
+
+| | |
+|---|---|
+| `你想不想学中文？` | Do you want to learn Chinese (or not)? |
+| `你有没有猫？` | Do you have a cat? (有 takes 没) |
+| `北京大不大？` | Is Beijing big? |
+
+It means the same as the 吗 question, a little more direct. Never both: ~~你想不想去吗？~~
+
 ## Bouncing a question back: 呢
 
 **呢 ne** after a noun asks the same question again about it:

@@ -1429,5 +1429,450 @@
     "pos": "verb",
     "py": "chū qù",
     "level": "HSK2"
+  },
+  "上午": {
+    "lemma": "上午",
+    "gloss": "morning (before noon)",
+    "pos": "noun",
+    "py": "shàng wǔ",
+    "level": "HSK1"
+  },
+  "时间": {
+    "lemma": "时间",
+    "gloss": "time",
+    "pos": "noun",
+    "py": "shí jiān",
+    "level": "HSK1",
+    "note": "你有时间吗？ Do you have time?"
+  },
+  "一起": {
+    "lemma": "一起",
+    "gloss": "together",
+    "pos": "adverb",
+    "py": "yī qǐ",
+    "level": "HSK2",
+    "note": "Before the verb, like 也 and 都: 我们一起去."
+  },
+  "书店": {
+    "lemma": "书店",
+    "gloss": "bookshop",
+    "pos": "noun",
+    "py": "shū diàn",
+    "level": "HSK1"
+  },
+  "吧": {
+    "lemma": "吧",
+    "gloss": "(suggests: let’s …; or checks: … right?)",
+    "pos": "particle",
+    "py": "ba",
+    "level": "HSK1",
+    "note": "At the end of a suggestion: 我们去吧, let’s go."
+  },
+  "可以": {
+    "lemma": "可以",
+    "gloss": "can, may; OK",
+    "pos": "verb",
+    "py": "kě yǐ",
+    "level": "HSK1",
+    "note": "Permission or agreement: 可以吗？ Is that OK? — 可以。 Sure."
+  },
+  "那个": {
+    "lemma": "那个",
+    "gloss": "that (one)",
+    "pos": "pronoun",
+    "py": "nà ge",
+    "level": "HSK1",
+    "note": "那 + the measure word 个. Often said nèige."
+  },
+  "有点儿": {
+    "lemma": "有点儿",
+    "gloss": "a bit (too)",
+    "pos": "adverb",
+    "py": "yǒu diǎnr",
+    "level": "HSK1",
+    "note": "Before an adjective, usually something unwelcome: 有点儿远, a bit far."
+  },
+  "远": {
+    "lemma": "远",
+    "gloss": "far",
+    "pos": "adjective",
+    "py": "yuǎn",
+    "level": "HSK2"
+  },
+  "坐": {
+    "lemma": "坐",
+    "gloss": "to sit; to go by (bus, train)",
+    "pos": "verb",
+    "py": "zuò",
+    "level": "HSK1",
+    "note": "坐车, to go by car or bus: you sit in it."
+  },
+  "车": {
+    "lemma": "车",
+    "gloss": "car; bus; vehicle",
+    "pos": "noun",
+    "py": "chē",
+    "level": "HSK1"
+  },
+  "那里": {
+    "lemma": "那里",
+    "gloss": "there",
+    "pos": "pronoun",
+    "py": "nà lǐ",
+    "level": "HSK1",
+    "note": "Also 那儿 nàr."
+  },
+  "便宜": {
+    "lemma": "便宜",
+    "gloss": "cheap",
+    "pos": "adjective",
+    "py": "pián yi",
+    "level": "HSK1",
+    "note": "便 is read pián only in this word."
+  },
+  "天气": {
+    "lemma": "天气",
+    "gloss": "weather",
+    "pos": "noun",
+    "py": "tiān qì",
+    "level": "HSK1"
+  },
+  "怎么样": {
+    "lemma": "怎么样",
+    "gloss": "how is it? how about …?",
+    "pos": "pronoun",
+    "py": "zěn me yàng",
+    "level": "HSK1",
+    "note": "Asks for an opinion: 天气怎么样？ What’s the weather like?"
+  },
+  "早上": {
+    "lemma": "早上",
+    "gloss": "early morning",
+    "pos": "noun",
+    "py": "zǎo shang",
+    "level": "HSK1"
+  },
+  "冷": {
+    "lemma": "冷",
+    "gloss": "cold",
+    "pos": "adjective",
+    "py": "lěng",
+    "level": "HSK1"
+  },
+  "白天": {
+    "lemma": "白天",
+    "gloss": "daytime",
+    "pos": "noun",
+    "py": "bái tiān",
+    "level": "HSK1"
+  },
+  "热": {
+    "lemma": "热",
+    "gloss": "hot",
+    "pos": "adjective",
+    "py": "rè",
+    "level": "HSK1"
+  },
+  "下雨": {
+    "lemma": "下雨",
+    "gloss": "to rain",
+    "pos": "verb",
+    "py": "xià yǔ",
+    "level": "HSK1",
+    "note": "Literally \"fall rain\"."
+  },
+  "雨": {
+    "lemma": "雨",
+    "gloss": "rain",
+    "pos": "noun",
+    "py": "yǔ",
+    "level": "HSK1"
+  },
+  "真": {
+    "lemma": "真",
+    "gloss": "really, truly",
+    "pos": "adverb",
+    "py": "zhēn",
+    "level": "HSK1",
+    "note": "Stronger than 很, and exclaiming: 天气真好！"
+  },
+  "正在": {
+    "lemma": "正在",
+    "gloss": "(be) in the middle of doing",
+    "pos": "adverb",
+    "py": "zhèng zài",
+    "level": "HSK1",
+    "note": "Before a verb: 我正在看电视, I’m watching TV right now."
+  },
+  "电视": {
+    "lemma": "电视",
+    "gloss": "television",
+    "pos": "noun",
+    "py": "diàn shì",
+    "level": "HSK1"
+  },
+  "听": {
+    "lemma": "听",
+    "gloss": "to listen (to)",
+    "pos": "verb",
+    "py": "tīng",
+    "level": "HSK1"
+  },
+  "歌": {
+    "lemma": "歌",
+    "gloss": "song",
+    "pos": "noun",
+    "py": "gē",
+    "level": "HSK1"
+  },
+  "休息": {
+    "lemma": "休息",
+    "gloss": "to rest",
+    "pos": "verb",
+    "py": "xiū xi",
+    "level": "HSK1"
+  },
+  "做饭": {
+    "lemma": "做饭",
+    "gloss": "to cook",
+    "pos": "verb",
+    "py": "zuò fàn",
+    "level": "HSK1"
+  },
+  "唱": {
+    "lemma": "唱",
+    "gloss": "to sing",
+    "pos": "verb",
+    "py": "chàng",
+    "level": "HSK1"
+  },
+  "水果": {
+    "lemma": "水果",
+    "gloss": "fruit",
+    "pos": "noun",
+    "py": "shuǐ guǒ",
+    "level": "HSK1"
+  },
+  "一些": {
+    "lemma": "一些",
+    "gloss": "some",
+    "pos": "numeral",
+    "py": "yī xiē",
+    "level": "HSK1",
+    "note": "一 + 些, \"a few\": 买一些水果."
+  },
+  "请问": {
+    "lemma": "请问",
+    "gloss": "excuse me, may I ask",
+    "pos": "verb",
+    "py": "qǐng wèn",
+    "level": "HSK1",
+    "note": "The polite way to start a question to a stranger."
+  },
+  "这些": {
+    "lemma": "这些",
+    "gloss": "these",
+    "pos": "pronoun",
+    "py": "zhè xiē",
+    "level": "HSK1",
+    "note": "这 + 些: no measure word needed."
+  },
+  "元": {
+    "lemma": "元",
+    "gloss": "yuan",
+    "pos": "measure word",
+    "py": "yuán",
+    "level": "HSK1",
+    "note": "The written word for the currency. In speech, 块."
+  },
+  "那些": {
+    "lemma": "那些",
+    "gloss": "those",
+    "pos": "pronoun",
+    "py": "nà xiē",
+    "level": "HSK1"
+  },
+  "一下": {
+    "lemma": "一下",
+    "gloss": "(a quick go at something)",
+    "pos": "numeral",
+    "py": "yī xià",
+    "level": "HSK1",
+    "note": "After a verb, softens it: 我看一下, let me have a look."
+  },
+  "卖": {
+    "lemma": "卖",
+    "gloss": "to sell",
+    "pos": "verb",
+    "py": "mài",
+    "level": "HSK1",
+    "note": "Same sound as 买 (buy) but fourth tone."
+  },
+  "牛奶": {
+    "lemma": "牛奶",
+    "gloss": "milk",
+    "pos": "noun",
+    "py": "niú nǎi",
+    "level": "HSK1",
+    "note": "Cow + milk."
+  },
+  "面包": {
+    "lemma": "面包",
+    "gloss": "bread",
+    "pos": "noun",
+    "py": "miàn bāo",
+    "level": "HSK1"
+  },
+  "学习": {
+    "lemma": "学习",
+    "gloss": "to study",
+    "pos": "verb",
+    "py": "xué xí",
+    "level": "HSK1"
+  },
+  "汉语": {
+    "lemma": "汉语",
+    "gloss": "Chinese (the language)",
+    "pos": "noun",
+    "py": "Hàn yǔ",
+    "level": "HSK1",
+    "note": "The usual name for Chinese as a subject. 中文 is used too, especially for writing."
+  },
+  "第一": {
+    "lemma": "第一",
+    "gloss": "first",
+    "pos": "numeral",
+    "py": "dì yī",
+    "level": "HSK1",
+    "note": "第 + a number makes an ordinal: 第一, 第二. The 一 stays yī.",
+    "sandhi": false
+  },
+  "怎么": {
+    "lemma": "怎么",
+    "gloss": "how",
+    "pos": "pronoun",
+    "py": "zěn me",
+    "level": "HSK1",
+    "note": "Before a verb, asks how: 这个字怎么读？ How is this character read?"
+  },
+  "读": {
+    "lemma": "读",
+    "gloss": "to read (aloud)",
+    "pos": "verb",
+    "py": "dú",
+    "level": "HSK1"
+  },
+  "知道": {
+    "lemma": "知道",
+    "gloss": "to know (a fact)",
+    "pos": "verb",
+    "py": "zhī dào",
+    "level": "HSK1",
+    "note": "For facts. To know a person is 认识."
+  },
+  "对": {
+    "lemma": "对",
+    "gloss": "right, correct",
+    "pos": "adjective",
+    "py": "duì",
+    "level": "HSK1"
+  },
+  "下课": {
+    "lemma": "下课",
+    "gloss": "to finish class",
+    "pos": "verb",
+    "py": "xià kè",
+    "level": "HSK1",
+    "note": "The opposite of 上课."
+  },
+  "好玩儿": {
+    "lemma": "好玩儿",
+    "gloss": "fun",
+    "pos": "adjective",
+    "py": "hǎo wánr",
+    "level": "HSK1"
+  },
+  "请": {
+    "lemma": "请",
+    "gloss": "please",
+    "pos": "verb",
+    "py": "qǐng",
+    "level": "HSK1",
+    "note": "Before a verb, an invitation: 请坐, please sit down."
+  },
+  "您": {
+    "lemma": "您",
+    "gloss": "you (polite)",
+    "pos": "pronoun",
+    "py": "nín",
+    "level": "HSK1",
+    "note": "The respectful form of 你, for older people and strangers."
+  },
+  "不客气": {
+    "lemma": "不客气",
+    "gloss": "you’re welcome",
+    "pos": "phrase",
+    "py": "bù kè qi",
+    "level": "HSK1",
+    "note": "The answer to 谢谢."
+  },
+  "午饭": {
+    "lemma": "午饭",
+    "gloss": "lunch",
+    "pos": "noun",
+    "py": "wǔ fàn",
+    "level": "HSK1"
+  },
+  "米饭": {
+    "lemma": "米饭",
+    "gloss": "cooked rice",
+    "pos": "noun",
+    "py": "mǐ fàn",
+    "level": "HSK1"
+  },
+  "饺子": {
+    "lemma": "饺子",
+    "gloss": "dumpling",
+    "pos": "noun",
+    "py": "jiǎo zi",
+    "level": "HSK1"
+  },
+  "爱": {
+    "lemma": "爱",
+    "gloss": "to love",
+    "pos": "verb",
+    "py": "ài",
+    "level": "HSK1",
+    "note": "爱吃, to love eating something."
+  },
+  "对不起": {
+    "lemma": "对不起",
+    "gloss": "sorry",
+    "pos": "phrase",
+    "py": "duì bu qǐ",
+    "level": "HSK1"
+  },
+  "没关系": {
+    "lemma": "没关系",
+    "gloss": "it doesn’t matter, never mind",
+    "pos": "phrase",
+    "py": "méi guān xi",
+    "level": "HSK1",
+    "note": "The answer to 对不起."
+  },
+  "大家": {
+    "lemma": "大家",
+    "gloss": "everyone",
+    "pos": "pronoun",
+    "py": "dà jiā",
+    "level": "HSK1"
+  },
+  "字": {
+    "lemma": "字",
+    "gloss": "character, written word",
+    "pos": "noun",
+    "py": "zì",
+    "level": "HSK1",
+    "note": "汉字 is a Chinese character; 字 on its own, any character or written word."
   }
 }

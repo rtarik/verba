@@ -34,6 +34,11 @@ No 了 with 没: the 没 already says "didn't happen".
 
 `没有` is the negative of 有, whatever the time: `房间里没有椅子。`
 
+## 不要: don't!
+
+`不要` before a verb tells someone not to do something: `不要喝！` Don't drink it! Compare
+`我不想喝`, I don't want to drink it.
+
 ## Side by side
 
 | | |

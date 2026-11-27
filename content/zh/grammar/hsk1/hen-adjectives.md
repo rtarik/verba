@@ -22,6 +22,16 @@ stress it, or use a stronger word later on.
 
 **Do not add 是.** ~~北京是很大~~ is a classic beginner mistake.
 
+## Stronger and weaker than 很
+
+| | |
+|---|---|
+| `有点儿冷` | a bit cold (and not welcome) |
+| `很冷` | cold — the plain statement |
+| `真冷！` | really cold! — an exclamation, often with 啊: `今天真冷啊！` |
+| `非常冷` | very cold — 非常 is the real "very" |
+| `太冷了！` | too cold! — with 了 at the end |
+
 ## The negative: 不 replaces 很
 
 | | |

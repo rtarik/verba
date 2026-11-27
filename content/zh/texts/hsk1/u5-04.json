@@ -1,0 +1,36 @@
+{
+  "id": "hsk1-u5-04-zhe-xie-shui-guo",
+  "level": "HSK1",
+  "unit": 5,
+  "order": 4,
+  "title": "这些水果多少钱？",
+  "titleEn": "How much is this fruit?",
+  "blurbEn": "Shopping again: 这些 and 那些, and taking a quick look with 一下.",
+  "grammarRefs": [
+    "zhe-na",
+    "prices",
+    "ba-keyi"
+  ],
+  "body": "妈妈 说 ： “ 家 里 没有 水果 了 ， 我们 去 买 一些 吧 。 ”\n\n商店 里 的 水果 很 多 。 妈妈 问 ： “ 请问 ， 这些 苹果 多少 钱 ？ ” 这些 苹果 十 元 ， 那些 八 元 。\n\n妈妈 说 ： “ 我 看 一下 。 我 要 那些 ， 便宜 ！ ”\n\n这 个 商店 也 卖 牛奶 和 面包 ， 我们 也 买 了 。",
+  "translationEn": "Mum says: \"There’s no fruit left at home. Let’s go and buy some.\"\n\nThe shop has lots of fruit. Mum asks: \"Excuse me, how much are these apples?\" These apples are ten yuan, those are eight.\n\nMum says: \"Let me have a look. I’ll take those, they’re cheaper!\"\n\nThe shop sells milk and bread too, so we bought some of that as well.",
+  "newLemmas": [
+    "水果",
+    "一些",
+    "请问",
+    "这些",
+    "元",
+    "那些",
+    "一下",
+    "卖",
+    "牛奶",
+    "面包"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "没有 水果 了",
+      "gloss": "there’s no fruit left",
+      "note": "了 at the end: the situation has changed, the fruit has run out."
+    }
+  ]
+}

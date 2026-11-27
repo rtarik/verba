@@ -15,11 +15,19 @@
     },
     {
       "id": "HSK3",
-      "name": "Intermediate"
+      "name": "Pre-intermediate"
     },
     {
       "id": "HSK4",
+      "name": "Intermediate"
+    },
+    {
+      "id": "HSK5",
       "name": "Upper intermediate"
+    },
+    {
+      "id": "HSK6",
+      "name": "Advanced"
     }
   ],
   "tokenizer": "segmented",
@@ -35,7 +43,57 @@
   ],
   "budget": {
     "words": 14,
-    "chars": 8
+    "chars": 8,
+    "byLevel": {
+      "HSK1": {
+        "words": 14,
+        "chars": 8,
+        "length": [
+          40,
+          100
+        ]
+      },
+      "HSK2": {
+        "words": 16,
+        "chars": 8,
+        "length": [
+          90,
+          180
+        ]
+      },
+      "HSK3": {
+        "words": 18,
+        "chars": 8,
+        "length": [
+          170,
+          320
+        ]
+      },
+      "HSK4": {
+        "words": 26,
+        "chars": 10,
+        "length": [
+          300,
+          550
+        ]
+      },
+      "HSK5": {
+        "words": 32,
+        "chars": 8,
+        "length": [
+          520,
+          850
+        ]
+      },
+      "HSK6": {
+        "words": 36,
+        "chars": 8,
+        "length": [
+          680,
+          1000
+        ]
+      }
+    }
   },
   "tts": {
     "voice": "zh-CN-XiaoxiaoNeural",

@@ -129,6 +129,9 @@ export function compileAll(language: Language, dir = courseDir(language.id)): Co
   for (const u of curriculum.units) {
     if (!ctx.levels.has(u.level)) errors.push(`curriculum.json: unit ${u.unit} has level "${u.level}" — this course's levels are ${levelList}`)
   }
+  for (const l of Object.keys(language.budget.byLevel ?? {})) {
+    if (!ctx.levels.has(l)) errors.push(`language.json: budget.byLevel has "${l}" — this course's levels are ${levelList}`)
+  }
   for (const [word, e] of Object.entries(curated)) {
     if (e.level && !ctx.levels.has(e.level)) errors.push(`lexicon.json: "${word}" has level "${e.level}" — this course's levels are ${levelList}`)
   }
@@ -216,8 +219,9 @@ export function compileAll(language: Language, dir = courseDir(language.id)): Co
     declared.forEach((l) => introduced.add(l))
 
     const isFirst = id === ordered[0]
-    if (!isFirst && src.newLemmas.length > language.budget.words) {
-      warnings.push(`${id}: introduces ${src.newLemmas.length} new lemmas (budget is ${language.budget.words}) — consider splitting`)
+    const budget = { ...language.budget, ...language.budget.byLevel?.[src.level] }
+    if (!isFirst && src.newLemmas.length > budget.words) {
+      warnings.push(`${id}: introduces ${src.newLemmas.length} new lemmas (budget is ${budget.words}) — consider splitting`)
     }
 
     // --- the character budget (pinyin courses) ---------------------------
@@ -231,9 +235,13 @@ export function compileAll(language: Language, dir = courseDir(language.id)): Co
         if (isName(word.pos)) continue
         for (const c of word.s) if (!charsMet.has(c)) fresh.add(c)
       }
-      const budget = language.budget.chars
-      if (!isFirst && budget && fresh.size > budget) {
-        warnings.push(`${id}: introduces ${fresh.size} new characters (budget is ${budget}): ${[...fresh].join('')}`)
+      if (!isFirst && budget.chars && fresh.size > budget.chars) {
+        warnings.push(`${id}: introduces ${fresh.size} new characters (budget is ${budget.chars}): ${[...fresh].join('')}`)
+      }
+      if (budget.length) {
+        const n = text.tokens.reduce((k, t) => k + (t.k === 'w' ? [...t.s].length : 0), 0)
+        const [lo, hi] = budget.length
+        if (n < lo || n > hi) warnings.push(`${id}: ${n} characters long (${src.level} texts run ${lo}–${hi})`)
       }
       fresh.forEach((c) => charsMet.add(c))
     }

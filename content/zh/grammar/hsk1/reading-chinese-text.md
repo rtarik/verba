@@ -16,6 +16,15 @@ can look up, so you can see the boundaries until they become automatic.
 A word may be one character (`我`, `猫`) or several (`中国人`, `星期天`). Many words are built from
 characters you already know: `学` study + `生` born → `学生` student.
 
+Some characters only ever build words:
+
+| | | |
+|---|---|---|
+| `小—` | before a surname, friendly | `小高` young Gao |
+| `第—` | before a number: ordinal | `第一` first |
+| `—们` | after a person: plural | `我们`, `同学们` |
+| `—边` | after a direction: side | `旁边` beside, `这边` this side |
+
 ## Punctuation
 
 Most of it looks familiar, but takes a full character's width:

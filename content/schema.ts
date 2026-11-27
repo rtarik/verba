@@ -54,6 +54,16 @@ export const zLanguage = z.object({
     words: z.number().int().positive(),
     /** New characters a text may introduce. Only for courses with pinyin. */
     chars: z.number().int().positive().optional(),
+    /**
+     * Overrides for one level, by level id: later levels allow more new words
+     * per text. `length` is the expected text length in characters, warned on
+     * when a text falls outside it (pinyin courses).
+     */
+    byLevel: z.record(z.string(), z.object({
+      words: z.number().int().positive().optional(),
+      chars: z.number().int().positive().optional(),
+      length: z.tuple([z.number().int().nonnegative(), z.number().int().positive()]).optional(),
+    })).optional(),
   }),
   tts: z.object({ voice: z.string().min(1), rate: z.string() }),
   features: z.object({

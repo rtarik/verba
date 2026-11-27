@@ -1233,5 +1233,271 @@
       "chū"
     ],
     "gloss": "to go out"
+  },
+  "时": {
+    "py": [
+      "shí"
+    ],
+    "gloss": "time"
+  },
+  "吧": {
+    "py": [
+      "ba",
+      "bā"
+    ],
+    "gloss": "(suggestion particle)"
+  },
+  "可": {
+    "py": [
+      "kě",
+      "kè"
+    ],
+    "gloss": "can, may"
+  },
+  "以": {
+    "py": [
+      "yǐ"
+    ],
+    "gloss": "with; by means of"
+  },
+  "坐": {
+    "py": [
+      "zuò"
+    ],
+    "gloss": "to sit; to travel by"
+  },
+  "远": {
+    "py": [
+      "yuǎn"
+    ],
+    "gloss": "far"
+  },
+  "便": {
+    "py": [
+      "biàn",
+      "pián"
+    ],
+    "gloss": "convenient; cheap (pián)"
+  },
+  "宜": {
+    "py": [
+      "yí"
+    ],
+    "gloss": "suitable"
+  },
+  "气": {
+    "py": [
+      "qì"
+    ],
+    "gloss": "air; breath"
+  },
+  "怎": {
+    "py": [
+      "zěn"
+    ],
+    "gloss": "how"
+  },
+  "样": {
+    "py": [
+      "yàng"
+    ],
+    "gloss": "kind, manner"
+  },
+  "冷": {
+    "py": [
+      "lěng"
+    ],
+    "gloss": "cold"
+  },
+  "热": {
+    "py": [
+      "rè"
+    ],
+    "gloss": "hot"
+  },
+  "雨": {
+    "py": [
+      "yǔ",
+      "yù"
+    ],
+    "gloss": "rain"
+  },
+  "真": {
+    "py": [
+      "zhēn"
+    ],
+    "gloss": "real; really"
+  },
+  "正": {
+    "py": [
+      "zhèng",
+      "zhēng"
+    ],
+    "gloss": "straight; just (now)"
+  },
+  "视": {
+    "py": [
+      "shì"
+    ],
+    "gloss": "to look at"
+  },
+  "听": {
+    "py": [
+      "tīng"
+    ],
+    "gloss": "to listen"
+  },
+  "歌": {
+    "py": [
+      "gē"
+    ],
+    "gloss": "song"
+  },
+  "休": {
+    "py": [
+      "xiū"
+    ],
+    "gloss": "to rest"
+  },
+  "息": {
+    "py": [
+      "xī"
+    ],
+    "gloss": "breath; to rest"
+  },
+  "唱": {
+    "py": [
+      "chàng"
+    ],
+    "gloss": "to sing"
+  },
+  "些": {
+    "py": [
+      "xiē"
+    ],
+    "gloss": "some, a few"
+  },
+  "请": {
+    "py": [
+      "qǐng"
+    ],
+    "gloss": "please; to invite"
+  },
+  "元": {
+    "py": [
+      "yuán"
+    ],
+    "gloss": "yuan; first"
+  },
+  "卖": {
+    "py": [
+      "mài"
+    ],
+    "gloss": "to sell"
+  },
+  "牛": {
+    "py": [
+      "niú"
+    ],
+    "gloss": "cow, ox"
+  },
+  "奶": {
+    "py": [
+      "nǎi"
+    ],
+    "gloss": "milk"
+  },
+  "习": {
+    "py": [
+      "xí"
+    ],
+    "gloss": "to practise"
+  },
+  "语": {
+    "py": [
+      "yǔ",
+      "yù"
+    ],
+    "gloss": "language"
+  },
+  "读": {
+    "py": [
+      "dú",
+      "dòu"
+    ],
+    "gloss": "to read aloud"
+  },
+  "知": {
+    "py": [
+      "zhī"
+    ],
+    "gloss": "to know"
+  },
+  "道": {
+    "py": [
+      "dào"
+    ],
+    "gloss": "road, way; to say"
+  },
+  "对": {
+    "py": [
+      "duì"
+    ],
+    "gloss": "right, correct; towards"
+  },
+  "玩": {
+    "py": [
+      "wán"
+    ],
+    "gloss": "to play"
+  },
+  "第": {
+    "py": [
+      "dì"
+    ],
+    "gloss": "(ordinal prefix)"
+  },
+  "您": {
+    "py": [
+      "nín"
+    ],
+    "gloss": "you (polite)"
+  },
+  "客": {
+    "py": [
+      "kè"
+    ],
+    "gloss": "guest"
+  },
+  "米": {
+    "py": [
+      "mǐ"
+    ],
+    "gloss": "rice; metre"
+  },
+  "饺": {
+    "py": [
+      "jiǎo"
+    ],
+    "gloss": "dumpling"
+  },
+  "爱": {
+    "py": [
+      "ài"
+    ],
+    "gloss": "to love"
+  },
+  "关": {
+    "py": [
+      "guān"
+    ],
+    "gloss": "to close; to concern"
+  },
+  "系": {
+    "py": [
+      "xì",
+      "jì"
+    ],
+    "gloss": "system; to relate"
   }
 }

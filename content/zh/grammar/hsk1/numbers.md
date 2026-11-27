@@ -30,6 +30,20 @@ Say them the way you would read the digits as "tens and ones":
 In the texts, a whole number like 四十五 is one word. You never have to learn it separately: the
 pinyin and meaning come from its parts, and it is never highlighted as new.
 
+## Zero, thousands, and 两 at the front
+
+| | |
+|---|---|
+| `一百零六` | 106 — a gap in the middle is said 零 (zero) |
+| `两百` | 200 — at the start of a hundred or a thousand, two is usually 两 |
+| `一千` | 1,000 |
+| `两千三百五十` | 2,350 |
+
+## First, second: 第
+
+Put **第 dì** before a number: `第一` first, `第二` second, `第六课` lesson six. The 一 in 第一 keeps
+its first tone.
+
 ## 二 or 两?
 
 Both mean two. **二** is for counting and inside numbers (`二十`, `十二`). **两** is for two *of

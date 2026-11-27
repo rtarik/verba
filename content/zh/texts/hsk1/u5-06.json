@@ -1,0 +1,29 @@
+{
+  "id": "hsk1-u5-06-qing-zuo",
+  "level": "HSK1",
+  "unit": 5,
+  "order": 6,
+  "title": "请坐！",
+  "titleEn": "Please, sit down!",
+  "blurbEn": "Lunch at David’s home: please, thank you, sorry, and their answers.",
+  "grammarRefs": [
+    "ba-keyi",
+    "word-order"
+  ],
+  "body": "星期天 ， 我 去 大卫 家 。 大卫 的 妈妈 说 ： “ 你 好 ！ 请 坐 ， 请 喝 茶 。 ” 我 说 ： “ 谢谢 您 ！ ” “ 不客气 。 ”\n\n我们 一起 吃 午饭 。 午饭 有 米饭 、 饺子 和 很 多 菜 。 大卫 的 妈妈 问 ： “ 你 爱 吃 饺子 吗 ？ ” “ 爱 吃 ！ ”\n\n我 说 ： “ 对不起 ， 我 吃 了 太 多 ！ ” 她 说 ： “ 没关系 ！ ” 大家 都 很 高兴 。",
+  "translationEn": "On Sunday I go to David’s home. His mum says: \"Hello! Please sit down, have some tea.\" I say: \"Thank you!\" \"You’re welcome.\"\n\nWe have lunch together: rice, dumplings and lots of dishes. David’s mum asks: \"Do you like dumplings?\" \"I love them!\"\n\nI say: \"Sorry, I’ve eaten far too much!\" She says: \"Never mind!\" Everyone is happy.",
+  "newLemmas": [
+    "请",
+    "您",
+    "不客气",
+    "午饭",
+    "米饭",
+    "饺子",
+    "爱",
+    "对不起",
+    "没关系",
+    "大家"
+  ],
+  "glosses": {},
+  "phrases": []
+}
