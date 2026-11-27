@@ -225,5 +225,279 @@
     "pos": "noun",
     "py": "rén",
     "level": "HSK1"
+  },
+  "这": {
+    "lemma": "这",
+    "gloss": "this",
+    "pos": "pronoun",
+    "py": "zhè",
+    "level": "HSK1",
+    "note": "这是…, \"this is…\", is how you introduce someone."
+  },
+  "她": {
+    "lemma": "她",
+    "gloss": "she, her",
+    "pos": "pronoun",
+    "py": "tā",
+    "level": "HSK1",
+    "note": "Said exactly like 他 (he) and 它 (it): only the writing tells them apart."
+  },
+  "朋友": {
+    "lemma": "朋友",
+    "gloss": "friend",
+    "pos": "noun",
+    "py": "péng you",
+    "level": "HSK1"
+  },
+  "吗": {
+    "lemma": "吗",
+    "gloss": "(turns a statement into a yes/no question)",
+    "pos": "particle",
+    "py": "ma",
+    "level": "HSK1",
+    "note": "Put it at the end of any statement: 你是学生。→ 你是学生吗？"
+  },
+  "美国人": {
+    "lemma": "美国人",
+    "gloss": "American (person)",
+    "pos": "noun",
+    "py": "Měi guó rén",
+    "level": "HSK1",
+    "note": "美国 (America, literally \"beautiful country\") + 人."
+  },
+  "也": {
+    "lemma": "也",
+    "gloss": "also, too",
+    "pos": "adverb",
+    "py": "yě",
+    "level": "HSK1",
+    "note": "Goes before the verb, never at the end: 我也是老师, I am a teacher too."
+  },
+  "高": {
+    "lemma": "高",
+    "gloss": "tall",
+    "pos": "adjective",
+    "py": "gāo",
+    "level": "HSK1"
+  },
+  "好": {
+    "lemma": "好",
+    "gloss": "good; nice",
+    "pos": "adjective",
+    "py": "hǎo",
+    "level": "HSK1",
+    "note": "她人很好: she is a nice person (literally \"she, as a person, is good\")."
+  },
+  "中国": {
+    "lemma": "中国",
+    "gloss": "China",
+    "pos": "noun",
+    "py": "Zhōng guó",
+    "level": "HSK1",
+    "note": "中 (middle) + 国 (country): \"the Middle Kingdom\"."
+  },
+  "爸爸": {
+    "lemma": "爸爸",
+    "gloss": "dad",
+    "pos": "noun",
+    "py": "bà ba",
+    "level": "HSK1"
+  },
+  "和": {
+    "lemma": "和",
+    "gloss": "and",
+    "pos": "conjunction",
+    "py": "hé",
+    "level": "HSK1",
+    "note": "Joins nouns only (爸爸和妈妈), not sentences."
+  },
+  "妈妈": {
+    "lemma": "妈妈",
+    "gloss": "mum",
+    "pos": "noun",
+    "py": "mā ma",
+    "level": "HSK1"
+  },
+  "老师": {
+    "lemma": "老师",
+    "gloss": "teacher",
+    "pos": "noun",
+    "py": "lǎo shī",
+    "level": "HSK1"
+  },
+  "他们": {
+    "lemma": "他们",
+    "gloss": "they, them",
+    "pos": "pronoun",
+    "py": "tā men",
+    "level": "HSK1",
+    "note": "他 (he) + 们, the plural ending for people: 我们 we, 你们 you all."
+  },
+  "都": {
+    "lemma": "都",
+    "gloss": "all, both",
+    "pos": "adverb",
+    "py": "dōu",
+    "level": "HSK1",
+    "note": "Like 也, it goes before the verb: 他们都是老师, they are both teachers."
+  },
+  "学生": {
+    "lemma": "学生",
+    "gloss": "student",
+    "pos": "noun",
+    "py": "xué sheng",
+    "level": "HSK1"
+  },
+  "我们": {
+    "lemma": "我们",
+    "gloss": "we, us",
+    "pos": "pronoun",
+    "py": "wǒ men",
+    "level": "HSK1"
+  },
+  "同学": {
+    "lemma": "同学",
+    "gloss": "classmate",
+    "pos": "noun",
+    "py": "tóng xué",
+    "level": "HSK1",
+    "note": "同 (same) + 学 (study)."
+  },
+  "学校": {
+    "lemma": "学校",
+    "gloss": "school",
+    "pos": "noun",
+    "py": "xué xiào",
+    "level": "HSK1"
+  },
+  "小": {
+    "lemma": "小",
+    "gloss": "small",
+    "pos": "adjective",
+    "py": "xiǎo",
+    "level": "HSK1"
+  },
+  "北京人": {
+    "lemma": "北京人",
+    "gloss": "person from Beijing",
+    "pos": "noun",
+    "py": "Běi jīng rén",
+    "note": "City + 人 works like country + 人: 北京人, a Beijinger."
+  },
+  "他": {
+    "lemma": "他",
+    "gloss": "he, him",
+    "pos": "pronoun",
+    "py": "tā",
+    "level": "HSK1"
+  },
+  "中文": {
+    "lemma": "中文",
+    "gloss": "Chinese (the language)",
+    "pos": "noun",
+    "py": "Zhōng wén",
+    "level": "HSK1"
+  },
+  "英国人": {
+    "lemma": "英国人",
+    "gloss": "British (person)",
+    "pos": "noun",
+    "py": "Yīng guó rén",
+    "level": "HSK1",
+    "note": "英国 (Britain) + 人."
+  },
+  "认识": {
+    "lemma": "认识",
+    "gloss": "to know (a person); to meet",
+    "pos": "verb",
+    "py": "rèn shi",
+    "level": "HSK1"
+  },
+  "高兴": {
+    "lemma": "高兴",
+    "gloss": "glad, happy",
+    "pos": "adjective",
+    "py": "gāo xìng",
+    "level": "HSK1"
+  },
+  "谢谢": {
+    "lemma": "谢谢",
+    "gloss": "thank you",
+    "pos": "verb",
+    "py": "xiè xie",
+    "level": "HSK1"
+  },
+  "太": {
+    "lemma": "太",
+    "gloss": "too; very",
+    "pos": "adverb",
+    "py": "tài",
+    "level": "HSK1",
+    "note": "不太好: not very good. A modest answer to a compliment."
+  },
+  "再见": {
+    "lemma": "再见",
+    "gloss": "goodbye",
+    "pos": "interjection",
+    "py": "zài jiàn",
+    "level": "HSK1",
+    "note": "再 (again) + 见 (see): \"see you again\"."
+  },
+  "那": {
+    "lemma": "那",
+    "gloss": "that",
+    "pos": "pronoun",
+    "py": "nà",
+    "level": "HSK1"
+  },
+  "谁": {
+    "lemma": "谁",
+    "gloss": "who",
+    "pos": "pronoun",
+    "py": "shéi",
+    "level": "HSK1",
+    "note": "Also said shuí. Like 什么, it sits where the answer goes: 那是谁？ — 那是我哥哥。"
+  },
+  "哥哥": {
+    "lemma": "哥哥",
+    "gloss": "older brother",
+    "pos": "noun",
+    "py": "gē ge",
+    "level": "HSK1"
+  },
+  "狗": {
+    "lemma": "狗",
+    "gloss": "dog",
+    "pos": "noun",
+    "py": "gǒu",
+    "level": "HSK1"
+  },
+  "喜欢": {
+    "lemma": "喜欢",
+    "gloss": "to like",
+    "pos": "verb",
+    "py": "xǐ huan",
+    "level": "HSK1"
+  },
+  "李月": {
+    "lemma": "李月",
+    "gloss": "Li Yue",
+    "pos": "name",
+    "py": "Lǐ Yuè",
+    "note": "A name: surname 李 (Li), given name 月 (Yue, \"moon\")."
+  },
+  "大卫": {
+    "lemma": "大卫",
+    "gloss": "David",
+    "pos": "name",
+    "py": "Dà wèi",
+    "note": "Foreign names are spelled with characters chosen for their sound."
+  },
+  "黑黑": {
+    "lemma": "黑黑",
+    "gloss": "Heihei",
+    "pos": "name",
+    "py": "Hēi hēi",
+    "note": "A pet name: \"Blackie\"."
   }
 }

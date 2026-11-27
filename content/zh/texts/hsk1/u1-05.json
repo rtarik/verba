@@ -1,0 +1,36 @@
+{
+  "id": "hsk1-u1-05-ren-shi-ni-hen-gao-xing",
+  "level": "HSK1",
+  "unit": 1,
+  "order": 5,
+  "title": "认识你很高兴",
+  "titleEn": "Nice to meet you",
+  "blurbEn": "A first conversation: Wang Ming meets David, a friend of Li Yue.",
+  "grammarRefs": [
+    "ma-and-ne",
+    "hen-adjectives"
+  ],
+  "body": "王明 ： 你好 ！ 你 是 李月 的 朋友 吗 ？\n\n大卫 ： 是 。 我 叫 大卫 ， 我 是 英国人 。 你 呢 ？\n\n王明 ： 我 叫 王明 ， 是 李月 的 同学 。 认识 你 很 高兴 ！\n\n大卫 ： 认识 你 ， 我 也 很 高兴 。\n\n王明 ： 你 的 中文 很 好 ！\n\n大卫 ： 谢谢 ！ 我 的 中文 不 太 好 。\n\n王明 ： 再见 ！\n\n大卫 ： 再见 ！",
+  "translationEn": "Wang Ming: Hello! Are you Li Yue’s friend?\n\nDavid: Yes. My name is David, I am British. And you?\n\nWang Ming: My name is Wang Ming; I am Li Yue’s classmate. Nice to meet you!\n\nDavid: Nice to meet you too.\n\nWang Ming: Your Chinese is very good!\n\nDavid: Thank you! My Chinese is not that good.\n\nWang Ming: Goodbye!\n\nDavid: Goodbye!",
+  "newLemmas": [
+    "英国人",
+    "认识",
+    "高兴",
+    "谢谢",
+    "太",
+    "再见"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "认识 你 很 高兴",
+      "gloss": "nice to meet you",
+      "note": "Literally \"knowing you, (I am) very glad\". Said once, on meeting."
+    },
+    {
+      "s": "不 太 好",
+      "gloss": "not very good",
+      "note": "The modest answer to a compliment. Praise is usually turned aside rather than accepted."
+    }
+  ]
+}

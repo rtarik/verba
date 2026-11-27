@@ -1,0 +1,36 @@
+{
+  "id": "hsk1-u1-06-na-shi-shei",
+  "level": "HSK1",
+  "unit": 1,
+  "order": 6,
+  "title": "那是谁？",
+  "titleEn": "Who is that?",
+  "blurbEn": "Wang Ming’s brother, his dog, and a cat who is not impressed. Questions with 谁.",
+  "grammarRefs": [
+    "de-possession",
+    "ma-and-ne",
+    "hen-adjectives"
+  ],
+  "body": "那 是 谁 ？ 那 是 我 哥哥 。 我 哥哥 很 高 ， 他 也 是 学生 。\n\n那 是 谁 的 狗 ？ 是 我 哥哥 的 。 它 叫 黑黑 ， 是 一 只 黑 狗 。\n\n我 的 猫 咪咪 很 小 。 咪咪 不 喜欢 黑黑 ， 但是 黑黑 很 喜欢 咪咪 ！\n\n你 有 狗 吗 ？ 你 喜欢 猫 吗 ？",
+  "translationEn": "Who is that? That is my older brother. My brother is tall; he is a student too.\n\nWhose dog is that? It is my brother’s. It is called Heihei; it is a black dog.\n\nMy cat Mimi is small. Mimi does not like Heihei, but Heihei really likes Mimi!\n\nDo you have a dog? Do you like cats?",
+  "newLemmas": [
+    "那",
+    "谁",
+    "哥哥",
+    "狗",
+    "喜欢"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "谁 的 狗",
+      "gloss": "whose dog",
+      "note": "谁 (who) + 的 = whose."
+    },
+    {
+      "s": "是 我 哥哥 的",
+      "gloss": "it is my brother’s",
+      "note": "A 的 at the end stands for the thing already mentioned, the way English says \"my brother’s\"."
+    }
+  ]
+}

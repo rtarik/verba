@@ -227,5 +227,252 @@
       "na"
     ],
     "gloss": "which"
+  },
+  "这": {
+    "py": [
+      "zhè",
+      "zhèi"
+    ],
+    "gloss": "this"
+  },
+  "李": {
+    "py": [
+      "lǐ"
+    ],
+    "gloss": "plum; the surname Li"
+  },
+  "月": {
+    "py": [
+      "yuè"
+    ],
+    "gloss": "moon; month"
+  },
+  "她": {
+    "py": [
+      "tā"
+    ],
+    "gloss": "she, her"
+  },
+  "朋": {
+    "py": [
+      "péng"
+    ],
+    "gloss": "friend"
+  },
+  "友": {
+    "py": [
+      "yǒu"
+    ],
+    "gloss": "friend"
+  },
+  "吗": {
+    "py": [
+      "ma",
+      "mǎ",
+      "má"
+    ],
+    "gloss": "(question particle)"
+  },
+  "美": {
+    "py": [
+      "měi"
+    ],
+    "gloss": "beautiful; America"
+  },
+  "也": {
+    "py": [
+      "yě"
+    ],
+    "gloss": "also, too"
+  },
+  "高": {
+    "py": [
+      "gāo"
+    ],
+    "gloss": "tall, high"
+  },
+  "爸": {
+    "py": [
+      "bà"
+    ],
+    "gloss": "dad"
+  },
+  "妈": {
+    "py": [
+      "mā"
+    ],
+    "gloss": "mum"
+  },
+  "和": {
+    "py": [
+      "hé",
+      "hè",
+      "huó",
+      "huò",
+      "hú"
+    ],
+    "gloss": "and; peaceful"
+  },
+  "老": {
+    "py": [
+      "lǎo"
+    ],
+    "gloss": "old"
+  },
+  "师": {
+    "py": [
+      "shī"
+    ],
+    "gloss": "teacher, master"
+  },
+  "他": {
+    "py": [
+      "tā"
+    ],
+    "gloss": "he, him"
+  },
+  "们": {
+    "py": [
+      "men"
+    ],
+    "gloss": "(plural for people)"
+  },
+  "都": {
+    "py": [
+      "dōu",
+      "dū"
+    ],
+    "gloss": "all, both; capital city (dū)"
+  },
+  "学": {
+    "py": [
+      "xué"
+    ],
+    "gloss": "to study"
+  },
+  "生": {
+    "py": [
+      "shēng"
+    ],
+    "gloss": "to be born; life; raw"
+  },
+  "同": {
+    "py": [
+      "tóng"
+    ],
+    "gloss": "same, together"
+  },
+  "校": {
+    "py": [
+      "xiào",
+      "jiào"
+    ],
+    "gloss": "school"
+  },
+  "文": {
+    "py": [
+      "wén"
+    ],
+    "gloss": "writing; language"
+  },
+  "小": {
+    "py": [
+      "xiǎo"
+    ],
+    "gloss": "small"
+  },
+  "英": {
+    "py": [
+      "yīng"
+    ],
+    "gloss": "hero; England"
+  },
+  "认": {
+    "py": [
+      "rèn"
+    ],
+    "gloss": "to recognise"
+  },
+  "识": {
+    "py": [
+      "shí",
+      "zhì"
+    ],
+    "gloss": "to know"
+  },
+  "兴": {
+    "py": [
+      "xìng",
+      "xīng"
+    ],
+    "gloss": "interest, mood; to rise (xīng)"
+  },
+  "谢": {
+    "py": [
+      "xiè"
+    ],
+    "gloss": "to thank"
+  },
+  "太": {
+    "py": [
+      "tài"
+    ],
+    "gloss": "too, extremely"
+  },
+  "再": {
+    "py": [
+      "zài"
+    ],
+    "gloss": "again"
+  },
+  "见": {
+    "py": [
+      "jiàn"
+    ],
+    "gloss": "to see"
+  },
+  "卫": {
+    "py": [
+      "wèi"
+    ],
+    "gloss": "to guard"
+  },
+  "那": {
+    "py": [
+      "nà",
+      "nèi"
+    ],
+    "gloss": "that"
+  },
+  "谁": {
+    "py": [
+      "shéi",
+      "shuí"
+    ],
+    "gloss": "who"
+  },
+  "哥": {
+    "py": [
+      "gē"
+    ],
+    "gloss": "elder brother"
+  },
+  "狗": {
+    "py": [
+      "gǒu"
+    ],
+    "gloss": "dog"
+  },
+  "喜": {
+    "py": [
+      "xǐ"
+    ],
+    "gloss": "happy; to like"
+  },
+  "欢": {
+    "py": [
+      "huān"
+    ],
+    "gloss": "joyful"
   }
 }

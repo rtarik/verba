@@ -1,0 +1,40 @@
+{
+  "id": "hsk1-u1-02-wo-de-peng-you",
+  "level": "HSK1",
+  "unit": 1,
+  "order": 2,
+  "title": "我的朋友",
+  "titleEn": "My friend",
+  "blurbEn": "Wang Ming introduces his friend Li Yue. Your first questions with 吗.",
+  "grammarRefs": [
+    "shi",
+    "ma-and-ne",
+    "hen-adjectives"
+  ],
+  "body": "这 是 李月 。 李月 是 我 的 朋友 。\n\n她 是 中国人 吗 ？ 不 是 ， 她 是 美国人 。 但是 她 也 住 在 北京 。\n\n李月 很 高 ， 也 很 漂亮 。 她 人 很 好 。\n\n你 呢 ？ 你 有 中国 朋友 吗 ？",
+  "translationEn": "This is Li Yue. Li Yue is my friend.\n\nIs she Chinese? No, she is American. But she lives in Beijing too.\n\nLi Yue is tall, and pretty too. She is a nice person.\n\nAnd you? Do you have Chinese friends?",
+  "newLemmas": [
+    "这",
+    "朋友",
+    "她",
+    "吗",
+    "美国人",
+    "也",
+    "高",
+    "好",
+    "中国"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "不 是",
+      "gloss": "no",
+      "note": "Chinese has no single word for \"no\": you answer by negating the verb of the question, here 是."
+    },
+    {
+      "s": "她 人 很 好",
+      "gloss": "she is a nice person",
+      "note": "Literally \"she, person, very good\"."
+    }
+  ]
+}

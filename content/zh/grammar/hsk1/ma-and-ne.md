@@ -1,0 +1,44 @@
+---
+id: ma-and-ne
+title: "Questions: 吗, 呢 and question words"
+level: HSK1
+category: "Particles"
+order: 40
+related: [shi, hen-adjectives]
+---
+
+Chinese questions keep the word order of the statement. Nothing moves to the front.
+
+## Yes/no questions: add 吗
+
+Take any statement and put **吗 ma** at the end:
+
+| Statement | Question |
+|---|---|
+| `你是学生。` You are a student. | `你是学生吗？` Are you a student? |
+| `你有中国朋友。` You have Chinese friends. | `你有中国朋友吗？` Do you have Chinese friends? |
+| `你的学校很大。` Your school is big. | `你的学校大吗？` Is your school big? |
+
+Answer with the verb or adjective: `是` / `不是`, `有` / (没有, coming later), `大` / `不大`.
+
+## Bouncing a question back: 呢
+
+**呢 ne** after a noun asks the same question again about it:
+
+| | |
+|---|---|
+| `我叫王明。你呢？` | My name is Wang Ming. And you? |
+| `你的爸爸妈妈呢？` | What about your parents? |
+
+## Question words stay where the answer goes
+
+什么 (what), 谁 (who) and 哪 (which) sit in the sentence exactly where the answer will be:
+
+| Question | Answer |
+|---|---|
+| `你叫什么名字？` | `我叫王明。` |
+| `那是谁？` | `那是我哥哥。` |
+| `你是哪国人？` | `我是英国人。` |
+
+A question with a question word is already a question, so it **never takes 吗**:
+~~你叫什么名字吗？~~ is wrong.

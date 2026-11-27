@@ -3,7 +3,7 @@
   "name": "Chinese",
   "nativeName": "中文",
   "locale": "zh-Hans",
-  "status": "draft",
+  "status": "live",
   "levels": [
     {
       "id": "HSK1",

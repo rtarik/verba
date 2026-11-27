@@ -1,6 +1,6 @@
 # Verba
 
-Learn Spanish from zero by reading (Chinese is in progress, see `docs/CHINESE-PLAN.md`). Progressive texts with hover translation, word-synced
+Learn Spanish or Chinese from zero by reading (Chinese is being built unit by unit, see `docs/CHINESE-PLAN.md`). Progressive texts with hover translation, word-synced
 audio, a grammar reference, and vocabulary tracking. Static site, no backend, no accounts.
 
 ## Getting started

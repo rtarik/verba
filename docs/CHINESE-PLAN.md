@@ -245,9 +245,26 @@ Each step is one commit and leaves the site working.
 
 **Vertical slice**
 
-- [ ] **6. Unit 1 complete.** 6 texts, audio, and the first grammar pages (tones and pinyin, 是,
+- [x] **6. Unit 1 complete.** 6 texts, audio, and the first grammar pages (tones and pinyin, 是,
   吗, 的, 很 + adjective). If anything about the pipeline is wrong, it surfaces at 6 texts, not
   60. The Chinese course goes live after this step.
+  *Done, and live.* Five new texts: 我的朋友, 我的爸爸妈妈, 我们是同学, 认识你很高兴 (the first
+  dialogue, with speaker names), 那是谁？. Unit 1 is 386 characters over 6 texts (53–81 each),
+  288 words, 63 lemmas and 75 characters. Every text after the first stays within both budgets
+  (at most 9 new words, 8 new characters), and the build shows no warnings. Five grammar pages,
+  all HSK 1: tones and pinyin (with the 一/不 changes and the unmarked third-tone change), 是,
+  很 + adjective, questions with 吗/呢/question words, and 的 (including dropping it with family).
+  Each text links the pages it uses. All six texts have audio, and every one passed the
+  exact-text check. On the dev server the highlight was sampled through the dialogue and moved
+  with the speech. Printed tone changes were checked by hand: 不太 → bú, 一只 → yì, while 不好,
+  不高 and 不喜欢 keep bù.
+  **Found on the way:** the segmentation test used 中国 + 人 as a "wrong split", but 中国 is now a
+  real word, so it moved to 漂 + 亮. As the course grows, splits that produce two real words
+  will pass the checker; the audio's exact-text check does not catch those either, since the
+  characters are the same. A fluent reader's pass is still the check for segmentation, polyphones
+  and naturalness. The HSK levels on 美国人 and 英国人 were assigned by hand and should be checked
+  against the official list.
+  `index.html` now names both languages, and the README says Chinese is being built unit by unit.
 
 **Content, one unit per commit**
 

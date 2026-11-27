@@ -1,0 +1,33 @@
+{
+  "id": "hsk1-u1-03-wo-ba-ba-ma-ma",
+  "level": "HSK1",
+  "unit": 1,
+  "order": 3,
+  "title": "我的爸爸妈妈",
+  "titleEn": "My parents",
+  "blurbEn": "Meet Wang Ming’s parents, and see when 的 can be left out.",
+  "grammarRefs": [
+    "de-possession",
+    "shi",
+    "hen-adjectives"
+  ],
+  "body": "这 是 我 的 爸爸 和 妈妈 。\n\n我 爸爸 是 老师 ， 我 妈妈 也 是 老师 。 他们 都 是 好 老师 。\n\n我 爸爸 很 高 ， 我 妈妈 不 高 。 他们 也 住 在 北京 。\n\n你 的 爸爸 妈妈 呢 ？ 他们 也 是 老师 吗 ？",
+  "translationEn": "These are my dad and mum.\n\nMy dad is a teacher, and my mum is a teacher too. They are both good teachers.\n\nMy dad is tall; my mum is not. They live in Beijing too.\n\nWhat about your parents? Are they teachers too?",
+  "newLemmas": [
+    "爸爸",
+    "和",
+    "妈妈",
+    "老师",
+    "他们",
+    "都"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "我 爸爸",
+      "gloss": "my dad",
+      "note": "No 的: with close family it is usually left out.",
+      "at": 7
+    }
+  ]
+}

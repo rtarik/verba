@@ -1,0 +1,34 @@
+{
+  "id": "hsk1-u1-04-wo-men-shi-tong-xue",
+  "level": "HSK1",
+  "unit": 1,
+  "order": 4,
+  "title": "我们是同学",
+  "titleEn": "We are classmates",
+  "blurbEn": "Wang Ming and Li Yue go to the same school. Questions with an adjective and 吗.",
+  "grammarRefs": [
+    "hen-adjectives",
+    "ma-and-ne",
+    "de-possession"
+  ],
+  "body": "我 是 学生 ， 李月 也 是 学生 。 我们 是 同学 。\n\n我们 的 学校 很 小 ， 但是 很 漂亮 。 我们 的 老师 是 北京人 ， 他 很 好 。\n\n李月 的 中文 很 好 。 我 的 中文 不 好 ！\n\n你 是 学生 吗 ？ 你 的 学校 大 吗 ？",
+  "translationEn": "I am a student, and Li Yue is a student too. We are classmates.\n\nOur school is small, but very pretty. Our teacher is from Beijing; he is very nice.\n\nLi Yue’s Chinese is very good. My Chinese is not good!\n\nAre you a student? Is your school big?",
+  "newLemmas": [
+    "学生",
+    "我们",
+    "同学",
+    "学校",
+    "小",
+    "北京人",
+    "他",
+    "中文"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "我 的 中文 不 好",
+      "gloss": "my Chinese is not good",
+      "note": "不 replaces 很: a negative adjective needs no other link word."
+    }
+  ]
+}
