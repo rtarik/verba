@@ -11,7 +11,30 @@
 import { z } from 'zod'
 import { TENSE_IDS, TENSES, type VerbSpec } from '../engine/conjugate.ts'
 
-/** A real Spanish word: hoverable, trackable, and time-synced to audio. */
+/* ------------------------------------------------------------------ *
+ * Courses
+ *
+ * Each course lives in content/<id>/ and declares itself in
+ * content/<id>/language.json. A 'planned' course is listed in the app's
+ * language switch as coming soon and is otherwise ignored by the build.
+ * ------------------------------------------------------------------ */
+
+export const zLanguage = z.object({
+  id: z.string().regex(/^[a-z]{2,3}$/),
+  name: z.string().min(1),
+  nativeName: z.string().min(1),
+  status: z.enum(['live', 'planned']),
+  /** In course order, with the name shown beside each in the library filter. */
+  levels: z.array(z.object({ id: z.string().min(1), name: z.string().min(1) })).min(1),
+  tts: z.object({ voice: z.string().min(1), rate: z.string() }),
+  features: z.object({
+    /** The conjugation engine: verb checks, morphology in the hover card, the Practice tab. */
+    conjugation: z.boolean(),
+  }),
+})
+export type Language = z.infer<typeof zLanguage>
+
+/** A real word: hoverable, trackable, and time-synced to audio. */
 export const zWordToken = z.object({
   k: z.literal('w'),
   /** Word index. Sequential 0..n-1 across word tokens only, ignoring punctuation. */

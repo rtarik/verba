@@ -1,10 +1,11 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import type { Text } from '@content/schema'
-import { loadText, assetUrl, neighbours, grammarById } from '@/lib/content'
+import { assetUrl } from '@/lib/content'
+import { useCourse, useCoursePath } from '@/lib/course'
 import { useAudioSync } from '@/lib/useAudioSync'
-import { coverage, useVocab, vocab } from '@/lib/vocab'
-import { progress, useProgress } from '@/lib/progress'
+import { coverage, useVocab, useVocabStore } from '@/lib/vocab'
+import { useProgress, useProgressStore } from '@/lib/progress'
 import { TextBody } from '@/components/TextBody'
 import { Player } from '@/components/Player'
 
@@ -12,6 +13,10 @@ const SIZES = [17, 19, 21, 24]
 
 export default function Reader() {
   const { id = '' } = useParams()
+  const { loadText, neighbours, grammarById } = useCourse()
+  const to = useCoursePath()
+  const vocab = useVocabStore()
+  const progress = useProgressStore()
   const [text, setText] = useState<Text | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [showTranslation, setShowTranslation] = useState(false)
@@ -25,7 +30,7 @@ export default function Reader() {
     if (!text) return
     const lemmas = [...new Set(text.tokens.flatMap((x) => (x.k === 'w' && x.pos !== 'name' ? [x.lemma] : [])))]
     progress.markRead(id, coverage(lemmas, vocabState))
-  }, [text, id, vocabState])
+  }, [text, id, vocabState, progress])
 
   const audio = useAudioSync(text, markRead)
 
@@ -44,13 +49,13 @@ export default function Reader() {
     return () => {
       live = false
     }
-  }, [id])
+  }, [id, loadText, vocab])
 
   if (error) {
     return (
       <div className="mx-auto max-w-3xl px-5 pt-16 text-center">
         <p style={{ color: 'var(--ink-soft)' }}>{error}</p>
-        <Link to="/" className="mt-3 inline-block text-sm" style={{ color: 'var(--accent)' }}>← Back to the library</Link>
+        <Link to={to('/')} className="mt-3 inline-block text-sm" style={{ color: 'var(--accent)' }}>← Back to the library</Link>
       </div>
     )
   }
@@ -60,7 +65,7 @@ export default function Reader() {
 
   return (
     <article className="mx-auto max-w-3xl px-5 pt-8">
-      <Link to="/" className="text-xs" style={{ color: 'var(--ink-soft)' }}>← Library</Link>
+      <Link to={to('/')} className="text-xs" style={{ color: 'var(--ink-soft)' }}>← Library</Link>
 
       <header className="mt-3">
         <h1 className="text-2xl font-semibold" style={{ fontFamily: 'var(--font-reading)' }}>{text.title}</h1>
@@ -79,7 +84,7 @@ export default function Reader() {
         {text.grammarRefs.map((ref) => {
           const doc = grammarById(ref)
           return doc ? (
-            <Link key={ref} to={`/grammar/${ref}`} className="rounded px-2.5 py-1.5" style={{ background: 'var(--accent-soft)', color: 'var(--accent)' }}>
+            <Link key={ref} to={to(`/grammar/${ref}`)} className="rounded px-2.5 py-1.5" style={{ background: 'var(--accent-soft)', color: 'var(--accent)' }}>
               {doc.title}
             </Link>
           ) : null
@@ -139,8 +144,8 @@ export default function Reader() {
       </div>
 
       <nav className="mt-8 flex justify-between text-sm">
-        {prev ? <Link to={`/read/${prev.id}`} style={{ color: 'var(--accent)' }}>← {prev.title}</Link> : <span />}
-        {next ? <Link to={`/read/${next.id}`} style={{ color: 'var(--accent)' }}>{next.title} →</Link> : <span />}
+        {prev ? <Link to={to(`/read/${prev.id}`)} style={{ color: 'var(--accent)' }}>← {prev.title}</Link> : <span />}
+        {next ? <Link to={to(`/read/${next.id}`)} style={{ color: 'var(--accent)' }}>{next.title} →</Link> : <span />}
       </nav>
 
       {text.audio && (

@@ -1,6 +1,6 @@
 # Verba
 
-Learn Spanish from zero by reading. Progressive texts with hover translation, word-synced
+Learn Spanish from zero by reading (Chinese is in progress, see `docs/CHINESE-PLAN.md`). Progressive texts with hover translation, word-synced
 audio, a grammar reference, and vocabulary tracking. Static site, no backend, no accounts.
 
 ## Getting started
@@ -17,14 +17,17 @@ without touching a line of app code, and it is validated on its own.
 
 ```
 content/
-  schema.ts      one zod definition; the app derives its types from it
-  curriculum.json  unit and reading order
-  lexicon.json     shared dictionary, keyed by surface form
-  texts/           authoring sources: prose + context-specific glosses
-  audio/           timing sidecars written by the TTS script
-  grammar/         markdown reference pages
-  verbs.json       what each irregular verb does differently (regular verbs need no entry)
-  build/           compiled output the app imports (generated, gitignored)
+  schema.ts        one zod definition; the app derives its types from it
+  es/              one folder per course
+    language.json    name, levels, voice and rate, features (conjugation)
+    curriculum.json  unit and reading order
+    lexicon.json     shared dictionary, keyed by surface form
+    texts/           authoring sources: prose + context-specific glosses
+    audio/           timing sidecars written by the TTS script
+    grammar/         markdown reference pages
+    verbs.json       what each irregular verb does differently (regular verbs need no entry)
+  zh/              planned: language.json only, listed in the app as coming soon
+  build/<lang>/    compiled output the app imports (generated, gitignored)
 engine/
   conjugate.ts     any form of any verb, from rules plus content/verbs.json
   analyze.ts       the engine run backwards: a word on the page -> verb, tense, person
@@ -37,8 +40,14 @@ scripts/
   build.ts         writes content/build/
   tts.py           edge-tts narration + word timings
 src/
-  lib/content.ts   the app's only content adapter
+  lib/content.ts   the app's only content adapter, one Course per language
+  lib/course.tsx   the current course as React context; routes are #/<lang>/...
 ```
+
+Every course is checked and built by the same scripts. A course is `live` or `planned` in its
+`language.json`; planned courses are skipped by the build and shown in the header's course
+switch as coming soon. The conjugation engine and the Practice tab only exist for courses with
+`features.conjugation`.
 
 ## Content workflow
 
@@ -53,15 +62,16 @@ npm run content:all      # build, generate audio, rebuild to attach timings
 Adding a text:
 
 ```bash
-npm run content:new -- --unit 1 --id mi-familia --title "Mi familia"
+npm run content:new -- --unit 1 --id mi-familia --title "Mi familia"            # Spanish is the default
+npm run content:new -- --lang zh --unit 1 --id ... --title "..."
 ```
 
-Then fill in `body` and `phrases`, add any new words to `content/lexicon.json`, and run
+Then fill in `body` and `phrases`, add any new words to `content/<lang>/lexicon.json`, and run
 `npm run content:check`.
 
 ### Where vocabulary lives
 
-`content/lexicon.json` is the shared dictionary, keyed by the **surface form** as it appears in
+`content/es/lexicon.json` is the shared dictionary, keyed by the **surface form** as it appears in
 the text (`llamo`, `llamas`, `llama`), each pointing at its dictionary form. Put every new word
 there and later texts inherit it automatically.
 
@@ -79,12 +89,14 @@ text 6 would have to re-gloss `mi`, `es`, `y` and `de`.
 - Phrases actually occur in the body, and unambiguously.
 - Audio timings match the words they belong to, and go stale visibly when prose is edited.
 - Every word tagged as a verb is a form the conjugation engine produces for its lemma. A new
-  irregular verb fails here until `content/verbs.json` describes it.
+  irregular verb fails here until `content/es/verbs.json` describes it.
 
 ## Audio
 
 Narration uses [`edge-tts`](https://github.com/rany2/edge-tts) — Microsoft's neural voices,
-free and without an API key. Default voice is `es-ES-ElviraNeural` at `-15%` speed.
+free and without an API key. Each course sets its voice and rate in `language.json`: Spanish
+is `es-ES-ElviraNeural` at `-15%`. Audio goes to `public/audio/<lang>/`. `tts.py --lang es`
+limits a run to one course.
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt

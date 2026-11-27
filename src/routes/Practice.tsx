@@ -7,7 +7,9 @@ import {
   buildSession, candidatePairs, checker, markAnswer, sessionLength, conj, displayInf, loadSettings, saveSettings,
   tensesByLevel, unitSettings, verbByInf, verbs, type Item, type Settings,
 } from '@/lib/practice'
-import { units } from '@/lib/content'
+import { getCourse } from '@/lib/content'
+
+const { units } = getCourse('es')
 import { useMastery } from '@/lib/mastery'
 
 /** One answered item: what was typed and how each cell was marked. */
@@ -316,7 +318,7 @@ function Why({ prompt, typed, verdict }: { prompt: Prompt; typed: string; verdic
   return (
     <span>
       {text}{' '}
-      <Link to={`/grammar/${ref}`} style={{ color: 'var(--accent)' }}>See the table →</Link>
+      <Link to={`/es/grammar/${ref}`} style={{ color: 'var(--accent)' }}>See the table →</Link>
     </span>
   )
 }

@@ -2,16 +2,18 @@
 """
 Generates narration and word-level timings for every text.
 
-Reads content/build/tts-manifest.json (produced by `npm run content:build`), so
-this script never tokenizes Spanish itself — the TypeScript tokenizer is the
-single authority on what counts as a word, and this only has to agree with it.
+Reads content/build/<lang>/tts-manifest.json (produced by `npm run content:build`)
+for every live course, so this script never tokenizes anything itself — the
+TypeScript tokenizer is the single authority on what counts as a word, and this
+only has to agree with it. Each manifest carries its course's voice and rate,
+from content/<lang>/language.json.
 
 Writes:
-  public/audio/<id>.mp3        the narration
-  content/audio/<id>.json      voice, rate, duration, starts[], bodyHash
+  public/audio/<lang>/<id>.mp3     the narration
+  content/<lang>/audio/<id>.json   voice, rate, duration, starts[], bodyHash
 
-Idempotent: skips any text whose sidecar already matches the current prose.
-Usage:  python scripts/tts.py [--force] [--only <text-id>] [--voice <name>]
+Idempotent: skips any text whose sidecar already matches the current prose and voice.
+Usage:  python scripts/tts.py [--lang <id>] [--force] [--only <text-id>] [--voice <name>] [--rate <pct>]
 """
 from __future__ import annotations
 import argparse, asyncio, json, sys
@@ -23,12 +25,7 @@ except ImportError:
     sys.exit("edge-tts is not installed.  python3 -m venv .venv && .venv/bin/pip install -r requirements.txt")
 
 ROOT = Path(__file__).resolve().parent.parent
-MANIFEST = ROOT / "content" / "build" / "tts-manifest.json"
-AUDIO_OUT = ROOT / "public" / "audio"
-SIDECAR_OUT = ROOT / "content" / "audio"
-
-DEFAULT_VOICE = "es-ES-ElviraNeural"
-DEFAULT_RATE = "-15%"          # slowed for beginners; timings follow the slowed audio
+BUILD = ROOT / "content" / "build"
 
 TICKS_PER_SECOND = 10_000_000  # edge-tts reports offsets in 100-nanosecond ticks
 
@@ -79,37 +76,65 @@ async def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true", help="regenerate even if audio is current")
     ap.add_argument("--only", help="a single text id")
-    ap.add_argument("--voice", default=DEFAULT_VOICE)
-    ap.add_argument("--rate", default=DEFAULT_RATE)
+    ap.add_argument("--lang", help="a single course, e.g. es")
+    ap.add_argument("--voice", help="override the course's voice from language.json")
+    ap.add_argument("--rate", help="override the course's rate from language.json")
     args = ap.parse_args()
 
-    if not MANIFEST.exists():
+    manifests = sorted(BUILD.glob("*/tts-manifest.json"))
+    if args.lang:
+        manifests = [m for m in manifests if m.parent.name == args.lang]
+    if not manifests:
         sys.exit("No manifest. Run `npm run content:build` first.")
 
-    manifest = json.loads(MANIFEST.read_text())
-    if args.only:
-        manifest = [m for m in manifest if m["id"] == args.only]
-        if not manifest:
-            sys.exit(f"No text with id {args.only!r}")
+    failures, made, skipped = [], 0, 0
+    found_only = False
 
-    AUDIO_OUT.mkdir(parents=True, exist_ok=True)
-    SIDECAR_OUT.mkdir(parents=True, exist_ok=True)
+    for path in manifests:
+        m, f, s, hit = await run_course(json.loads(path.read_text()), args)
+        made, skipped, found_only = made + m, skipped + s, found_only or hit
+        failures.extend(f)
+
+    if args.only and not found_only:
+        sys.exit(f"No text with id {args.only!r}")
+
+    print(f"\naudio: {made} generated, {skipped} already current, {len(failures)} failed")
+    if failures:
+        print("\n" + "\n\n".join(failures) + "\n")
+        return 1
+    print("Re-run `npm run content:build` to attach the new timings.\n")
+    return 0
+
+
+async def run_course(manifest: dict, args) -> tuple[int, list[str], int, bool]:
+    """Synthesize one course's texts. Returns (made, failures, skipped, found --only)."""
+    lang = manifest["lang"]
+    voice = args.voice or manifest["voice"]
+    rate = args.rate or manifest["rate"]
+    texts = manifest["texts"]
+    if args.only:
+        texts = [t for t in texts if t["id"] == args.only]
+
+    audio_out = ROOT / "public" / "audio" / lang
+    sidecar_out = ROOT / "content" / lang / "audio"
+    audio_out.mkdir(parents=True, exist_ok=True)
+    sidecar_out.mkdir(parents=True, exist_ok=True)
 
     failures, made, skipped = [], 0, 0
 
-    for entry in manifest:
+    for entry in texts:
         tid, words = entry["id"], entry["words"]
-        sidecar = SIDECAR_OUT / f"{tid}.json"
-        mp3 = AUDIO_OUT / f"{tid}.mp3"
+        sidecar = sidecar_out / f"{tid}.json"
+        mp3 = audio_out / f"{tid}.mp3"
 
         if not args.force and sidecar.exists() and mp3.exists():
             existing = json.loads(sidecar.read_text())
-            if existing.get("bodyHash") == entry["bodyHash"] and existing.get("voice") == args.voice:
+            if existing.get("bodyHash") == entry["bodyHash"] and existing.get("voice") == voice:
                 skipped += 1
                 continue
 
         print(f"  synthesizing {tid} ({len(words)} words) ...", flush=True)
-        audio, events = await synth(entry["body"], args.voice, args.rate)
+        audio, events = await synth(entry["body"], voice, rate)
 
         if len(events) != len(words):
             failures.append(report_drift(tid, words, events))
@@ -120,8 +145,8 @@ async def main() -> int:
         last = events[-1]
         sidecar.write_text(json.dumps({
             "id": tid,
-            "voice": args.voice,
-            "rate": args.rate,
+            "voice": voice,
+            "rate": rate,
             "duration": round(last["start"] + last["dur"], 3),
             "starts": starts,
             "bodyHash": entry["bodyHash"],
@@ -129,12 +154,7 @@ async def main() -> int:
         made += 1
         print(f"    -> {mp3.relative_to(ROOT)}  {len(audio)/1024:.0f} KB  {starts[-1]:.1f}s")
 
-    print(f"\naudio: {made} generated, {skipped} already current, {len(failures)} failed")
-    if failures:
-        print("\n" + "\n\n".join(failures) + "\n")
-        return 1
-    print("Re-run `npm run content:build` to attach the new timings.\n")
-    return 0
+    return made, failures, skipped, bool(texts)
 
 
 if __name__ == "__main__":

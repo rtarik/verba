@@ -40,7 +40,7 @@ export function ThemeToggle() {
       onClick={() => theme.cycle()}
       title={LABEL[mode]}
       aria-label={LABEL[mode]}
-      className="grid h-8 w-8 place-items-center rounded-lg transition-colors"
+      className="grid h-7 w-7 place-items-center rounded-lg transition-colors sm:h-8 sm:w-8"
       style={{ color: 'var(--ink-soft)', border: '1px solid var(--edge)' }}
     >
       <Icon mode={mode} />

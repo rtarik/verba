@@ -1,24 +1,18 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { units, library, readingOrder } from '@/lib/content'
+import type { Course } from '@/lib/content'
+import { useCourse, useCoursePath } from '@/lib/course'
 import { coverage, useVocab } from '@/lib/vocab'
 import { useProgress, type ProgressState } from '@/lib/progress'
 import { unitVerbs } from '@/lib/practice'
 import { TENSES, type TenseId } from '@engine/conjugate'
-
-const LEVEL_NAMES: Record<string, string> = {
-  A1: 'Beginner',
-  A2: 'Elementary',
-  B1: 'Intermediate',
-  B2: 'Advanced',
-}
 
 /**
  * Which unit the reader is currently working through: the one holding the next
  * unread text, or the last written unit once everything is read. This is what
  * gets expanded on arrival.
  */
-function activeUnitOf(read: ProgressState): number | undefined {
+function activeUnitOf({ units, readingOrder }: Course, read: ProgressState): number | undefined {
   const next = readingOrder.find((t) => !read[t.id])
   if (next) return units.find((u) => u.textIds.includes(next.id))?.unit
   return [...units].reverse().find((u) => u.textIds.length > 0)?.unit
@@ -27,10 +21,14 @@ function activeUnitOf(read: ProgressState): number | undefined {
 /**
  * Expansion survives navigating into a text and back, but resets on reload —
  * at which point defaulting to the active unit is the right answer again.
+ * Kept per course, so switching courses does not carry one's units into the other.
  */
-let expandedMemo: Set<number> | null = null
+const expandedMemo = new Map<string, Set<number>>()
 
 export default function Library() {
+  const course = useCourse()
+  const { lang, meta, units, library, readingOrder } = course
+  const to = useCoursePath()
   const vocabState = useVocab()
   const read = useProgress()
   const [level, setLevel] = useState<string>('all')
@@ -38,13 +36,14 @@ export default function Library() {
   // collapses there. On wide screens it is a sidebar and always visible.
   const [indexOpen, setIndexOpen] = useState(false)
 
-  const activeUnit = useMemo(() => activeUnitOf(read), [read])
+  const activeUnit = useMemo(() => activeUnitOf(course, read), [course, read])
   const [expanded, setExpanded] = useState<Set<number>>(
-    () => expandedMemo ?? new Set(activeUnit ? [activeUnit] : [])
+    () => expandedMemo.get(lang) ?? new Set(activeUnit ? [activeUnit] : [])
   )
-  useEffect(() => { expandedMemo = expanded }, [expanded])
+  useEffect(() => { expandedMemo.set(lang, expanded) }, [lang, expanded])
 
-  const levels = useMemo(() => [...new Set(units.map((u) => u.level))], [])
+  const levelNames = useMemo(() => Object.fromEntries(meta.levels.map((l) => [l.id, l.name])), [meta])
+  const levels = useMemo(() => [...new Set(units.map((u) => u.level))], [units])
   const shown = level === 'all' ? units : units.filter((u) => u.level === level)
 
   const next = readingOrder.find((t) => !read[t.id])
@@ -127,7 +126,7 @@ export default function Library() {
       {/* ---- main column ------------------------------------------------ */}
       <div className="mt-10 lg:mt-0">
         <h1 className="text-2xl font-semibold" style={{ fontFamily: 'var(--font-reading)' }}>
-          Learn Spanish by reading
+          Learn {meta.name} by reading
         </h1>
         <p className="mt-2 max-w-xl text-sm leading-relaxed" style={{ color: 'var(--ink-soft)' }}>
           Each text builds only on words you have already met. Hover any word for its meaning, and
@@ -136,7 +135,7 @@ export default function Library() {
 
         {next && (
           <Link
-            to={`/read/${next.id}`}
+            to={to(`/read/${next.id}`)}
             className="mt-6 block rounded-xl px-5 py-4"
             style={{ background: 'var(--accent-soft)', border: '1px solid var(--accent)' }}
           >
@@ -168,7 +167,7 @@ export default function Library() {
                   ? { background: 'var(--accent)', color: 'var(--paper)' }
                   : { background: 'var(--accent-soft)', color: 'var(--ink-soft)' }}
               >
-                {l === 'all' ? 'All' : `${l} · ${LEVEL_NAMES[l] ?? ''}`}
+                {l === 'all' ? 'All' : `${l} · ${levelNames[l] ?? ''}`}
               </button>
             ))}
           </div>
@@ -245,7 +244,7 @@ export default function Library() {
                         return (
                           <li key={t.id}>
                             <Link
-                              to={`/read/${t.id}`}
+                              to={to(`/read/${t.id}`)}
                               className="block rounded-lg px-4 py-3"
                               style={{ background: 'var(--surface)', border: '1px solid var(--edge)' }}
                             >
@@ -272,9 +271,9 @@ export default function Library() {
                     </ul>
                   )}
 
-                  {!planned && unit.practice && (
+                  {!planned && unit.practice && meta.features.conjugation && (
                     <Link
-                      to={`/practice?unit=${unit.unit}`}
+                      to={to(`/practice?unit=${unit.unit}`)}
                       className="mt-2 flex items-baseline justify-between gap-3 rounded-lg px-4 py-3"
                       style={{ background: 'var(--accent-soft)', border: '1px solid var(--edge)' }}
                     >

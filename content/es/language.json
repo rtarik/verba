@@ -1,0 +1,31 @@
+{
+  "id": "es",
+  "name": "Spanish",
+  "nativeName": "Español",
+  "status": "live",
+  "levels": [
+    {
+      "id": "A1",
+      "name": "Beginner"
+    },
+    {
+      "id": "A2",
+      "name": "Elementary"
+    },
+    {
+      "id": "B1",
+      "name": "Intermediate"
+    },
+    {
+      "id": "B2",
+      "name": "Advanced"
+    }
+  ],
+  "tts": {
+    "voice": "es-ES-ElviraNeural",
+    "rate": "-15%"
+  },
+  "features": {
+    "conjugation": true
+  }
+}

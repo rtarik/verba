@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Phrase, Text, WordToken } from '@content/schema'
-import { useVocab, vocab } from '@/lib/vocab'
+import { useVocab, useVocabStore } from '@/lib/vocab'
 import { HoverCard, type HoverTarget } from './HoverCard'
 
 /** How long the cursor must rest on a word before it counts as looked up. */
@@ -25,6 +25,7 @@ export function TextBody({
   fontSize: number
 }) {
   const state = useVocab()
+  const vocab = useVocabStore()
   const phrases = useMemo(() => phraseIndex(text.phrases), [text])
   const words = useMemo(() => text.tokens.filter((t): t is WordToken => t.k === 'w'), [text])
   const [target, setTarget] = useState<HoverTarget | null>(null)

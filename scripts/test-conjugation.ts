@@ -9,7 +9,7 @@ import { createConjugator, type Person, type TenseId, type VerbSpecs } from '../
 import { createChecker, difference, explain, normalize, type Diagnosis } from '../engine/check.ts'
 import { ROOT } from './lib/compile.ts'
 
-const specs = JSON.parse(readFileSync(join(ROOT, 'content', 'verbs.json'), 'utf8')) as VerbSpecs
+const specs = JSON.parse(readFileSync(join(ROOT, 'content', 'es', 'verbs.json'), 'utf8')) as VerbSpecs
 const c = createConjugator(specs)
 
 /** [verb, tense, the six forms space-separated ("-" for no form), reflexive?] */

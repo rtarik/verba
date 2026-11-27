@@ -2,8 +2,8 @@ import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
-import { grammarDocs, grammarByCategory, grammarById, textsUsingGrammar } from '@/lib/content'
-import { grammarProgress, useGrammarProgress } from '@/lib/progress'
+import { useCourse, useCoursePath } from '@/lib/course'
+import { useGrammarProgress, useGrammarStore } from '@/lib/progress'
 
 /**
  * Every table gets its own horizontal scroller. The conjugation reference runs
@@ -20,6 +20,9 @@ const markdownComponents = {
 
 export default function Grammar() {
   const { id } = useParams()
+  const { meta, grammarDocs, grammarByCategory, grammarById, textsUsingGrammar } = useCourse()
+  const to = useCoursePath()
+  const grammarProgress = useGrammarStore()
   const doc = id ? grammarById(id) : null
   const [query, setQuery] = useState('')
   const [level, setLevel] = useState<string>('all')
@@ -27,10 +30,9 @@ export default function Grammar() {
 
   /** Levels present in the corpus, in course order rather than alphabetical. */
   const levels = useMemo(() => {
-    const order = ['A1', 'A2', 'B1', 'B2']
     const present = new Set(grammarDocs.map((d) => d.level))
-    return order.filter((l) => present.has(l))
-  }, [])
+    return meta.levels.map((l) => l.id).filter((l) => present.has(l))
+  }, [meta, grammarDocs])
 
   // Opening a reference page and staying on it counts as having read it.
   // The delay keeps a mis-click, or a bounce through on the way somewhere
@@ -39,7 +41,7 @@ export default function Grammar() {
     if (!doc) return
     const t = window.setTimeout(() => grammarProgress.markRead(doc.id), 2500)
     return () => window.clearTimeout(t)
-  }, [doc?.id])
+  }, [doc?.id, grammarProgress])
 
   const groups = useMemo(() => {
     const q = query.trim().toLowerCase()
@@ -54,20 +56,20 @@ export default function Grammar() {
         ),
       }))
       .filter((g) => g.docs.length > 0)
-  }, [query, level])
+  }, [query, level, grammarByCategory])
 
   /** Page counts per level, so the chips say how much is behind them. */
   const levelCounts = useMemo(() => {
     const counts: Record<string, number> = { all: grammarDocs.length }
     for (const d of grammarDocs) counts[d.level] = (counts[d.level] ?? 0) + 1
     return counts
-  }, [])
+  }, [grammarDocs])
 
   if (id && !doc) {
     return (
       <div className="mx-auto max-w-3xl px-5 pt-16 text-center">
         <p style={{ color: 'var(--ink-soft)' }}>No grammar page called “{id}”.</p>
-        <Link to="/grammar" className="mt-3 inline-block text-sm" style={{ color: 'var(--accent)' }}>← All topics</Link>
+        <Link to={to('/grammar')} className="mt-3 inline-block text-sm" style={{ color: 'var(--accent)' }}>← All topics</Link>
       </div>
     )
   }
@@ -79,7 +81,7 @@ export default function Grammar() {
 
     return (
       <article className="mx-auto max-w-3xl px-5 pt-8">
-        <Link to="/grammar" className="text-xs" style={{ color: 'var(--ink-soft)' }}>← All topics</Link>
+        <Link to={to('/grammar')} className="text-xs" style={{ color: 'var(--ink-soft)' }}>← All topics</Link>
         <div className="mt-3 flex items-baseline gap-2">
           <h1 className="text-2xl font-semibold" style={{ fontFamily: 'var(--font-reading)' }}>{doc.title}</h1>
           <span className="text-xs" style={{ color: 'var(--ink-soft)' }}>{doc.category} · {doc.level}</span>
@@ -105,7 +107,7 @@ export default function Grammar() {
             <ul className="mt-2 space-y-1">
               {used.map((t) => (
                 <li key={t.id}>
-                  <Link to={`/read/${t.id}`} className="text-sm" style={{ color: 'var(--accent)' }}>{t.title}</Link>
+                  <Link to={to(`/read/${t.id}`)} className="text-sm" style={{ color: 'var(--accent)' }}>{t.title}</Link>
                   <span className="ml-2 text-xs" style={{ color: 'var(--ink-soft)' }}>{t.titleEn}</span>
                 </li>
               ))}
@@ -119,16 +121,16 @@ export default function Grammar() {
             {doc.related.map((r, n) => {
               const d = grammarById(r)
               return d ? (
-                <span key={r}>{n > 0 && ', '}<Link to={`/grammar/${r}`} style={{ color: 'var(--accent)' }}>{d.title}</Link></span>
+                <span key={r}>{n > 0 && ', '}<Link to={to(`/grammar/${r}`)} style={{ color: 'var(--accent)' }}>{d.title}</Link></span>
               ) : null
             })}
           </p>
         )}
 
         <nav className="mt-8 flex justify-between text-sm">
-          {i > 0 ? <Link to={`/grammar/${siblings[i - 1].id}`} style={{ color: 'var(--accent)' }}>← {siblings[i - 1].title}</Link> : <span />}
+          {i > 0 ? <Link to={to(`/grammar/${siblings[i - 1].id}`)} style={{ color: 'var(--accent)' }}>← {siblings[i - 1].title}</Link> : <span />}
           {i >= 0 && i < siblings.length - 1
-            ? <Link to={`/grammar/${siblings[i + 1].id}`} style={{ color: 'var(--accent)' }}>{siblings[i + 1].title} →</Link>
+            ? <Link to={to(`/grammar/${siblings[i + 1].id}`)} style={{ color: 'var(--accent)' }}>{siblings[i + 1].title} →</Link>
             : <span />}
         </nav>
       </article>
@@ -190,7 +192,7 @@ export default function Grammar() {
               return (
                 <li key={d.id}>
                   <Link
-                    to={`/grammar/${d.id}`}
+                    to={to(`/grammar/${d.id}`)}
                     className="flex items-baseline justify-between gap-3 rounded-lg py-3 pr-4"
                     style={{
                       background: 'var(--surface)',

@@ -3,13 +3,18 @@
  *
  * Every drill tense and every verb the course uses is always available;
  * nothing waits on reading progress.
+ *
+ * Conjugation drills exist only for Spanish, so this module reads the Spanish
+ * course directly rather than the current one.
  */
 import type { VerbEntry } from '@content/schema'
-import verbsJson from '@content/build/verbs.json'
+import verbsJson from '@content/build/es/verbs.json'
 import { DRILL_TENSES, TENSES, type Person, type TenseId, type VerbSpecs } from '@engine/conjugate'
 import { createChecker, type Prompt, type Regularity, type Verdict } from '@engine/check'
 import { mastery, score, cellKey, type MasteryState } from '@/lib/mastery'
-import { library, units } from '@/lib/content'
+import { getCourse } from '@/lib/content'
+
+const { library, units } = getCourse('es')
 
 const data = verbsJson as { specs: VerbSpecs; entries: VerbEntry[] }
 

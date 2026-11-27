@@ -1,6 +1,6 @@
 /**
  * The conjugation engine: any form of any verb, from rules plus a short list
- * of what each irregular verb does differently (content/verbs.json).
+ * of what each irregular verb does differently (content/es/verbs.json).
  *
  * The rules follow the conjugation reference pages, and so do the shortcuts:
  * the imperfect subjunctive is built from the ellos preterite, the

@@ -1,8 +1,9 @@
 import { useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { lexicon, readingOrder } from '@/lib/content'
-import { coverage, tally, useVocab, vocab, type Status } from '@/lib/vocab'
-import { grammarProgress, progress, useGrammarProgress, useProgress, type GrammarReadState, type ProgressState } from '@/lib/progress'
+import { languageById } from '@/lib/content'
+import { useCourse, useCoursePath } from '@/lib/course'
+import { coverage, tally, useVocab, useVocabStore, type Status } from '@/lib/vocab'
+import { useGrammarProgress, useGrammarStore, useProgress, useProgressStore, type GrammarReadState, type ProgressState } from '@/lib/progress'
 import { mastery, useMastery, type MasteryState } from '@/lib/mastery'
 import { MasteryGrid } from '@/components/MasteryGrid'
 
@@ -16,11 +17,17 @@ const FILTERS: Array<Status | 'all'> = ['all', 'unknown', 'known']
 const ROW_CAP = 200
 
 export default function Stats() {
+  const { lang, meta, lexicon, readingOrder } = useCourse()
+  const to = useCoursePath()
+  const conjugation = meta.features.conjugation
+  const vocab = useVocabStore()
+  const progress = useProgressStore()
+  const grammarProgress = useGrammarStore()
   const state = useVocab()
   const readState = useProgress()
   const grammarState = useGrammarProgress()
   const masteryState = useMastery()
-  const corpusLemmas = useMemo(() => Object.keys(lexicon), [])
+  const corpusLemmas = useMemo(() => Object.keys(lexicon), [lexicon])
   const counts = tally(state, corpusLemmas)
   const fileInput = useRef<HTMLInputElement>(null)
   const [filter, setFilter] = useState<Status | 'all'>('unknown')
@@ -39,19 +46,20 @@ export default function Stats() {
         return lemma.toLowerCase().includes(q) || entry.gloss.toLowerCase().includes(q)
       })
       .sort((a, b) => (b.rec?.seenCount ?? 0) - (a.rec?.seenCount ?? 0) || a.lemma.localeCompare(b.lemma))
-  }, [state, filter, query])
+  }, [lexicon, state, filter, query])
 
   const download = () => {
     // Every store travels together — exporting only vocabulary would quietly
     // drop which texts and grammar pages have been read, and drill history.
+    // A backup is one course's progress, and says which course it belongs to.
     const blob = new Blob(
-      [vocab.exportJSON({ progress: readState, grammar: grammarState, drills: masteryState })],
+      [vocab.exportJSON({ course: lang, progress: readState, grammar: grammarState, ...(conjugation ? { drills: masteryState } : {}) })],
       { type: 'application/json' }
     )
     const url = URL.createObjectURL(blob)
     const a = document.createElement('a')
     a.href = url
-    a.download = `verba-progress-${new Date().toISOString().slice(0, 10)}.json`
+    a.download = `verba-${lang === 'es' ? '' : `${lang}-`}progress-${new Date().toISOString().slice(0, 10)}.json`
     a.click()
     URL.revokeObjectURL(url)
   }
@@ -59,11 +67,18 @@ export default function Stats() {
   const upload = async (file: File) => {
     try {
       const raw = await file.text()
+      const parsed = JSON.parse(raw) as { course?: string; progress?: ProgressState; grammar?: GrammarReadState; drills?: MasteryState }
+      // Backups from before there were two courses carry no course: they are Spanish.
+      const course = parsed.course ?? 'es'
+      if (course !== lang) {
+        const name = languageById(course)?.name ?? course
+        setNotice(`That backup is for the ${name} course. Switch to it to import.`)
+        return
+      }
       const { added, merged } = vocab.importJSON(raw)
-      const parsed = JSON.parse(raw) as { progress?: ProgressState; grammar?: GrammarReadState; drills?: MasteryState }
       if (parsed.progress) progress.replace({ ...readState, ...parsed.progress })
       if (parsed.grammar) grammarProgress.merge(parsed.grammar)
-      if (parsed.drills) mastery.merge(parsed.drills)
+      if (parsed.drills && conjugation) mastery.merge(parsed.drills)
       setNotice(`Imported — ${added} new word${added === 1 ? '' : 's'}, ${merged} merged.`)
     } catch {
       setNotice('That file could not be read as a Verba backup.')
@@ -108,7 +123,7 @@ export default function Stats() {
           const cov = Math.round(coverage(t.lemmas, state) * 100)
           return (
             <li key={t.id} className="flex items-center gap-3">
-              <Link to={`/read/${t.id}`} className="w-44 shrink-0 truncate text-sm" style={{ color: 'var(--accent)' }}>{t.title}</Link>
+              <Link to={to(`/read/${t.id}`)} className="w-44 shrink-0 truncate text-sm" style={{ color: 'var(--accent)' }}>{t.title}</Link>
               <div className="h-1.5 flex-1 overflow-hidden rounded" style={{ background: 'var(--edge)' }}>
                 <div className="h-full rounded" style={{ width: `${cov}%`, background: 'var(--accent)' }} />
               </div>
@@ -169,8 +184,12 @@ export default function Stats() {
         </p>
       )}
 
-      <h2 className="mt-10 text-lg font-semibold" style={{ fontFamily: 'var(--font-reading)' }}>Conjugation</h2>
-      <MasteryGrid />
+      {conjugation && (
+        <>
+          <h2 className="mt-10 text-lg font-semibold" style={{ fontFamily: 'var(--font-reading)' }}>Conjugation</h2>
+          <MasteryGrid />
+        </>
+      )}
 
       <h2 className="mt-10 text-lg font-semibold" style={{ fontFamily: 'var(--font-reading)' }}>Your data</h2>
       <p className="mt-1 max-w-xl text-sm leading-relaxed" style={{ color: 'var(--ink-soft)' }}>
@@ -197,11 +216,13 @@ export default function Stats() {
         />
         <button
           onClick={() => {
-            if (confirm('Erase all vocabulary, reading progress and drill history? This cannot be undone.')) {
+            const what = conjugation ? 'vocabulary, reading progress and drill history' : 'vocabulary and reading progress'
+            const scope = lang === 'es' ? '' : ` for ${meta.name}`
+            if (confirm(`Erase all ${what}${scope}? This cannot be undone.`)) {
               vocab.reset()
               progress.reset()
               grammarProgress.reset()
-              mastery.reset()
+              if (conjugation) mastery.reset()
               setNotice('Progress cleared.')
             }
           }}

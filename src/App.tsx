@@ -1,27 +1,76 @@
-import { NavLink, Route, Routes } from 'react-router-dom'
+import { useEffect } from 'react'
+import { Navigate, NavLink, Route, Routes, useLocation, useNavigate, useParams } from 'react-router-dom'
 import Library from './routes/Library'
 import Reader from './routes/Reader'
 import Grammar from './routes/Grammar'
 import Practice from './routes/Practice'
 import Stats from './routes/Stats'
 import { ThemeToggle } from './components/ThemeToggle'
-
-const tabs = [
-  { to: '/', label: 'Read', end: true },
-  { to: '/grammar', label: 'Grammar', end: false },
-  { to: '/practice', label: 'Practice', end: false },
-  { to: '/stats', label: 'Progress', end: false },
-]
+import { DEFAULT_LANG, getCourse, languageById, languages } from './lib/content'
+import { CourseProvider, useCourse, useCoursePath } from './lib/course'
+import { lastCourse, rememberCourse } from './lib/storage'
 
 export default function App() {
   return (
+    <Routes>
+      <Route path="/" element={<ToLastCourse />} />
+      <Route path="/:lang/*" element={<CourseLayout />} />
+    </Routes>
+  )
+}
+
+/** "/" opens the course the reader was last in. */
+function ToLastCourse() {
+  const last = lastCourse()
+  const lang = last && languageById(last)?.status === 'live' ? last : DEFAULT_LANG
+  return <Navigate to={`/${lang}`} replace />
+}
+
+function CourseLayout() {
+  const { lang = '' } = useParams()
+  const location = useLocation()
+  const meta = languageById(lang)
+  const live = meta?.status === 'live'
+
+  useEffect(() => {
+    if (live) rememberCourse(lang)
+  }, [lang, live])
+
+  // Links from before there were two courses (#/read/<id>, #/grammar, ...)
+  // have no course prefix. They were all Spanish.
+  if (!meta) return <Navigate to={`/${DEFAULT_LANG}${location.pathname}${location.search}`} replace />
+  // A planned course has no content yet; the switch lists it as coming soon.
+  if (!live) return <Navigate to={`/${DEFAULT_LANG}`} replace />
+
+  return (
+    <CourseProvider course={getCourse(lang)}>
+      <Shell />
+    </CourseProvider>
+  )
+}
+
+function Shell() {
+  const course = useCourse()
+  const to = useCoursePath()
+  const conjugation = course.meta.features.conjugation
+
+  const tabs = [
+    { to: to('/'), label: 'Read', end: true },
+    { to: to('/grammar'), label: 'Grammar', end: false },
+    ...(conjugation ? [{ to: to('/practice'), label: 'Practice', end: false }] : []),
+    { to: to('/stats'), label: 'Progress', end: false },
+  ]
+
+  return (
     <div className="min-h-full">
       <header className="sticky top-0 z-40 backdrop-blur" style={{ background: 'color-mix(in srgb, var(--paper) 88%, transparent)', borderBottom: '1px solid var(--edge)' }}>
-        <div className="mx-auto flex max-w-5xl items-center gap-3 px-4 py-3 sm:gap-6 sm:px-5">
-          <NavLink to="/" className="text-lg font-semibold tracking-tight" style={{ fontFamily: 'var(--font-reading)' }}>
+        {/* Phone spacing is tight on purpose: at 375px the wordmark, four tabs,
+            the course switch and the theme toggle fit with only a few px spare. */}
+        <div className="mx-auto flex max-w-5xl items-center gap-2 px-3 py-3 sm:gap-6 sm:px-5">
+          <NavLink to={to('/')} className="text-lg font-semibold tracking-tight" style={{ fontFamily: 'var(--font-reading)' }}>
             Verba
           </NavLink>
-          <nav className="flex gap-2.5 text-sm sm:gap-4">
+          <nav className="flex gap-1.5 text-sm sm:gap-4">
             {tabs.map((t) => (
               <NavLink
                 key={t.to}
@@ -33,7 +82,8 @@ export default function App() {
               </NavLink>
             ))}
           </nav>
-          <div className="ml-auto">
+          <div className="ml-auto flex items-center gap-1.5 sm:gap-2">
+            {languages.length > 1 && <CourseSwitch />}
             <ThemeToggle />
           </div>
         </div>
@@ -41,14 +91,46 @@ export default function App() {
 
       <main className="pb-16">
         <Routes>
-          <Route path="/" element={<Library />} />
-          <Route path="/read/:id" element={<Reader />} />
-          <Route path="/grammar" element={<Grammar />} />
-          <Route path="/grammar/:id" element={<Grammar />} />
-          <Route path="/practice" element={<Practice />} />
-          <Route path="/stats" element={<Stats />} />
+          <Route index element={<Library />} />
+          <Route path="read/:id" element={<Reader />} />
+          <Route path="grammar" element={<Grammar />} />
+          <Route path="grammar/:id" element={<Grammar />} />
+          {conjugation && <Route path="practice" element={<Practice />} />}
+          <Route path="stats" element={<Stats />} />
+          <Route path="*" element={<Navigate to={to('/')} replace />} />
         </Routes>
       </main>
     </div>
+  )
+}
+
+/**
+ * Which course you are reading. A native select under a short visible label:
+ * it stays one button wide in the header on a phone, and the option list is
+ * the platform's own, so it works by keyboard and touch for free.
+ */
+function CourseSwitch() {
+  const { lang, meta } = useCourse()
+  const navigate = useNavigate()
+  return (
+    <label
+      className="relative grid h-7 min-w-7 cursor-pointer place-items-center rounded-lg px-1.5 text-xs font-medium uppercase sm:h-8 sm:min-w-8 sm:px-2"
+      style={{ color: 'var(--ink-soft)', border: '1px solid var(--edge)' }}
+      title={`Course: ${meta.name}`}
+    >
+      <span aria-hidden="true">{lang}</span>
+      <select
+        value={lang}
+        onChange={(e) => navigate(`/${e.target.value}`)}
+        aria-label="Course"
+        className="absolute inset-0 cursor-pointer opacity-0"
+      >
+        {languages.map((l) => (
+          <option key={l.id} value={l.id} disabled={l.status !== 'live'}>
+            {l.nativeName} · {l.name}{l.status !== 'live' ? ' (coming soon)' : ''}
+          </option>
+        ))}
+      </select>
+    </label>
   )
 }

@@ -1,0 +1,31 @@
+{
+  "id": "zh",
+  "name": "Chinese",
+  "nativeName": "中文",
+  "status": "planned",
+  "levels": [
+    {
+      "id": "HSK1",
+      "name": "Beginner"
+    },
+    {
+      "id": "HSK2",
+      "name": "Elementary"
+    },
+    {
+      "id": "HSK3",
+      "name": "Intermediate"
+    },
+    {
+      "id": "HSK4",
+      "name": "Upper intermediate"
+    }
+  ],
+  "tts": {
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-20%"
+  },
+  "features": {
+    "conjugation": false
+  }
+}

@@ -10,8 +10,8 @@ import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import {
-  zSourceText, zLexicon, zCurriculum, zAudioSidecar, zText, zGrammarMeta, zVerbSpecs,
-  type SourceText, type Text, type Token, type WordToken,
+  zSourceText, zLexicon, zCurriculum, zAudioSidecar, zText, zGrammarMeta, zVerbSpecs, zLanguage,
+  type Language, type SourceText, type Text, type Token, type WordToken,
   type Phrase, type LexiconEntry, type Curriculum, type AudioSidecar, type VerbEntry,
 } from '../../content/schema.ts'
 import { createConjugator, type VerbSpecs } from '../../engine/conjugate.ts'
@@ -20,6 +20,25 @@ import { tokenize, wordSurfaces, hashBody } from './tokenize.ts'
 
 export const ROOT = resolve(fileURLToPath(new URL('../..', import.meta.url)))
 const CONTENT = join(ROOT, 'content')
+
+/** content/<lang>/ — every path a course reads is relative to this. */
+export const courseDir = (lang: string) => join(CONTENT, lang)
+
+/**
+ * Every course that declares itself with a language.json, in id order.
+ * Planned courses are included, so the app can list them as coming soon;
+ * callers that compile filter to status 'live'.
+ */
+export function listLanguages(): Language[] {
+  return readdirSync(CONTENT)
+    .filter((d: string) => existsSync(join(CONTENT, d, 'language.json')))
+    .sort()
+    .map((d: string) => {
+      const lang = zLanguage.parse(readJson(join(CONTENT, d, 'language.json')))
+      if (lang.id !== d) throw new Error(`content/${d}/language.json declares id "${lang.id}" — it must match its folder`)
+      return lang
+    })
+}
 
 export interface Diagnostics { errors: string[]; warnings: string[] }
 
@@ -54,16 +73,18 @@ export interface CompiledCorpus {
   diagnostics: Diagnostics
 }
 
-export function compileAll(): CompiledCorpus {
+export function compileAll(language: Language): CompiledCorpus {
   const errors: string[] = []
   const warnings: string[] = []
+  const lang = language.id
+  const dir = courseDir(lang)
 
-  const curriculum = zCurriculum.parse(readJson(join(CONTENT, 'curriculum.json')))
-  const curated = zLexicon.parse(readJson(join(CONTENT, 'lexicon.json')))
+  const curriculum = zCurriculum.parse(readJson(join(dir, 'curriculum.json')))
+  const curated = zLexicon.parse(readJson(join(dir, 'lexicon.json')))
 
   // ---- load sources -------------------------------------------------------
   const sources = new Map<string, SourceText>()
-  for (const file of walkJson(join(CONTENT, 'texts'))) {
+  for (const file of walkJson(join(dir, 'texts'))) {
     const parsed = zSourceText.safeParse(readJson(file))
     if (!parsed.success) {
       for (const issue of parsed.error.issues) {
@@ -93,7 +114,7 @@ export function compileAll(): CompiledCorpus {
   for (const id of ordered) {
     const src = sources.get(id)
     if (!src) continue
-    const { text, errors: e, warnings: w } = compileText(src, curated)
+    const { text, errors: e, warnings: w } = compileText(src, curated, lang)
     errors.push(...e)
     warnings.push(...w)
     if (!text) continue
@@ -140,15 +161,17 @@ export function compileAll(): CompiledCorpus {
 
     // --- grammar cross-references ----------------------------------------
     for (const ref of src.grammarRefs) {
-      if (!grammar().ids.has(ref)) errors.push(`${id}: grammarRefs "${ref}" has no matching doc in content/grammar/`)
+      if (!grammar(lang).ids.has(ref)) errors.push(`${id}: grammarRefs "${ref}" has no matching doc in content/${lang}/grammar/`)
     }
 
     texts.push({ ...text, body: src.body, bodyHash: hashBody(src.body) })
   }
 
-  errors.push(...grammar().errors)
+  errors.push(...grammar(lang).errors)
 
-  const verbs = checkVerbs(texts, lexicon, curated, errors, warnings)
+  const verbs = language.features.conjugation
+    ? checkVerbs(lang, texts, lexicon, curated, errors, warnings)
+    : { specs: {}, entries: [] }
 
   return { texts, lexicon, curriculum, verbs, diagnostics: { errors, warnings } }
 }
@@ -163,13 +186,14 @@ const DETERMINERS = new Set(['el', 'un', 'una', 'unos', 'unas', 'del', 'mi', 'tu
  * asks for a form the engine gets wrong.
  */
 function checkVerbs(
+  lang: string,
   texts: CompiledText[],
   lexicon: CompiledCorpus['lexicon'],
   curated: Record<string, LexiconEntry>,
   errors: string[],
   warnings: string[],
 ): CompiledCorpus['verbs'] {
-  const parsed = zVerbSpecs.safeParse(readJson(join(CONTENT, 'verbs.json')))
+  const parsed = zVerbSpecs.safeParse(readJson(join(courseDir(lang), 'verbs.json')))
   if (!parsed.success) {
     for (const issue of parsed.error.issues) errors.push(`verbs.json: ${issue.path.join('.')} — ${issue.message}`)
     return { specs: {}, entries: [] }
@@ -211,7 +235,7 @@ function checkVerbs(
         const other = [...new Set(analyzer.analyze(w.s).map((a) => a.lemma))]
         errors.push(
           `${t.id}: "${w.s}" is tagged as a form of "${w.lemma}", but the engine cannot produce it` +
-            (other.length ? ` (it reads as: ${other.join(', ')})` : ' — fix content/verbs.json or the lemma')
+            (other.length ? ` (it reads as: ${other.join(', ')})` : ' — fix content/es/verbs.json or the lemma')
         )
       }
     }
@@ -254,11 +278,12 @@ function checkVerbs(
   return { specs, entries }
 }
 
-let _grammar: { ids: Set<string>; errors: string[] } | null = null
+const _grammar = new Map<string, { ids: Set<string>; errors: string[] }>()
 
 /** Parse every grammar page's frontmatter, so a bad category fails the check. */
-function grammar(): { ids: Set<string>; errors: string[] } {
-  if (_grammar) return _grammar
+function grammar(lang: string): { ids: Set<string>; errors: string[] } {
+  const hit = _grammar.get(lang)
+  if (hit) return hit
   const ids = new Set<string>()
   const errs: string[] = []
   const walk = (d: string) => {
@@ -290,14 +315,16 @@ function grammar(): { ids: Set<string>; errors: string[] } {
       ids.add(parsed.data.id)
     }
   }
-  walk(join(CONTENT, 'grammar'))
-  _grammar = { ids, errors: errs }
-  return _grammar
+  walk(join(courseDir(lang), 'grammar'))
+  const result = { ids, errors: errs }
+  _grammar.set(lang, result)
+  return result
 }
 
 export function compileText(
   src: SourceText,
-  curated: Record<string, LexiconEntry>
+  curated: Record<string, LexiconEntry>,
+  lang: string,
 ): { text: Text | null; errors: string[]; warnings: string[] } {
   const errors: string[] = []
   const warnings: string[] = []
@@ -338,7 +365,7 @@ export function compileText(
   if (missing.size) {
     errors.push(
       `${src.id}: ${missing.size} word(s) have no gloss: ${[...missing].sort().join(', ')}\n` +
-        `      -> add to content/lexicon.json (shared) or this text's "glosses" (context-specific)`
+        `      -> add to content/${lang}/lexicon.json (shared) or this text's "glosses" (context-specific)`
     )
   }
 
@@ -369,7 +396,7 @@ export function compileText(
   }
 
   // ---- attach audio if a sidecar exists and still matches the prose -------
-  const audio = loadAudio(src, wi, errors, warnings)
+  const audio = loadAudio(lang, src, wi, errors, warnings)
 
   const candidate = {
     id: src.id, level: src.level, unit: src.unit, order: src.order,
@@ -386,8 +413,8 @@ export function compileText(
   return { text: parsed.data, errors, warnings }
 }
 
-function loadAudio(src: SourceText, wordCount: number, errors: string[], warnings: string[]) {
-  const file = join(CONTENT, 'audio', `${src.id}.json`)
+function loadAudio(lang: string, src: SourceText, wordCount: number, errors: string[], warnings: string[]) {
+  const file = join(courseDir(lang), 'audio', `${src.id}.json`)
   if (!existsSync(file)) {
     warnings.push(`${src.id}: no audio yet — run: npm run content:audio`)
     return null
@@ -407,5 +434,5 @@ function loadAudio(src: SourceText, wordCount: number, errors: string[], warning
     errors.push(`${src.id}: audio has ${side.starts.length} timings for ${wordCount} words`)
     return null
   }
-  return { file: `audio/${src.id}.mp3`, voice: side.voice, rate: side.rate, duration: side.duration, starts: side.starts }
+  return { file: `audio/${lang}/${src.id}.mp3`, voice: side.voice, rate: side.rate, duration: side.duration, starts: side.starts }
 }

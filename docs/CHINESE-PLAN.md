@@ -153,8 +153,9 @@ Mandarin, across 7 test passages and 4 voices:
 - The schema keeps one shared core. Level becomes a per-language list instead of the hard-coded
   `A1`–`B2`, and the word token gains optional `py` (pinyin) and `chars` fields.
 - **Saved progress.** Spanish keeps its existing `localStorage` keys untouched, so there is
-  nothing to migrate and nothing to lose. Chinese uses `verba.zh.*` keys. Export and import carry
-  both courses.
+  nothing to migrate and nothing to lose. Chinese uses `verba.zh.*` keys. A backup holds one
+  course and says which. Importing it into the other course is refused with a message, and old
+  backups with no course are treated as Spanish.
 - **Routing.** `#/es/...` and `#/zh/...`, plus a language switch in the header that remembers the
   last course. Old `#/read/<id>` links redirect to `#/es/read/<id>`.
 
@@ -185,10 +186,16 @@ Each step is one commit and leaves the site working.
 
 - [x] **1. Audio probe.** `edge-tts` updated to 7.3.1, Spanish confirmed working, Mandarin probed.
   Character-position alignment is confirmed as necessary and workable (§2.4).
-- [ ] **2. Two-course refactor, no visible change.** `content/es/`, `language.json`,
+- [x] **2. Two-course refactor, no visible change.** `content/es/`, `language.json`,
   per-language build output, `#/es/` routes with redirects, a header switch (Chinese shown as
   "coming soon"). Exit: `content:check` and `test:conjugation` pass, the Spanish site is unchanged,
   and existing progress survives.
+  *Done.* The compiled Spanish output is byte-identical to before, apart from audio paths
+  (`audio/es/...`). Old links (`#/read/<id>`, `#/practice?unit=3`, ...) redirect. Progress saved
+  under the old keys loads unchanged. The only visible change is the course switch in the header.
+  To fit it, the phone header tightens its spacing and uses 28px buttons. Even before this change,
+  the header overflowed below about 368px wide (on 360px Android phones, for example), which is
+  still the case.
 - [ ] **3. Chinese content model.** Spaced tokenizer, schema additions, `hanzi.json`, the pinyin
   and character checks, 一/不 tone changes at build. Exit: one hand-written text passes, and the
   validator correctly fails on each new rule.

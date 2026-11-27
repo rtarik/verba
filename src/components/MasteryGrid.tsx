@@ -73,7 +73,7 @@ export function MasteryGrid() {
   }, [cells])
 
   const drill = (tense: TenseId, person: Person) =>
-    navigate(`/practice?cell=${tense}.${person}${filter === 'all' ? '' : `.${filter}`}`)
+    navigate(`/es/practice?cell=${tense}.${person}${filter === 'all' ? '' : `.${filter}`}`)
 
   const describe = (tense: TenseId, person: Person) => {
     const a = cellAt(tense, person)
@@ -87,7 +87,7 @@ export function MasteryGrid() {
   if (!totals.answers) {
     return (
       <p className="mt-2 text-sm" style={{ color: 'var(--ink-soft)' }}>
-        Nothing practised yet. <Link to="/practice" style={{ color: 'var(--accent)' }}>Start a drill →</Link> and every answer
+        Nothing practised yet. <Link to="/es/practice" style={{ color: 'var(--accent)' }}>Start a drill →</Link> and every answer
         fills in a grid here, showing where your conjugation is solid and where it slips.
       </p>
     )
@@ -104,7 +104,7 @@ export function MasteryGrid() {
         )}
       </p>
       <Link
-        to="/practice?weak=1"
+        to="/es/practice?weak=1"
         className="mt-3 inline-block rounded px-3 py-1.5 text-xs"
         style={{ background: 'var(--accent)', color: 'var(--paper)' }}
       >
