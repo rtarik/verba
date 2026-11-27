@@ -1,0 +1,50 @@
+{
+  "id": "hsk2-u8-06-wo-de-ai-hao",
+  "level": "HSK2",
+  "unit": 8,
+  "order": 6,
+  "title": "我的爱好",
+  "titleEn": "My hobby",
+  "blurbEn": "Football, the internet and a cat. Unit 8 put together.",
+  "grammarRefs": [
+    "result-complements",
+    "de-complement"
+  ],
+  "body": "你 的 爱好 是 什么 ？ 我 的 爱好 是 踢 足球 。 我 踢 得 不 太 好 ， 但是 我 很 喜欢 。 每 次 踢 完 球 ， 我 都 很 累 ， 也 很 高兴 。\n\n我 姐姐 的 爱好 是 上网 。 她 每 天 花 很 多 时间 上网 ， 看 电影 ， 跟 朋友 说话 什么的 。\n\n我 弟弟 还 是 个 小孩儿 ， 是 一 个 很 爱 笑 的 男孩儿 。 他 最 喜欢 跟 咪咪 玩 ， 手 里 经常 拿 着 一 个 小 球 。 这 个 球 是 他 送 给 咪咪 的 。\n\n小时候 我 也 很 喜欢 小 猫 。 但是 现在 我 有时 忘 了 给 咪咪 吃 东西 ， 弟弟 都 记得 ！",
+  "translationEn": "What’s your hobby? Mine is football. I don’t play very well, but I love it. Every time I finish a game I’m tired, but happy too.\n\nMy sister’s hobby is the internet. She spends hours online every day, watching films, chatting with friends and so on.\n\nMy brother is still a little kid, a boy who laughs a lot. He loves playing with Mimi best, and he’s often holding a little ball. He gave the ball to Mimi.\n\nI loved kittens too as a child. But now I sometimes forget to feed Mimi; my brother always remembers!",
+  "newLemmas": [
+    "爱好",
+    "球",
+    "上网",
+    "花",
+    "跟",
+    "什么的",
+    "小孩儿",
+    "男孩儿",
+    "手",
+    "忘",
+    "记得"
+  ],
+  "glosses": {
+    "还": {
+      "lemma": "还",
+      "gloss": "still",
+      "pos": "adverb",
+      "py": "hái"
+    }
+  },
+  "phrases": [
+    {
+      "s": "踢 完 球",
+      "gloss": "finish a game"
+    },
+    {
+      "s": "送 给 咪咪",
+      "gloss": "gave to Mimi"
+    },
+    {
+      "s": "给 咪咪 吃 东西",
+      "gloss": "feed Mimi"
+    }
+  ]
+}

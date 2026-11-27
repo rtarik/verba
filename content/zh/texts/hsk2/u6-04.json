@@ -1,0 +1,38 @@
+{
+  "id": "hsk2-u6-04-yun-dong",
+  "level": "HSK2",
+  "unit": 6,
+  "order": 4,
+  "title": "你喜欢什么运动？",
+  "titleEn": "What sports do you like?",
+  "blurbEn": "Football or basketball? Opinions with 觉得.",
+  "grammarRefs": [
+    "comparisons",
+    "ma-and-ne"
+  ],
+  "body": "我 很 喜欢 运动 。 星期二 和 星期五 下午 ， 我 和 同学 一起 踢 足球 。\n\n我 哥哥 最 喜欢 打 篮球 。 他 个子 高 ， 很 会 打 篮球 。 他 说 篮球 比 足球 好玩儿 ， 我 觉得 足球 比 篮球 好玩儿 。\n\n爸爸 说 ： “ 运动 对 你们 好 ， 你们 要 多 运动 ！ ”\n\n你 喜欢 什么 运动 ？ 足球 还是 篮球 ？",
+  "translationEn": "I love sport. On Tuesday and Friday afternoons I play football with my classmates.\n\nMy brother likes basketball best. He’s tall and very good at it. He says basketball is more fun than football; I think football is more fun than basketball.\n\nDad says: \"Exercise is good for you. You should do more of it!\"\n\nWhat sports do you like? Football or basketball?",
+  "newLemmas": [
+    "运动",
+    "踢",
+    "足球",
+    "篮球",
+    "觉得"
+  ],
+  "glosses": {
+    "对": {
+      "lemma": "对",
+      "gloss": "for, to (towards)",
+      "pos": "preposition",
+      "py": "duì",
+      "note": "对 + someone + adjective: 运动对你们好, sport is good for you."
+    }
+  },
+  "phrases": [
+    {
+      "s": "很 会 打 篮球",
+      "gloss": "is very good at basketball",
+      "note": "很会 + verb: good at doing it."
+    }
+  ]
+}

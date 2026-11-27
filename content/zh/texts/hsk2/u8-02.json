@@ -1,0 +1,48 @@
+{
+  "id": "hsk2-u8-02-kao-shi",
+  "level": "HSK2",
+  "unit": 8,
+  "order": 2,
+  "title": "明天有考试",
+  "titleEn": "There’s an exam tomorrow",
+  "blurbEn": "Revising and sitting an exam: finished, understood, got it wrong.",
+  "grammarRefs": [
+    "result-complements",
+    "de-complement"
+  ],
+  "body": "明天 有 中文 考试 。 晚上 ， 我 在 家 准备 考试 。\n\n我 打开 书 ， 看 了 两 个 小时 ， 都 看 完 了 。 有 一 个 词 我 没 看 懂 ， 哥哥 告诉 我 这 个 词 的 意思 。 看 完 书 ， 我 睡 了 一会儿 。\n\n考试 的 题 不 多 ， 我 很 快 就 做 完 了 。 但是 有 一 个 题 我 做 错 了 ， 有 一 个 字 我 也 写 错 了 。\n\n老师 说 ： “ 你 考 得 不错 ， 九十 分 ！ ” 我 是 第一 名 ！",
+  "translationEn": "There’s a Chinese exam tomorrow. In the evening I revise at home.\n\nI open my book and read for two hours until I have read it all. There is one word I don’t understand, and my brother tells me what it means. When I’ve finished reading, I sleep for a while.\n\nThe exam doesn’t have many questions, and I finish quickly. But I get one question wrong, and I write one character wrong as well.\n\nThe teacher says: \"You did well: ninety marks!\" I came first!",
+  "newLemmas": [
+    "考试",
+    "打开",
+    "完",
+    "词",
+    "懂",
+    "告诉",
+    "意思",
+    "睡",
+    "一会儿",
+    "题",
+    "错",
+    "考",
+    "分",
+    "名"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "看 完 了",
+      "gloss": "finished reading",
+      "note": "Verb + 完: the action is finished."
+    },
+    {
+      "s": "没 看 懂",
+      "gloss": "didn’t understand (reading it)",
+      "note": "Verb + 懂, negated with 没."
+    },
+    {
+      "s": "第一 名",
+      "gloss": "first place"
+    }
+  ]
+}

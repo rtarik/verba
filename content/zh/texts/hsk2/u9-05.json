@@ -1,0 +1,44 @@
+{
+  "id": "hsk2-u9-05-chao-shi",
+  "level": "HSK2",
+  "unit": 9,
+  "order": 5,
+  "title": "我家旁边的超市",
+  "titleEn": "The supermarket next door",
+  "blurbEn": "Left, right, upstairs, downstairs: finding your way around.",
+  "grammarRefs": [
+    "location",
+    "direction-complements"
+  ],
+  "body": "我 家 旁边 有 一 个 大 超市 。 从 我 家 出来 ， 往 右 走 五 分钟 就 到 了 。\n\n超市 里面 东西 很 多 。 左边 是 吃 的 ， 右边 是 穿 的 。 我 想 买 一 条 绿色 的 裤子 ， 裤子 在 右边 。\n\n超市 的 上面 是 一 个 电影院 ， 下面 有 很 多 小 店 。 我 经常 在 下面 吃 午饭 ， 吃 完 饭 再 走 上去 看 电影 。\n\n“ 不好意思 ， 洗手间 在 哪里 ？ ” “ 往 左 走 ， 在 超市 门 外 。 ”",
+  "translationEn": "There’s a big supermarket next to my home. Come out of my building, turn right and walk for five minutes, and you’re there.\n\nThe supermarket has lots of things. Food is on the left, clothes on the right. I want to buy a pair of green trousers; they’re on the right.\n\nAbove the supermarket there’s a cinema, and below it lots of little shops. I often have lunch downstairs, and after eating I go up to see a film.\n\n\"Excuse me, where is the toilet?\" \"Go left; it’s outside the supermarket door.\"",
+  "newLemmas": [
+    "超市",
+    "往",
+    "右",
+    "左边",
+    "右边",
+    "绿色",
+    "裤子",
+    "上面",
+    "电影院",
+    "下面",
+    "店",
+    "上去",
+    "洗手间",
+    "哪里",
+    "左",
+    "外"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "往 右 走",
+      "gloss": "go right"
+    },
+    {
+      "s": "走 上去",
+      "gloss": "go up"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "hsk2-u7-03-zai-huo-che-shang",
+  "level": "HSK2",
+  "unit": 7,
+  "order": 3,
+  "title": "在火车上",
+  "titleEn": "On the train",
+  "blurbEn": "Who is sitting, standing, reading or laughing: states with 着.",
+  "grammarRefs": [
+    "zhe",
+    "yijing-kuaiyao"
+  ],
+  "body": "今天 我 和 妈妈 坐 火车 去 看 奶奶 。 火车 上 人 很 多 ， 有的 人 坐 着 ， 有的 人 站 着 。\n\n我 旁边 的 先生 拿 着 一 本 书 ， 但是 他 没 看 ， 他 在 睡觉 。 一 个 小 女孩儿 穿 着 红色 的 衣服 ， 笑 着 和 她 妈妈 说话 。\n\n妈妈 看 着 外边 ， 我 听 着 歌 。\n\n火车 出 了 北京 ， 开 了 三 个 小时 。 妈妈 说 ： “ 快要 到 了 ！ ”",
+  "translationEn": "Today Mum and I are taking the train to see Grandma. The train is packed: some people are sitting, some are standing.\n\nThe man next to me is holding a book, but he isn’t reading it: he’s asleep. A little girl in red is laughing as she talks to her mum.\n\nMum looks out of the window; I listen to music.\n\nThe train leaves Beijing behind and runs on for three hours. Mum says: \"We’re nearly there!\"",
+  "newLemmas": [
+    "奶奶",
+    "有的",
+    "着",
+    "站",
+    "先生",
+    "拿",
+    "女孩儿",
+    "笑",
+    "说话",
+    "出",
+    "开",
+    "快要"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "笑 着 和 她 妈妈 说话",
+      "gloss": "laughing as she talks to her mum",
+      "note": "Verb + 着 before another verb: the way it is done."
+    }
+  ]
+}

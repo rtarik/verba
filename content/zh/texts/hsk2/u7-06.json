@@ -1,0 +1,33 @@
+{
+  "id": "hsk2-u7-06-lv-you-hen-you-yi-si",
+  "level": "HSK2",
+  "unit": 7,
+  "order": 6,
+  "title": "旅游很有意思",
+  "titleEn": "Travelling is fun",
+  "blurbEn": "Planes, buses and long walks. Unit 7 put together.",
+  "grammarRefs": [
+    "guo",
+    "yijing-kuaiyao"
+  ],
+  "body": "我 小时候 没 坐 过 飞机 ， 也 没 去 过 外国 。 我 第一 次 出国 是 十二 岁 的 时候 。\n\n从 十二 岁 开始 ， 我 每 年 都 和 爸爸 妈妈 去 旅游 。 现在 我 已经 坐 过 二十 多 次 飞机 了 。\n\n我 觉得 旅游 非常 有意思 。 坐 公交车 ， 走 很 长 的 路 ， 找 酒店 ， 都 很 有意思 。\n\n但是 坐 飞机 没意思 ： 十 个 小时 ， 我 都 在 坐 着 ！\n\n你 呢 ？ 你 去 过 哪儿 ？",
+  "translationEn": "As a child I had never been on a plane or been abroad. The first time I went abroad I was twelve.\n\nSince I was twelve, I have gone on holiday with Mum and Dad every year. I have flown more than twenty times now.\n\nI think travelling is great fun. Taking buses, walking long roads, finding a hotel: it’s all fun.\n\nBut flying is boring: ten hours, sitting the whole time!\n\nAnd you? Where have you been?",
+  "newLemmas": [
+    "小时候",
+    "出国",
+    "开始",
+    "有意思",
+    "公交车",
+    "路",
+    "找",
+    "没意思"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "从 十二 岁 开始",
+      "gloss": "since I was twelve",
+      "note": "从 … 开始: starting from …."
+    }
+  ]
+}

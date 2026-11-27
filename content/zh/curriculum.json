@@ -121,7 +121,14 @@
         "approximate numbers with 多"
       ],
       "summaryEn": "Comparing people and things.",
-      "textIds": []
+      "textIds": [
+        "hsk2-u6-01-wo-bi-ge-ge-gao",
+        "hsk2-u6-02-yan-se",
+        "hsk2-u6-03-xia-xue-le",
+        "hsk2-u6-04-yun-dong",
+        "hsk2-u6-05-bei-jing-hen-da",
+        "hsk2-u6-06-wo-men-san-ge-ren"
+      ]
     },
     {
       "unit": 7,
@@ -135,7 +142,14 @@
         "快要…了"
       ],
       "summaryEn": "Experiences, things in progress, and what is about to happen.",
-      "textIds": []
+      "textIds": [
+        "hsk2-u7-01-ni-qu-guo-chang-cheng-ma",
+        "hsk2-u7-02-qu-lv-you",
+        "hsk2-u7-03-zai-huo-che-shang",
+        "hsk2-u7-04-cong-che-zhan-dao-jiu-dian",
+        "hsk2-u7-05-wei-ma-ma",
+        "hsk2-u7-06-lv-you-hen-you-yi-si"
+      ]
     },
     {
       "unit": 8,
@@ -149,7 +163,14 @@
         "地"
       ],
       "summaryEn": "How things are done, and whether they got done.",
-      "textIds": []
+      "textIds": [
+        "hsk2-u8-01-ta-shuo-de-hen-kuai",
+        "hsk2-u8-02-kao-shi",
+        "hsk2-u8-03-wo-men-de-xue-xiao",
+        "hsk2-u8-04-jie-shao-zi-ji",
+        "hsk2-u8-05-ye-ye-nai-nai",
+        "hsk2-u8-06-wo-de-ai-hao"
+      ]
     },
     {
       "unit": 9,
@@ -164,7 +185,14 @@
         "别"
       ],
       "summaryEn": "Coming and going, and explaining why. Finishes HSK 2.",
-      "textIds": []
+      "textIds": [
+        "hsk2-u9-01-shi-zuo-huo-che-lai-de",
+        "hsk2-u9-02-jin-lai-ba",
+        "hsk2-u9-03-wo-sheng-bing-le",
+        "hsk2-u9-04-zai-fan-guan",
+        "hsk2-u9-05-chao-shi",
+        "hsk2-u9-06-wo-men-yi-jia"
+      ]
     },
     {
       "unit": 10,

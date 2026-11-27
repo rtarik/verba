@@ -1,0 +1,37 @@
+{
+  "id": "hsk2-u7-05-wei-ma-ma",
+  "level": "HSK2",
+  "unit": 7,
+  "order": 5,
+  "title": "喂，妈妈！",
+  "titleEn": "Hello, Mum!",
+  "blurbEn": "A phone call from the Great Wall: 已经 and 快要…了.",
+  "grammarRefs": [
+    "yijing-kuaiyao",
+    "le"
+  ],
+  "body": "“ 喂 ， 妈妈 ， 是 我 ！ 我们 已经 到 长城 了 。 ”\n\n“ 这么 早 ！ ”\n\n“ 是 啊 ， 我们 早上 六 点 就 出门 了 。 长城 的 门票 不 贵 ， 我们 买 了 两 张 票 。 人 也 不 多 。 ”\n\n“ 累 不 累 ？ ”\n\n“ 我们 已经 走 了 两 个 小时 了 ， 有点儿 累 ， 但是 长城 太 漂亮 了 ！ ”\n\n“ 晚上 回 家 吗 ？ ”\n\n“ 回 ！ 我们 晚上 九 点 到 家 。 火车 快要 开 了 ， 妈妈 ， 晚上 见 ！ ”",
+  "translationEn": "\"Hello, Mum, it’s me! We’re already at the Great Wall.\"\n\n\"So early!\"\n\n\"Yes, we left home at six this morning. Tickets for the Great Wall aren’t expensive; we bought two. And there aren’t many people.\"\n\n\"Are you tired?\"\n\n\"We’ve been walking for two hours already, so a bit, but the Great Wall is so beautiful!\"\n\n\"Are you coming home tonight?\"\n\n\"Yes! We get home at nine this evening. The train’s about to leave. See you tonight, Mum!\"",
+  "newLemmas": [
+    "喂",
+    "已经",
+    "这么",
+    "早",
+    "出门",
+    "门票",
+    "票",
+    "见"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "已经 走 了 两 个 小时 了",
+      "gloss": "have been walking for two hours already",
+      "note": "Two 了: the walking happened, and it is still going on."
+    },
+    {
+      "s": "快要 开 了",
+      "gloss": "is about to leave"
+    }
+  ]
+}

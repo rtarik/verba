@@ -1,0 +1,48 @@
+{
+  "id": "hsk2-u8-05-ye-ye-nai-nai",
+  "level": "HSK2",
+  "unit": 8,
+  "order": 5,
+  "title": "爷爷和奶奶",
+  "titleEn": "Grandpa and Grandma",
+  "blurbEn": "Slow walks and bird paintings: doubled words, and 地 before a verb.",
+  "grammarRefs": [
+    "reduplication",
+    "de-complement"
+  ],
+  "body": "爷爷 和 奶奶 都 七十 多 岁 了 。 奶奶 身体 很 好 ， 每 天 早上 都 去 公园 慢慢 地 走 一会儿 。\n\n爷爷 身体 不 太 好 ， 他 经常 生病 。 上 个 星期 他 不 舒服 ， 我们 和 他 去 医院 看病 。 医生 给 了 他 一些 药 。\n\n我 是 小学生 的 时候 ， 奶奶 每 天 都 送 我 上学 。\n\n奶奶 很 喜欢 画 鸟 ， 她 画 得 非常 好 。 我 去 看 她 的 时候 ， 她 高兴 地 说 ： “ 来 ， 看看 我 画 的 鸟 ！ ”\n\n爷爷 不 想 动 。 他 说 ： “ 你们 去 走走 吧 ， 我 在 家 看看 书 。 ”",
+  "translationEn": "Grandpa and Grandma are both over seventy. Grandma is in good health: every morning she goes to the park for a slow walk.\n\nGrandpa’s health isn’t so good; he’s often ill. Last week he felt unwell, and we went with him to see the doctor at the hospital. The doctor gave him some medicine.\n\nWhen I was at primary school, Grandma took me to school every day.\n\nGrandma loves painting birds, and she paints them beautifully. When I visit her, she says happily: \"Come and have a look at the birds I’ve painted!\"\n\nGrandpa doesn’t want to move. He says: \"You go for a walk; I’ll stay home and read a bit.\"",
+  "newLemmas": [
+    "爷爷",
+    "身体",
+    "慢慢",
+    "地",
+    "生病",
+    "舒服",
+    "看病",
+    "药",
+    "小学生",
+    "送",
+    "画",
+    "鸟",
+    "看看",
+    "动",
+    "走走"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "慢慢 地 走",
+      "gloss": "walk slowly"
+    },
+    {
+      "s": "高兴 地 说",
+      "gloss": "says happily"
+    },
+    {
+      "s": "我 画 的 鸟",
+      "gloss": "the birds I painted",
+      "note": "A whole clause + 的 before a noun describes it."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "hsk2-u6-06-wo-men-san-ge-ren",
+  "level": "HSK2",
+  "unit": 6,
+  "order": 6,
+  "title": "我们三个人",
+  "titleEn": "The three of us",
+  "blurbEn": "Li Yue, David and Wang Ming compared. Unit 6 put together.",
+  "grammarRefs": [
+    "comparisons",
+    "big-numbers"
+  ],
+  "body": "李月 、 大卫 和 我 是 好 朋友 。 李月 姓 李 ， 我 姓 王 。 大卫 是 英国人 ， 大卫 是 他 的 中文 名字 。\n\n大卫 和 我 都 十五 岁 ， 但是 他 比 我 大 两 个 月 。 李月 比 我们 小 一点儿 。\n\n谁 最 爱 看 书 ？ 是 李月 ！ 她 一 个 星期 看 两 本 书 。 我 看 的 书 比 她 少 多 了 ， 没有 她 的 一半 。\n\n谁 最 爱 吃 ？ 是 大卫 ！ 每 次 吃 饭 ， 他 都 说 ： “ 我 还 想 再 吃 一点儿 ！ ”",
+  "translationEn": "Li Yue, David and I are good friends. Li Yue’s surname is Li, mine is Wang. David is British; 大卫 is his Chinese name.\n\nDavid and I are both fifteen, but he is two months older than me. Li Yue is a little younger than us.\n\nWho loves reading most? Li Yue! She reads two books a week. I read far fewer than her, not even half as many.\n\nWho loves eating most? David! Every meal, he says: \"I’d like a bit more!\"",
+  "newLemmas": [
+    "姓",
+    "少",
+    "一半",
+    "次",
+    "饭",
+    "再"
+  ],
+  "glosses": {},
+  "phrases": []
+}

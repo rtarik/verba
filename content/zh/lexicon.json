@@ -1427,7 +1427,7 @@
     "lemma": "出去",
     "gloss": "to go out",
     "pos": "verb",
-    "py": "chū qù",
+    "py": "chū qu",
     "level": "HSK2"
   },
   "上午": {
@@ -1874,5 +1874,2048 @@
     "py": "zì",
     "level": "HSK1",
     "note": "汉字 is a Chinese character; 字 on its own, any character or written word."
+  },
+  "比": {
+    "lemma": "比",
+    "gloss": "than; compared with",
+    "pos": "preposition",
+    "py": "bǐ",
+    "level": "HSK2",
+    "note": "A 比 B + adjective: 哥哥比我大, my brother is older than me."
+  },
+  "个子": {
+    "lemma": "个子",
+    "gloss": "height, build",
+    "pos": "noun",
+    "py": "gè zi",
+    "level": "HSK2",
+    "note": "个子高, tall."
+  },
+  "最": {
+    "lemma": "最",
+    "gloss": "most",
+    "pos": "adverb",
+    "py": "zuì",
+    "level": "HSK2",
+    "note": "Before an adjective or verb: 最高 tallest, 最喜欢 like best."
+  },
+  "一点儿": {
+    "lemma": "一点儿",
+    "gloss": "a little",
+    "pos": "numeral",
+    "py": "yī diǎnr",
+    "level": "HSK1",
+    "note": "After an adjective it compares: 高一点儿, a bit taller."
+  },
+  "那么": {
+    "lemma": "那么",
+    "gloss": "so, that (much)",
+    "pos": "pronoun",
+    "py": "nà me",
+    "level": "HSK2",
+    "note": "没有爸爸那么高: not as tall as Dad."
+  },
+  "快": {
+    "lemma": "快",
+    "gloss": "fast",
+    "pos": "adjective",
+    "py": "kuài",
+    "level": "HSK2"
+  },
+  "每": {
+    "lemma": "每",
+    "gloss": "every",
+    "pos": "pronoun",
+    "py": "měi",
+    "level": "HSK2",
+    "note": "Usually with 都 before the verb: 每天都去."
+  },
+  "玩": {
+    "lemma": "玩",
+    "gloss": "to play",
+    "pos": "verb",
+    "py": "wán",
+    "level": "HSK1"
+  },
+  "商场": {
+    "lemma": "商场",
+    "gloss": "shopping centre",
+    "pos": "noun",
+    "py": "shāng chǎng",
+    "level": "HSK2"
+  },
+  "衣服": {
+    "lemma": "衣服",
+    "gloss": "clothes",
+    "pos": "noun",
+    "py": "yī fu",
+    "level": "HSK1"
+  },
+  "件": {
+    "lemma": "件",
+    "gloss": "(measure word for clothes and matters)",
+    "pos": "measure word",
+    "py": "jiàn",
+    "level": "HSK1",
+    "note": "一件衣服, a piece of clothing."
+  },
+  "白色": {
+    "lemma": "白色",
+    "gloss": "white",
+    "pos": "noun",
+    "py": "bái sè",
+    "level": "HSK2"
+  },
+  "还是": {
+    "lemma": "还是",
+    "gloss": "or (in questions)",
+    "pos": "conjunction",
+    "py": "hái shi",
+    "level": "HSK2",
+    "note": "In a question offering a choice: 红色还是白色？ Red or white?"
+  },
+  "红色": {
+    "lemma": "红色",
+    "gloss": "red",
+    "pos": "noun",
+    "py": "hóng sè",
+    "level": "HSK2"
+  },
+  "颜色": {
+    "lemma": "颜色",
+    "gloss": "colour",
+    "pos": "noun",
+    "py": "yán sè",
+    "level": "HSK2"
+  },
+  "黑色": {
+    "lemma": "黑色",
+    "gloss": "black",
+    "pos": "noun",
+    "py": "hēi sè",
+    "level": "HSK2"
+  },
+  "穿": {
+    "lemma": "穿",
+    "gloss": "to wear, to put on",
+    "pos": "verb",
+    "py": "chuān",
+    "level": "HSK1"
+  },
+  "雪": {
+    "lemma": "雪",
+    "gloss": "snow",
+    "pos": "noun",
+    "py": "xuě",
+    "level": "HSK1"
+  },
+  "下雪": {
+    "lemma": "下雪",
+    "gloss": "to snow",
+    "pos": "verb",
+    "py": "xià xuě",
+    "level": "HSK1",
+    "note": "Like 下雨: \"fall snow\"."
+  },
+  "外边": {
+    "lemma": "外边",
+    "gloss": "outside",
+    "pos": "localizer",
+    "py": "wài bian",
+    "level": "HSK1"
+  },
+  "非常": {
+    "lemma": "非常",
+    "gloss": "very, extremely",
+    "pos": "adverb",
+    "py": "fēi cháng",
+    "level": "HSK1"
+  },
+  "中午": {
+    "lemma": "中午",
+    "gloss": "noon, midday",
+    "pos": "noun",
+    "py": "zhōng wǔ",
+    "level": "HSK1"
+  },
+  "晴": {
+    "lemma": "晴",
+    "gloss": "clear, sunny",
+    "pos": "adjective",
+    "py": "qíng",
+    "level": "HSK2"
+  },
+  "去年": {
+    "lemma": "去年",
+    "gloss": "last year",
+    "pos": "noun",
+    "py": "qù nián",
+    "level": "HSK1"
+  },
+  "这个": {
+    "lemma": "这个",
+    "gloss": "this (one)",
+    "pos": "pronoun",
+    "py": "zhè ge",
+    "level": "HSK1",
+    "note": "Often said zhèige."
+  },
+  "时候": {
+    "lemma": "时候",
+    "gloss": "time, moment",
+    "pos": "noun",
+    "py": "shí hou",
+    "level": "HSK1",
+    "note": "…的时候, when …"
+  },
+  "阴": {
+    "lemma": "阴",
+    "gloss": "overcast, cloudy",
+    "pos": "adjective",
+    "py": "yīn",
+    "level": "HSK2"
+  },
+  "可能": {
+    "lemma": "可能",
+    "gloss": "maybe; possible",
+    "pos": "adverb",
+    "py": "kě néng",
+    "level": "HSK2",
+    "note": "Before the verb: 明天可能下雪, it may snow tomorrow."
+  },
+  "运动": {
+    "lemma": "运动",
+    "gloss": "sport, exercise; to exercise",
+    "pos": "noun",
+    "py": "yùn dòng",
+    "level": "HSK2"
+  },
+  "踢": {
+    "lemma": "踢",
+    "gloss": "to kick, to play (football)",
+    "pos": "verb",
+    "py": "tī",
+    "level": "HSK2"
+  },
+  "足球": {
+    "lemma": "足球",
+    "gloss": "football",
+    "pos": "noun",
+    "py": "zú qiú",
+    "level": "HSK2",
+    "note": "踢足球, to play football (\"kick foot-ball\")."
+  },
+  "篮球": {
+    "lemma": "篮球",
+    "gloss": "basketball",
+    "pos": "noun",
+    "py": "lán qiú",
+    "level": "HSK2",
+    "note": "打篮球, to play basketball."
+  },
+  "觉得": {
+    "lemma": "觉得",
+    "gloss": "to think, to feel",
+    "pos": "verb",
+    "py": "jué de",
+    "level": "HSK1",
+    "note": "For opinions: 我觉得足球比篮球好玩儿."
+  },
+  "千": {
+    "lemma": "千",
+    "gloss": "thousand",
+    "pos": "numeral",
+    "py": "qiān",
+    "level": "HSK1"
+  },
+  "万": {
+    "lemma": "万",
+    "gloss": "ten thousand",
+    "pos": "numeral",
+    "py": "wàn",
+    "level": "HSK2",
+    "note": "Chinese counts large numbers in ten-thousands: 两千万 is 2,000 × 10,000 = 20 million."
+  },
+  "年": {
+    "lemma": "年",
+    "gloss": "year",
+    "pos": "noun",
+    "py": "nián",
+    "level": "HSK1"
+  },
+  "地铁": {
+    "lemma": "地铁",
+    "gloss": "underground, metro",
+    "pos": "noun",
+    "py": "dì tiě",
+    "level": "HSK2",
+    "note": "地 (ground) + 铁 (iron)."
+  },
+  "上学": {
+    "lemma": "上学",
+    "gloss": "to go to school",
+    "pos": "verb",
+    "py": "shàng xué",
+    "level": "HSK1"
+  },
+  "公园": {
+    "lemma": "公园",
+    "gloss": "park",
+    "pos": "noun",
+    "py": "gōng yuán",
+    "level": "HSK2"
+  },
+  "跑步": {
+    "lemma": "跑步",
+    "gloss": "to run, to jog",
+    "pos": "verb",
+    "py": "pǎo bù",
+    "level": "HSK2"
+  },
+  "小朋友": {
+    "lemma": "小朋友",
+    "gloss": "child, little one",
+    "pos": "noun",
+    "py": "xiǎo péng you",
+    "level": "HSK1",
+    "note": "A friendly word for children."
+  },
+  "姓": {
+    "lemma": "姓",
+    "gloss": "to be surnamed; surname",
+    "pos": "verb",
+    "py": "xìng",
+    "level": "HSK2",
+    "note": "我姓王: my surname is Wang."
+  },
+  "少": {
+    "lemma": "少",
+    "gloss": "few, little",
+    "pos": "adjective",
+    "py": "shǎo",
+    "level": "HSK1"
+  },
+  "一半": {
+    "lemma": "一半",
+    "gloss": "half",
+    "pos": "numeral",
+    "py": "yī bàn",
+    "level": "HSK1"
+  },
+  "次": {
+    "lemma": "次",
+    "gloss": "time (occurrence)",
+    "pos": "measure word",
+    "py": "cì",
+    "level": "HSK2",
+    "note": "每次, every time. 两次, twice."
+  },
+  "再": {
+    "lemma": "再",
+    "gloss": "again; more",
+    "pos": "adverb",
+    "py": "zài",
+    "level": "HSK1",
+    "note": "Before the verb: 再吃一点儿, eat a bit more."
+  },
+  "李": {
+    "lemma": "李",
+    "gloss": "Li (surname)",
+    "pos": "name",
+    "py": "Lǐ",
+    "note": "One of the most common surnames."
+  },
+  "王": {
+    "lemma": "王",
+    "gloss": "Wang (surname)",
+    "pos": "name",
+    "py": "Wáng",
+    "note": "One of the most common surnames."
+  },
+  "饭": {
+    "lemma": "饭",
+    "gloss": "meal; cooked rice",
+    "pos": "noun",
+    "py": "fàn",
+    "level": "HSK1",
+    "note": "吃饭, to eat, to have a meal."
+  },
+  "过": {
+    "lemma": "过",
+    "gloss": "(have) ever done",
+    "pos": "particle",
+    "py": "guo",
+    "level": "HSK2",
+    "note": "Verb + 过: you have had the experience. 我去过长城, I have been to the Great Wall. Negative: 没 + verb + 过."
+  },
+  "长城": {
+    "lemma": "长城",
+    "gloss": "the Great Wall",
+    "pos": "noun",
+    "py": "Cháng chéng",
+    "level": null,
+    "note": "长 (long) + 城 (city wall)."
+  },
+  "长": {
+    "lemma": "长",
+    "gloss": "long",
+    "pos": "adjective",
+    "py": "cháng",
+    "level": "HSK2"
+  },
+  "离": {
+    "lemma": "离",
+    "gloss": "from (distance)",
+    "pos": "preposition",
+    "py": "lí",
+    "level": "HSK2",
+    "note": "A 离 B 远/近: how far A is from B. 长城离这儿远吗？"
+  },
+  "这儿": {
+    "lemma": "这儿",
+    "gloss": "here",
+    "pos": "pronoun",
+    "py": "zhèr",
+    "level": "HSK1"
+  },
+  "那儿": {
+    "lemma": "那儿",
+    "gloss": "there",
+    "pos": "pronoun",
+    "py": "nàr",
+    "level": "HSK1"
+  },
+  "火车": {
+    "lemma": "火车",
+    "gloss": "train",
+    "pos": "noun",
+    "py": "huǒ chē",
+    "level": "HSK1",
+    "note": "火 (fire) + 车 (vehicle): the old steam train."
+  },
+  "小时": {
+    "lemma": "小时",
+    "gloss": "hour",
+    "pos": "noun",
+    "py": "xiǎo shí",
+    "level": "HSK1",
+    "note": "两个小时, two hours."
+  },
+  "就": {
+    "lemma": "就",
+    "gloss": "then; already, just",
+    "pos": "adverb",
+    "py": "jiù",
+    "level": "HSK2",
+    "note": "Before the verb, says it happens sooner or more easily than you might think: 两个小时就到了, you are there in just two hours."
+  },
+  "到": {
+    "lemma": "到",
+    "gloss": "to arrive; to (a place)",
+    "pos": "verb",
+    "py": "dào",
+    "level": "HSK1"
+  },
+  "准备": {
+    "lemma": "准备",
+    "gloss": "to plan to; to prepare",
+    "pos": "verb",
+    "py": "zhǔn bèi",
+    "level": "HSK2"
+  },
+  "旅游": {
+    "lemma": "旅游",
+    "gloss": "to travel, to go on holiday",
+    "pos": "verb",
+    "py": "lǚ yóu",
+    "level": "HSK2"
+  },
+  "英国": {
+    "lemma": "英国",
+    "gloss": "Britain, the UK",
+    "pos": "noun",
+    "py": "Yīng guó",
+    "level": null
+  },
+  "外国": {
+    "lemma": "外国",
+    "gloss": "foreign country; abroad",
+    "pos": "noun",
+    "py": "wài guó",
+    "level": "HSK2"
+  },
+  "网上": {
+    "lemma": "网上",
+    "gloss": "online",
+    "pos": "noun",
+    "py": "wǎng shàng",
+    "level": "HSK2",
+    "note": "网 (net) + 上 (on)."
+  },
+  "机票": {
+    "lemma": "机票",
+    "gloss": "plane ticket",
+    "pos": "noun",
+    "py": "jī piào",
+    "level": "HSK2"
+  },
+  "飞机": {
+    "lemma": "飞机",
+    "gloss": "aeroplane",
+    "pos": "noun",
+    "py": "fēi jī",
+    "level": "HSK1",
+    "note": "飞 (to fly) + 机 (machine)."
+  },
+  "晚": {
+    "lemma": "晚",
+    "gloss": "late",
+    "pos": "adjective",
+    "py": "wǎn",
+    "level": "HSK1",
+    "note": "英国比北京晚八个小时: Britain is eight hours behind Beijing."
+  },
+  "出租车": {
+    "lemma": "出租车",
+    "gloss": "taxi",
+    "pos": "noun",
+    "py": "chū zū chē",
+    "level": "HSK1",
+    "note": "出租 (to hire out) + 车."
+  },
+  "机场": {
+    "lemma": "机场",
+    "gloss": "airport",
+    "pos": "noun",
+    "py": "jī chǎng",
+    "level": "HSK2"
+  },
+  "奶奶": {
+    "lemma": "奶奶",
+    "gloss": "grandma (father’s mother)",
+    "pos": "noun",
+    "py": "nǎi nai",
+    "level": "HSK2"
+  },
+  "有的": {
+    "lemma": "有的",
+    "gloss": "some",
+    "pos": "pronoun",
+    "py": "yǒu de",
+    "level": "HSK1",
+    "note": "有的人…，有的人…: some people …, others …."
+  },
+  "着": {
+    "lemma": "着",
+    "gloss": "(a lasting state)",
+    "pos": "particle",
+    "py": "zhe",
+    "level": "HSK2",
+    "note": "Verb + 着: a state that goes on. 坐着 sitting, 拿着 holding, 穿着 wearing."
+  },
+  "站": {
+    "lemma": "站",
+    "gloss": "to stand",
+    "pos": "verb",
+    "py": "zhàn",
+    "level": "HSK2"
+  },
+  "先生": {
+    "lemma": "先生",
+    "gloss": "Mr; gentleman",
+    "pos": "noun",
+    "py": "xiān sheng",
+    "level": "HSK1"
+  },
+  "拿": {
+    "lemma": "拿",
+    "gloss": "to hold, to take",
+    "pos": "verb",
+    "py": "ná",
+    "level": "HSK2"
+  },
+  "女孩儿": {
+    "lemma": "女孩儿",
+    "gloss": "girl",
+    "pos": "noun",
+    "py": "nǚ háir",
+    "level": "HSK2"
+  },
+  "笑": {
+    "lemma": "笑",
+    "gloss": "to smile, to laugh",
+    "pos": "verb",
+    "py": "xiào",
+    "level": "HSK2"
+  },
+  "说话": {
+    "lemma": "说话",
+    "gloss": "to talk, to speak",
+    "pos": "verb",
+    "py": "shuō huà",
+    "level": "HSK1"
+  },
+  "开": {
+    "lemma": "开",
+    "gloss": "to drive; (of a train or car) to go, to leave; to open",
+    "pos": "verb",
+    "py": "kāi",
+    "level": "HSK1"
+  },
+  "快要": {
+    "lemma": "快要",
+    "gloss": "about to",
+    "pos": "adverb",
+    "py": "kuài yào",
+    "level": "HSK2",
+    "note": "快要…了: something is about to happen."
+  },
+  "车站": {
+    "lemma": "车站",
+    "gloss": "station",
+    "pos": "noun",
+    "py": "chē zhàn",
+    "level": "HSK2"
+  },
+  "从": {
+    "lemma": "从",
+    "gloss": "from",
+    "pos": "preposition",
+    "py": "cóng",
+    "level": "HSK2",
+    "note": "从 A 到 B: from A to B."
+  },
+  "酒店": {
+    "lemma": "酒店",
+    "gloss": "hotel",
+    "pos": "noun",
+    "py": "jiǔ diàn",
+    "level": "HSK2"
+  },
+  "走路": {
+    "lemma": "走路",
+    "gloss": "to walk, to go on foot",
+    "pos": "verb",
+    "py": "zǒu lù",
+    "level": "HSK2"
+  },
+  "分钟": {
+    "lemma": "分钟",
+    "gloss": "minute",
+    "pos": "noun",
+    "py": "fēn zhōng",
+    "level": "HSK1",
+    "note": "二十分钟, twenty minutes."
+  },
+  "累": {
+    "lemma": "累",
+    "gloss": "tired",
+    "pos": "adjective",
+    "py": "lèi",
+    "level": "HSK2"
+  },
+  "等": {
+    "lemma": "等",
+    "gloss": "to wait (for)",
+    "pos": "verb",
+    "py": "děng",
+    "level": "HSK2"
+  },
+  "走": {
+    "lemma": "走",
+    "gloss": "to walk; to go",
+    "pos": "verb",
+    "py": "zǒu",
+    "level": "HSK2"
+  },
+  "喂": {
+    "lemma": "喂",
+    "gloss": "hello (on the phone)",
+    "pos": "interjection",
+    "py": "wèi",
+    "level": "HSK1",
+    "note": "Often said wéi when answering."
+  },
+  "已经": {
+    "lemma": "已经",
+    "gloss": "already",
+    "pos": "adverb",
+    "py": "yǐ jīng",
+    "level": "HSK2",
+    "note": "Usually with 了: 我们已经到了, we have already arrived."
+  },
+  "这么": {
+    "lemma": "这么",
+    "gloss": "so, this (much)",
+    "pos": "pronoun",
+    "py": "zhè me",
+    "level": "HSK2"
+  },
+  "早": {
+    "lemma": "早",
+    "gloss": "early",
+    "pos": "adjective",
+    "py": "zǎo",
+    "level": "HSK1"
+  },
+  "出门": {
+    "lemma": "出门",
+    "gloss": "to go out, to leave home",
+    "pos": "verb",
+    "py": "chū mén",
+    "level": "HSK2"
+  },
+  "门票": {
+    "lemma": "门票",
+    "gloss": "entrance ticket",
+    "pos": "noun",
+    "py": "mén piào",
+    "level": "HSK2"
+  },
+  "见": {
+    "lemma": "见",
+    "gloss": "to see, to meet",
+    "pos": "verb",
+    "py": "jiàn",
+    "level": "HSK1",
+    "note": "晚上见, see you this evening."
+  },
+  "小时候": {
+    "lemma": "小时候",
+    "gloss": "as a child, in childhood",
+    "pos": "noun",
+    "py": "xiǎo shí hou",
+    "level": "HSK2"
+  },
+  "出国": {
+    "lemma": "出国",
+    "gloss": "to go abroad",
+    "pos": "verb",
+    "py": "chū guó",
+    "level": "HSK2"
+  },
+  "有意思": {
+    "lemma": "有意思",
+    "gloss": "interesting, fun",
+    "pos": "adjective",
+    "py": "yǒu yì si",
+    "level": "HSK2",
+    "note": "\"Has meaning\"."
+  },
+  "没意思": {
+    "lemma": "没意思",
+    "gloss": "boring",
+    "pos": "adjective",
+    "py": "méi yì si",
+    "level": "HSK2"
+  },
+  "公交车": {
+    "lemma": "公交车",
+    "gloss": "bus",
+    "pos": "noun",
+    "py": "gōng jiāo chē",
+    "level": "HSK2"
+  },
+  "路": {
+    "lemma": "路",
+    "gloss": "road, way",
+    "pos": "noun",
+    "py": "lù",
+    "level": "HSK2"
+  },
+  "找": {
+    "lemma": "找",
+    "gloss": "to look for",
+    "pos": "verb",
+    "py": "zhǎo",
+    "level": "HSK1"
+  },
+  "开始": {
+    "lemma": "开始",
+    "gloss": "to begin, to start",
+    "pos": "verb",
+    "py": "kāi shǐ",
+    "level": "HSK2"
+  },
+  "学": {
+    "lemma": "学",
+    "gloss": "to learn, to study",
+    "pos": "verb",
+    "py": "xué",
+    "level": "HSK1"
+  },
+  "得": {
+    "lemma": "得",
+    "gloss": "(links a verb to how well it is done)",
+    "pos": "particle",
+    "py": "de",
+    "level": "HSK2",
+    "note": "Verb + 得 + description: 他说得很快, he speaks fast."
+  },
+  "不错": {
+    "lemma": "不错",
+    "gloss": "not bad, pretty good",
+    "pos": "adjective",
+    "py": "bù cuò",
+    "level": "HSK2"
+  },
+  "错": {
+    "lemma": "错",
+    "gloss": "wrong",
+    "pos": "adjective",
+    "py": "cuò",
+    "level": "HSK2",
+    "note": "After a verb: 写错, to write wrongly."
+  },
+  "慢": {
+    "lemma": "慢",
+    "gloss": "slow",
+    "pos": "adjective",
+    "py": "màn",
+    "level": "HSK2"
+  },
+  "经常": {
+    "lemma": "经常",
+    "gloss": "often",
+    "pos": "adverb",
+    "py": "jīng cháng",
+    "level": "HSK2"
+  },
+  "有时": {
+    "lemma": "有时",
+    "gloss": "sometimes",
+    "pos": "adverb",
+    "py": "yǒu shí",
+    "level": "HSK2"
+  },
+  "男": {
+    "lemma": "男",
+    "gloss": "male",
+    "pos": "adjective",
+    "py": "nán",
+    "level": "HSK1",
+    "note": "男同学, a boy in the class."
+  },
+  "女": {
+    "lemma": "女",
+    "gloss": "female",
+    "pos": "adjective",
+    "py": "nǚ",
+    "level": "HSK1"
+  },
+  "跑": {
+    "lemma": "跑",
+    "gloss": "to run",
+    "pos": "verb",
+    "py": "pǎo",
+    "level": "HSK2"
+  },
+  "游泳": {
+    "lemma": "游泳",
+    "gloss": "to swim; swimming",
+    "pos": "verb",
+    "py": "yóu yǒng",
+    "level": "HSK2"
+  },
+  "游": {
+    "lemma": "游",
+    "gloss": "to swim",
+    "pos": "verb",
+    "py": "yóu",
+    "level": "HSK2",
+    "note": "After 游泳 the verb is repeated: 游泳游得很好."
+  },
+  "好听": {
+    "lemma": "好听",
+    "gloss": "nice to listen to",
+    "pos": "adjective",
+    "py": "hǎo tīng",
+    "level": "HSK1"
+  },
+  "跳舞": {
+    "lemma": "跳舞",
+    "gloss": "to dance",
+    "pos": "verb",
+    "py": "tiào wǔ",
+    "level": "HSK2"
+  },
+  "考试": {
+    "lemma": "考试",
+    "gloss": "exam; to take an exam",
+    "pos": "noun",
+    "py": "kǎo shì",
+    "level": "HSK2"
+  },
+  "打开": {
+    "lemma": "打开",
+    "gloss": "to open",
+    "pos": "verb",
+    "py": "dǎ kāi",
+    "level": "HSK2"
+  },
+  "完": {
+    "lemma": "完",
+    "gloss": "to finish",
+    "pos": "verb",
+    "py": "wán",
+    "level": "HSK2",
+    "note": "After a verb: 看完, to finish reading."
+  },
+  "懂": {
+    "lemma": "懂",
+    "gloss": "to understand",
+    "pos": "verb",
+    "py": "dǒng",
+    "level": "HSK2",
+    "note": "After a verb: 看懂, to read and understand."
+  },
+  "词": {
+    "lemma": "词",
+    "gloss": "word",
+    "pos": "noun",
+    "py": "cí",
+    "level": "HSK2"
+  },
+  "告诉": {
+    "lemma": "告诉",
+    "gloss": "to tell",
+    "pos": "verb",
+    "py": "gào su",
+    "level": "HSK2"
+  },
+  "意思": {
+    "lemma": "意思",
+    "gloss": "meaning",
+    "pos": "noun",
+    "py": "yì si",
+    "level": "HSK2"
+  },
+  "睡": {
+    "lemma": "睡",
+    "gloss": "to sleep",
+    "pos": "verb",
+    "py": "shuì",
+    "level": "HSK1"
+  },
+  "一会儿": {
+    "lemma": "一会儿",
+    "gloss": "a little while",
+    "pos": "numeral",
+    "py": "yī huìr",
+    "level": "HSK2",
+    "note": "After the verb: 睡一会儿, sleep for a bit."
+  },
+  "题": {
+    "lemma": "题",
+    "gloss": "question (in an exam), problem",
+    "pos": "noun",
+    "py": "tí",
+    "level": "HSK2"
+  },
+  "考": {
+    "lemma": "考",
+    "gloss": "to take (an exam); to test",
+    "pos": "verb",
+    "py": "kǎo",
+    "level": "HSK2"
+  },
+  "分": {
+    "lemma": "分",
+    "gloss": "point, mark",
+    "pos": "measure word",
+    "py": "fēn",
+    "level": "HSK1",
+    "note": "In exams: 九十分, ninety marks."
+  },
+  "名": {
+    "lemma": "名",
+    "gloss": "(measure word for places in a ranking)",
+    "pos": "measure word",
+    "py": "míng",
+    "level": "HSK2",
+    "note": "第一名, first place."
+  },
+  "中学生": {
+    "lemma": "中学生",
+    "gloss": "secondary school pupil",
+    "pos": "noun",
+    "py": "zhōng xué shēng",
+    "level": "HSK1"
+  },
+  "大学": {
+    "lemma": "大学",
+    "gloss": "university",
+    "pos": "noun",
+    "py": "dà xué",
+    "level": "HSK1"
+  },
+  "读书": {
+    "lemma": "读书",
+    "gloss": "to study (at school); to read",
+    "pos": "verb",
+    "py": "dú shū",
+    "level": "HSK1"
+  },
+  "小学": {
+    "lemma": "小学",
+    "gloss": "primary school",
+    "pos": "noun",
+    "py": "xiǎo xué",
+    "level": "HSK1"
+  },
+  "开学": {
+    "lemma": "开学",
+    "gloss": "school starts",
+    "pos": "verb",
+    "py": "kāi xué",
+    "level": "HSK2"
+  },
+  "前": {
+    "lemma": "前",
+    "gloss": "before; in front",
+    "pos": "localizer",
+    "py": "qián",
+    "level": "HSK1",
+    "note": "After a time or an event: 开学前, before school starts."
+  },
+  "本子": {
+    "lemma": "本子",
+    "gloss": "notebook",
+    "pos": "noun",
+    "py": "běn zi",
+    "level": "HSK2"
+  },
+  "笔": {
+    "lemma": "笔",
+    "gloss": "pen",
+    "pos": "noun",
+    "py": "bǐ",
+    "level": "HSK2"
+  },
+  "中学": {
+    "lemma": "中学",
+    "gloss": "secondary school",
+    "pos": "noun",
+    "py": "zhōng xué",
+    "level": "HSK1"
+  },
+  "楼": {
+    "lemma": "楼",
+    "gloss": "building; floor",
+    "pos": "noun",
+    "py": "lóu",
+    "level": "HSK2"
+  },
+  "门口": {
+    "lemma": "门口",
+    "gloss": "entrance, doorway",
+    "pos": "noun",
+    "py": "mén kǒu",
+    "level": "HSK2"
+  },
+  "后": {
+    "lemma": "后",
+    "gloss": "after; behind",
+    "pos": "localizer",
+    "py": "hòu",
+    "level": "HSK1",
+    "note": "三年后, three years later."
+  },
+  "教": {
+    "lemma": "教",
+    "gloss": "to teach",
+    "pos": "verb",
+    "py": "jiāo",
+    "level": "HSK2"
+  },
+  "明年": {
+    "lemma": "明年",
+    "gloss": "next year",
+    "pos": "noun",
+    "py": "míng nián",
+    "level": "HSK1"
+  },
+  "高中": {
+    "lemma": "高中",
+    "gloss": "upper secondary school",
+    "pos": "noun",
+    "py": "gāo zhōng",
+    "level": "HSK2"
+  },
+  "希望": {
+    "lemma": "希望",
+    "gloss": "to hope",
+    "pos": "verb",
+    "py": "xī wàng",
+    "level": "HSK2"
+  },
+  "位": {
+    "lemma": "位",
+    "gloss": "(polite measure word for people)",
+    "pos": "measure word",
+    "py": "wèi",
+    "level": "HSK2",
+    "note": "一位老师: more polite than 一个老师."
+  },
+  "让": {
+    "lemma": "让",
+    "gloss": "to let, to have (someone do)",
+    "pos": "verb",
+    "py": "ràng",
+    "level": "HSK2",
+    "note": "老师让我们介绍自己: the teacher has us introduce ourselves."
+  },
+  "介绍": {
+    "lemma": "介绍",
+    "gloss": "to introduce",
+    "pos": "verb",
+    "py": "jiè shào",
+    "level": "HSK2"
+  },
+  "自己": {
+    "lemma": "自己",
+    "gloss": "oneself",
+    "pos": "pronoun",
+    "py": "zì jǐ",
+    "level": "HSK2"
+  },
+  "为什么": {
+    "lemma": "为什么",
+    "gloss": "why",
+    "pos": "pronoun",
+    "py": "wèi shén me",
+    "level": "HSK2"
+  },
+  "不好意思": {
+    "lemma": "不好意思",
+    "gloss": "excuse me; sorry",
+    "pos": "phrase",
+    "py": "bù hǎo yì si",
+    "level": "HSK2",
+    "note": "Softer than 对不起, for small things."
+  },
+  "问题": {
+    "lemma": "问题",
+    "gloss": "question; problem",
+    "pos": "noun",
+    "py": "wèn tí",
+    "level": "HSK1",
+    "note": "没问题, no problem."
+  },
+  "这里": {
+    "lemma": "这里",
+    "gloss": "here",
+    "pos": "pronoun",
+    "py": "zhè lǐ",
+    "level": "HSK1",
+    "note": "Same as 这儿."
+  },
+  "哪个": {
+    "lemma": "哪个",
+    "gloss": "which (one)",
+    "pos": "pronoun",
+    "py": "nǎ ge",
+    "level": "HSK1"
+  },
+  "那边": {
+    "lemma": "那边",
+    "gloss": "over there",
+    "pos": "pronoun",
+    "py": "nà bian",
+    "level": "HSK1"
+  },
+  "帮": {
+    "lemma": "帮",
+    "gloss": "to help",
+    "pos": "verb",
+    "py": "bāng",
+    "level": "HSK2",
+    "note": "帮 + someone + verb: 我帮你写, I’ll write it for you."
+  },
+  "帮忙": {
+    "lemma": "帮忙",
+    "gloss": "to help, to do a favour",
+    "pos": "verb",
+    "py": "bāng máng",
+    "level": "HSK2"
+  },
+  "姓名": {
+    "lemma": "姓名",
+    "gloss": "full name",
+    "pos": "noun",
+    "py": "xìng míng",
+    "level": "HSK2"
+  },
+  "爷爷": {
+    "lemma": "爷爷",
+    "gloss": "grandpa (father’s father)",
+    "pos": "noun",
+    "py": "yé ye",
+    "level": "HSK2"
+  },
+  "身体": {
+    "lemma": "身体",
+    "gloss": "body; health",
+    "pos": "noun",
+    "py": "shēn tǐ",
+    "level": "HSK2",
+    "note": "身体很好, in good health."
+  },
+  "慢慢": {
+    "lemma": "慢慢",
+    "gloss": "slowly",
+    "pos": "adverb",
+    "py": "màn màn",
+    "level": "HSK2",
+    "note": "A doubled adjective, often with 地 before the verb: 慢慢地走."
+  },
+  "地": {
+    "lemma": "地",
+    "gloss": "(turns a description into an adverb)",
+    "pos": "particle",
+    "py": "de",
+    "level": "HSK2",
+    "note": "Description + 地 + verb: 高兴地说, to say happily."
+  },
+  "生病": {
+    "lemma": "生病",
+    "gloss": "to fall ill",
+    "pos": "verb",
+    "py": "shēng bìng",
+    "level": "HSK1"
+  },
+  "舒服": {
+    "lemma": "舒服",
+    "gloss": "comfortable, well",
+    "pos": "adjective",
+    "py": "shū fu",
+    "level": "HSK2",
+    "note": "不舒服, unwell."
+  },
+  "看病": {
+    "lemma": "看病",
+    "gloss": "to see a doctor",
+    "pos": "verb",
+    "py": "kàn bìng",
+    "level": "HSK1"
+  },
+  "药": {
+    "lemma": "药",
+    "gloss": "medicine",
+    "pos": "noun",
+    "py": "yào",
+    "level": "HSK2"
+  },
+  "画": {
+    "lemma": "画",
+    "gloss": "to draw, to paint",
+    "pos": "verb",
+    "py": "huà",
+    "level": "HSK2"
+  },
+  "鸟": {
+    "lemma": "鸟",
+    "gloss": "bird",
+    "pos": "noun",
+    "py": "niǎo",
+    "level": "HSK2"
+  },
+  "看看": {
+    "lemma": "看看",
+    "gloss": "to have a look",
+    "pos": "verb",
+    "py": "kàn kan",
+    "level": "HSK1",
+    "note": "A doubled verb makes it light and quick: 看看, take a look."
+  },
+  "动": {
+    "lemma": "动",
+    "gloss": "to move",
+    "pos": "verb",
+    "py": "dòng",
+    "level": "HSK2"
+  },
+  "走走": {
+    "lemma": "走走",
+    "gloss": "to go for a walk",
+    "pos": "verb",
+    "py": "zǒu zou",
+    "level": "HSK2",
+    "note": "走 doubled: a short, relaxed walk."
+  },
+  "爱好": {
+    "lemma": "爱好",
+    "gloss": "hobby",
+    "pos": "noun",
+    "py": "ài hào",
+    "level": "HSK2"
+  },
+  "球": {
+    "lemma": "球",
+    "gloss": "ball; ball game",
+    "pos": "noun",
+    "py": "qiú",
+    "level": "HSK2"
+  },
+  "上网": {
+    "lemma": "上网",
+    "gloss": "to go online",
+    "pos": "verb",
+    "py": "shàng wǎng",
+    "level": "HSK2"
+  },
+  "花": {
+    "lemma": "花",
+    "gloss": "to spend (time, money)",
+    "pos": "verb",
+    "py": "huā",
+    "level": "HSK2"
+  },
+  "跟": {
+    "lemma": "跟",
+    "gloss": "with",
+    "pos": "preposition",
+    "py": "gēn",
+    "level": "HSK2",
+    "note": "Same as 和 before a verb: 跟朋友说话."
+  },
+  "男孩儿": {
+    "lemma": "男孩儿",
+    "gloss": "boy",
+    "pos": "noun",
+    "py": "nán háir",
+    "level": "HSK2"
+  },
+  "小孩儿": {
+    "lemma": "小孩儿",
+    "gloss": "child, kid",
+    "pos": "noun",
+    "py": "xiǎo háir",
+    "level": "HSK2"
+  },
+  "手": {
+    "lemma": "手",
+    "gloss": "hand",
+    "pos": "noun",
+    "py": "shǒu",
+    "level": "HSK2"
+  },
+  "送": {
+    "lemma": "送",
+    "gloss": "to give (as a present); to take (someone somewhere)",
+    "pos": "verb",
+    "py": "sòng",
+    "level": "HSK2"
+  },
+  "记得": {
+    "lemma": "记得",
+    "gloss": "to remember",
+    "pos": "verb",
+    "py": "jì de",
+    "level": "HSK2"
+  },
+  "忘": {
+    "lemma": "忘",
+    "gloss": "to forget",
+    "pos": "verb",
+    "py": "wàng",
+    "level": "HSK2"
+  },
+  "周": {
+    "lemma": "周",
+    "gloss": "week",
+    "pos": "noun",
+    "py": "zhōu",
+    "level": "HSK2",
+    "note": "上周, last week. Same as 星期, a little more formal."
+  },
+  "星期日": {
+    "lemma": "星期日",
+    "gloss": "Sunday",
+    "pos": "noun",
+    "py": "xīng qī rì",
+    "level": "HSK1",
+    "note": "Same as 星期天, more formal."
+  },
+  "女朋友": {
+    "lemma": "女朋友",
+    "gloss": "girlfriend",
+    "pos": "noun",
+    "py": "nǚ péng you",
+    "level": "HSK1"
+  },
+  "男朋友": {
+    "lemma": "男朋友",
+    "gloss": "boyfriend",
+    "pos": "noun",
+    "py": "nán péng you",
+    "level": "HSK1"
+  },
+  "零": {
+    "lemma": "零",
+    "gloss": "zero",
+    "pos": "numeral",
+    "py": "líng",
+    "level": "HSK1",
+    "note": "八点零五分: 8:05."
+  },
+  "路上": {
+    "lemma": "路上",
+    "gloss": "on the way",
+    "pos": "noun",
+    "py": "lù shang",
+    "level": "HSK2"
+  },
+  "打电话": {
+    "lemma": "打电话",
+    "gloss": "to phone",
+    "pos": "verb",
+    "py": "dǎ diàn huà",
+    "level": "HSK1",
+    "note": "给 + someone + 打电话: to call someone."
+  },
+  "上班": {
+    "lemma": "上班",
+    "gloss": "to go to work",
+    "pos": "verb",
+    "py": "shàng bān",
+    "level": "HSK1"
+  },
+  "下班": {
+    "lemma": "下班",
+    "gloss": "to finish work",
+    "pos": "verb",
+    "py": "xià bān",
+    "level": "HSK1"
+  },
+  "公司": {
+    "lemma": "公司",
+    "gloss": "company, firm",
+    "pos": "noun",
+    "py": "gōng sī",
+    "level": "HSK1"
+  },
+  "打车": {
+    "lemma": "打车",
+    "gloss": "to take a taxi",
+    "pos": "verb",
+    "py": "dǎ chē",
+    "level": "HSK2"
+  },
+  "家人": {
+    "lemma": "家人",
+    "gloss": "family (members)",
+    "pos": "noun",
+    "py": "jiā rén",
+    "level": "HSK1"
+  },
+  "回去": {
+    "lemma": "回去",
+    "gloss": "to go back",
+    "pos": "verb",
+    "py": "huí qu",
+    "level": "HSK2"
+  },
+  "进去": {
+    "lemma": "进去",
+    "gloss": "to go in",
+    "pos": "verb",
+    "py": "jìn qu",
+    "level": "HSK2"
+  },
+  "门": {
+    "lemma": "门",
+    "gloss": "door",
+    "pos": "noun",
+    "py": "mén",
+    "level": "HSK2"
+  },
+  "过来": {
+    "lemma": "过来",
+    "gloss": "over (towards the speaker)",
+    "pos": "verb",
+    "py": "guò lai",
+    "level": "HSK2",
+    "note": "After a verb of movement: 跑过来, to run over here."
+  },
+  "回来": {
+    "lemma": "回来",
+    "gloss": "to come back",
+    "pos": "verb",
+    "py": "huí lai",
+    "level": "HSK2"
+  },
+  "上来": {
+    "lemma": "上来",
+    "gloss": "to come up",
+    "pos": "verb",
+    "py": "shàng lai",
+    "level": "HSK2"
+  },
+  "下来": {
+    "lemma": "下来",
+    "gloss": "to come down",
+    "pos": "verb",
+    "py": "xià lai",
+    "level": "HSK2"
+  },
+  "外面": {
+    "lemma": "外面",
+    "gloss": "outside",
+    "pos": "localizer",
+    "py": "wài mian",
+    "level": "HSK2",
+    "note": "Same as 外边."
+  },
+  "里面": {
+    "lemma": "里面",
+    "gloss": "inside",
+    "pos": "localizer",
+    "py": "lǐ mian",
+    "level": "HSK2"
+  },
+  "飞": {
+    "lemma": "飞",
+    "gloss": "to fly",
+    "pos": "verb",
+    "py": "fēi",
+    "level": "HSK2"
+  },
+  "进来": {
+    "lemma": "进来",
+    "gloss": "to come in",
+    "pos": "verb",
+    "py": "jìn lai",
+    "level": "HSK2"
+  },
+  "看见": {
+    "lemma": "看见",
+    "gloss": "to see",
+    "pos": "verb",
+    "py": "kàn jiàn",
+    "level": "HSK1"
+  },
+  "起来": {
+    "lemma": "起来",
+    "gloss": "up",
+    "pos": "verb",
+    "py": "qǐ lai",
+    "level": "HSK2",
+    "note": "After a verb: 站起来, to stand up."
+  },
+  "过去": {
+    "lemma": "过去",
+    "gloss": "over (away from the speaker)",
+    "pos": "verb",
+    "py": "guò qu",
+    "level": "HSK2",
+    "note": "跑过去, to run over there."
+  },
+  "别": {
+    "lemma": "别",
+    "gloss": "don’t",
+    "pos": "adverb",
+    "py": "bié",
+    "level": "HSK2",
+    "note": "别 + verb: 别动！ Don’t move!"
+  },
+  "听见": {
+    "lemma": "听见",
+    "gloss": "to hear",
+    "pos": "verb",
+    "py": "tīng jiàn",
+    "level": "HSK1"
+  },
+  "出来": {
+    "lemma": "出来",
+    "gloss": "to come out",
+    "pos": "verb",
+    "py": "chū lai",
+    "level": "HSK2"
+  },
+  "日": {
+    "lemma": "日",
+    "gloss": "day (of the month)",
+    "pos": "noun",
+    "py": "rì",
+    "level": "HSK1",
+    "note": "五月八日: written form of 五月八号."
+  },
+  "因为": {
+    "lemma": "因为",
+    "gloss": "because",
+    "pos": "conjunction",
+    "py": "yīn wèi",
+    "level": "HSK2"
+  },
+  "所以": {
+    "lemma": "所以",
+    "gloss": "so, therefore",
+    "pos": "conjunction",
+    "py": "suǒ yǐ",
+    "level": "HSK2"
+  },
+  "头": {
+    "lemma": "头",
+    "gloss": "head",
+    "pos": "noun",
+    "py": "tóu",
+    "level": "HSK2"
+  },
+  "疼": {
+    "lemma": "疼",
+    "gloss": "to hurt, to ache",
+    "pos": "adjective",
+    "py": "téng",
+    "level": "HSK2",
+    "note": "头疼, to have a headache."
+  },
+  "眼睛": {
+    "lemma": "眼睛",
+    "gloss": "eye",
+    "pos": "noun",
+    "py": "yǎn jing",
+    "level": "HSK2"
+  },
+  "药店": {
+    "lemma": "药店",
+    "gloss": "chemist’s",
+    "pos": "noun",
+    "py": "yào diàn",
+    "level": "HSK2"
+  },
+  "虽然": {
+    "lemma": "虽然",
+    "gloss": "although",
+    "pos": "conjunction",
+    "py": "suī rán",
+    "level": "HSK2",
+    "note": "虽然…但是…: Chinese says both halves."
+  },
+  "但": {
+    "lemma": "但",
+    "gloss": "but",
+    "pos": "conjunction",
+    "py": "dàn",
+    "level": "HSK2",
+    "note": "A shorter 但是."
+  },
+  "不要": {
+    "lemma": "不要",
+    "gloss": "don’t",
+    "pos": "adverb",
+    "py": "bù yào",
+    "level": "HSK1",
+    "note": "Same as 别."
+  },
+  "这样": {
+    "lemma": "这样",
+    "gloss": "like this, this way",
+    "pos": "pronoun",
+    "py": "zhè yàng",
+    "level": "HSK2"
+  },
+  "没事": {
+    "lemma": "没事",
+    "gloss": "it’s nothing; to be all right",
+    "pos": "verb",
+    "py": "méi shì",
+    "level": "HSK1"
+  },
+  "饭馆": {
+    "lemma": "饭馆",
+    "gloss": "restaurant",
+    "pos": "noun",
+    "py": "fàn guǎn",
+    "level": "HSK2"
+  },
+  "女士": {
+    "lemma": "女士",
+    "gloss": "Ms; lady",
+    "pos": "noun",
+    "py": "nǚ shì",
+    "level": "HSK1"
+  },
+  "这边": {
+    "lemma": "这边",
+    "gloss": "over here, this side",
+    "pos": "pronoun",
+    "py": "zhè bian",
+    "level": "HSK1"
+  },
+  "包子": {
+    "lemma": "包子",
+    "gloss": "steamed bun",
+    "pos": "noun",
+    "py": "bāo zi",
+    "level": "HSK1"
+  },
+  "面条儿": {
+    "lemma": "面条儿",
+    "gloss": "noodles",
+    "pos": "noun",
+    "py": "miàn tiáor",
+    "level": "HSK1"
+  },
+  "鸡蛋": {
+    "lemma": "鸡蛋",
+    "gloss": "egg",
+    "pos": "noun",
+    "py": "jī dàn",
+    "level": "HSK1"
+  },
+  "肉": {
+    "lemma": "肉",
+    "gloss": "meat",
+    "pos": "noun",
+    "py": "ròu",
+    "level": "HSK2"
+  },
+  "鱼": {
+    "lemma": "鱼",
+    "gloss": "fish",
+    "pos": "noun",
+    "py": "yú",
+    "level": "HSK2"
+  },
+  "哪些": {
+    "lemma": "哪些",
+    "gloss": "which (ones)",
+    "pos": "pronoun",
+    "py": "nǎ xiē",
+    "level": "HSK1"
+  },
+  "条": {
+    "lemma": "条",
+    "gloss": "(measure word for long things: fish, trousers, roads)",
+    "pos": "measure word",
+    "py": "tiáo",
+    "level": "HSK2"
+  },
+  "有些": {
+    "lemma": "有些",
+    "gloss": "some",
+    "pos": "pronoun",
+    "py": "yǒu xiē",
+    "level": "HSK1"
+  },
+  "红茶": {
+    "lemma": "红茶",
+    "gloss": "black tea",
+    "pos": "noun",
+    "py": "hóng chá",
+    "level": "HSK2",
+    "note": "Literally \"red tea\"."
+  },
+  "绿茶": {
+    "lemma": "绿茶",
+    "gloss": "green tea",
+    "pos": "noun",
+    "py": "lǜ chá",
+    "level": "HSK2"
+  },
+  "奶茶": {
+    "lemma": "奶茶",
+    "gloss": "milk tea",
+    "pos": "noun",
+    "py": "nǎi chá",
+    "level": "HSK2"
+  },
+  "包": {
+    "lemma": "包",
+    "gloss": "to wrap, to make (dumplings, buns)",
+    "pos": "verb",
+    "py": "bāo",
+    "level": "HSK2"
+  },
+  "超市": {
+    "lemma": "超市",
+    "gloss": "supermarket",
+    "pos": "noun",
+    "py": "chāo shì",
+    "level": "HSK1"
+  },
+  "往": {
+    "lemma": "往",
+    "gloss": "towards",
+    "pos": "preposition",
+    "py": "wǎng",
+    "level": "HSK2",
+    "note": "往右走, go right."
+  },
+  "右": {
+    "lemma": "右",
+    "gloss": "right",
+    "pos": "localizer",
+    "py": "yòu",
+    "level": "HSK2"
+  },
+  "左": {
+    "lemma": "左",
+    "gloss": "left",
+    "pos": "localizer",
+    "py": "zuǒ",
+    "level": "HSK2"
+  },
+  "左边": {
+    "lemma": "左边",
+    "gloss": "the left (side)",
+    "pos": "localizer",
+    "py": "zuǒ bian",
+    "level": "HSK2"
+  },
+  "右边": {
+    "lemma": "右边",
+    "gloss": "the right (side)",
+    "pos": "localizer",
+    "py": "yòu bian",
+    "level": "HSK2"
+  },
+  "裤子": {
+    "lemma": "裤子",
+    "gloss": "trousers",
+    "pos": "noun",
+    "py": "kù zi",
+    "level": "HSK2"
+  },
+  "上面": {
+    "lemma": "上面",
+    "gloss": "above, on top",
+    "pos": "localizer",
+    "py": "shàng mian",
+    "level": "HSK2"
+  },
+  "下面": {
+    "lemma": "下面",
+    "gloss": "below, underneath",
+    "pos": "localizer",
+    "py": "xià mian",
+    "level": "HSK2"
+  },
+  "电影院": {
+    "lemma": "电影院",
+    "gloss": "cinema",
+    "pos": "noun",
+    "py": "diàn yǐng yuàn",
+    "level": "HSK1"
+  },
+  "店": {
+    "lemma": "店",
+    "gloss": "shop",
+    "pos": "noun",
+    "py": "diàn",
+    "level": "HSK1"
+  },
+  "洗手间": {
+    "lemma": "洗手间",
+    "gloss": "toilet",
+    "pos": "noun",
+    "py": "xǐ shǒu jiān",
+    "level": "HSK2",
+    "note": "\"Wash-hand room\"."
+  },
+  "哪里": {
+    "lemma": "哪里",
+    "gloss": "where",
+    "pos": "pronoun",
+    "py": "nǎ lǐ",
+    "level": "HSK1",
+    "note": "Same as 哪儿."
+  },
+  "外": {
+    "lemma": "外",
+    "gloss": "outside",
+    "pos": "localizer",
+    "py": "wài",
+    "level": "HSK1",
+    "note": "门外, outside the door."
+  },
+  "上去": {
+    "lemma": "上去",
+    "gloss": "to go up",
+    "pos": "verb",
+    "py": "shàng qu",
+    "level": "HSK2"
+  },
+  "丈夫": {
+    "lemma": "丈夫",
+    "gloss": "husband",
+    "pos": "noun",
+    "py": "zhàng fu",
+    "level": "HSK2"
+  },
+  "妻子": {
+    "lemma": "妻子",
+    "gloss": "wife",
+    "pos": "noun",
+    "py": "qī zi",
+    "level": "HSK2"
+  },
+  "孩子": {
+    "lemma": "孩子",
+    "gloss": "child",
+    "pos": "noun",
+    "py": "hái zi",
+    "level": "HSK1"
+  },
+  "女儿": {
+    "lemma": "女儿",
+    "gloss": "daughter",
+    "pos": "noun",
+    "py": "nǚ ér",
+    "level": "HSK1"
+  },
+  "儿子": {
+    "lemma": "儿子",
+    "gloss": "son",
+    "pos": "noun",
+    "py": "ér zi",
+    "level": "HSK1"
+  },
+  "她们": {
+    "lemma": "她们",
+    "gloss": "they (women)",
+    "pos": "pronoun",
+    "py": "tā men",
+    "level": "HSK1"
+  },
+  "它们": {
+    "lemma": "它们",
+    "gloss": "they (animals, things)",
+    "pos": "pronoun",
+    "py": "tā men",
+    "level": "HSK1"
+  },
+  "从小": {
+    "lemma": "从小",
+    "gloss": "since childhood",
+    "pos": "adverb",
+    "py": "cóng xiǎo",
+    "level": "HSK2"
+  },
+  "间": {
+    "lemma": "间",
+    "gloss": "(measure word for rooms)",
+    "pos": "measure word",
+    "py": "jiān",
+    "level": "HSK2"
+  },
+  "事情": {
+    "lemma": "事情",
+    "gloss": "thing, matter",
+    "pos": "noun",
+    "py": "shì qing",
+    "level": "HSK2"
+  },
+  "手表": {
+    "lemma": "手表",
+    "gloss": "watch",
+    "pos": "noun",
+    "py": "shǒu biǎo",
+    "level": "HSK2"
+  },
+  "坏": {
+    "lemma": "坏",
+    "gloss": "bad; broken",
+    "pos": "adjective",
+    "py": "huài",
+    "level": "HSK2",
+    "note": "坏了, broken."
+  },
+  "过年": {
+    "lemma": "过年",
+    "gloss": "to celebrate the New Year",
+    "pos": "verb",
+    "py": "guò nián",
+    "level": "HSK2",
+    "note": "Above all the Spring Festival."
+  },
+  "正": {
+    "lemma": "正",
+    "gloss": "just (now), in the middle of",
+    "pos": "adverb",
+    "py": "zhèng",
+    "level": "HSK2",
+    "note": "正 + verb + 呢: 妈妈正做饭呢, Mum is busy cooking."
+  },
+  "出": {
+    "lemma": "出",
+    "gloss": "to go out of, to leave",
+    "pos": "verb",
+    "py": "chū",
+    "level": "HSK2"
+  },
+  "票": {
+    "lemma": "票",
+    "gloss": "ticket",
+    "pos": "noun",
+    "py": "piào",
+    "level": "HSK2"
+  },
+  "洗": {
+    "lemma": "洗",
+    "gloss": "to wash",
+    "pos": "verb",
+    "py": "xǐ",
+    "level": "HSK2"
+  },
+  "绿色": {
+    "lemma": "绿色",
+    "gloss": "green",
+    "pos": "noun",
+    "py": "lǜ sè",
+    "level": "HSK2"
+  },
+  "下去": {
+    "lemma": "下去",
+    "gloss": "to go down",
+    "pos": "verb",
+    "py": "xià qu",
+    "level": "HSK2"
+  },
+  "时": {
+    "lemma": "时",
+    "gloss": "when, (at the) time",
+    "pos": "noun",
+    "py": "shí",
+    "level": "HSK2",
+    "note": "A shorter, more written …的时候: 吃晚饭时, at dinner time."
+  },
+  "些": {
+    "lemma": "些",
+    "gloss": "some, a few",
+    "pos": "measure word",
+    "py": "xiē",
+    "level": "HSK1",
+    "note": "吃了些米饭: ate some rice. The same as 一些."
+  },
+  "那样": {
+    "lemma": "那样",
+    "gloss": "like that, that way",
+    "pos": "pronoun",
+    "py": "nà yàng",
+    "level": "HSK2"
+  },
+  "小学生": {
+    "lemma": "小学生",
+    "gloss": "primary school pupil",
+    "pos": "noun",
+    "py": "xiǎo xué shēng",
+    "level": "HSK1"
+  },
+  "进": {
+    "lemma": "进",
+    "gloss": "to enter, to go into",
+    "pos": "verb",
+    "py": "jìn",
+    "level": "HSK2"
+  },
+  "什么的": {
+    "lemma": "什么的",
+    "gloss": "and so on",
+    "pos": "particle",
+    "py": "shén me de",
+    "level": "HSK2",
+    "note": "At the end of a list: 看电影，跟朋友说话什么的."
   }
 }

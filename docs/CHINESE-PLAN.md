@@ -356,7 +356,23 @@ Each step is one commit and leaves the site working.
   came with Unit 5: 吧/可以/请, 怎么/怎么样, 正在. One point waits on purpose: separable verbs
   (睡觉, 上课) are listed at HSK 1, but no text splits one yet, and Unit 15 covers them.
   The official grammar list is kept at `content/zh/reference/hsk-2025-grammar.csv`.
-- [ ] 10. HSK 2 (4 units), then **audit**
+- [x] 10. HSK 2 (4 units), then **audit**
+  *Done.* Units 6–9 add 24 texts (比 and 最; 过, 着, 已经, 快要…了; 得, result complements,
+  doubled words, 地; 是…的, direction complements, 因为…所以, 虽然…但是, 别), with 15 HSK 2
+  grammar pages. Every text is within the HSK 2 limits (16 words, 8 characters, 90–180
+  characters long), and the course builds with no warnings. 110 new characters, 385 in all.
+  **Words:** HSK 1 is now at **296 of 300** and HSK 2 at **196 of 197**. What is left is 边 and
+  事 on their own (both taught in 旁边, 外边, 没事, 事情), the prefix 第 and the suffixes 们 and 面,
+  which are taught in 第一, 我们, 外面 but never stand alone. 18 HSK 2 words had come in early,
+  in HSK 1 texts (但是 高 旁边 …). Doubled forms (看看 走走 慢慢) and 什么的 are graded by hand.
+  **Official grammar audit (78 HSK 2 points):** three structures were not used at all and were
+  added to texts: 一…就 (u9-01), 什么的 (u8-06), A 比 B + verb + 得 (u8-01). Twelve were used, or
+  are core, but explained nowhere. Two new pages cover them: *small adverbs* (还, 就, 都…了, 再,
+  还是…吧, 好 and 多 as "so", 正…呢) and *more sentence patterns* (topic + comment
+  他身体很好, object first, 让/请 + person + verb, double objects, a clause before a noun,
+  separable verbs). Sections were added to four pages: 比…得 and A 有 B 那么 (comparisons), place
+  + verb + 着 + thing (着), A一A, A了A, ABAB and AABB (doubled words), and 几 and 好多 (numbers).
+  One wording mistake was caught on the way: 进去一个饭馆 is now 进了一个饭馆.
 - [ ] 11. HSK 3 (6 units), then **audit**
 - [ ] 12. HSK 4 (8 units), then **audit**
 - [ ] 13. HSK 5 (10 units), then **audit**

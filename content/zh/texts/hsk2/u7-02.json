@@ -1,0 +1,39 @@
+{
+  "id": "hsk2-u7-02-qu-lv-you",
+  "level": "HSK2",
+  "unit": 7,
+  "order": 2,
+  "title": "我们去旅游",
+  "titleEn": "We’re going on holiday",
+  "blurbEn": "A first trip abroad: tickets, the plane, and the time difference.",
+  "grammarRefs": [
+    "guo",
+    "comparisons"
+  ],
+  "body": "下 个 月 ， 我 和 爸爸 妈妈 准备 去 英国 旅游 。 我 还 没 去 过 外国 ！\n\n爸爸 在 网上 买 了 三 张 机票 。 我们 坐 飞机 去 ， 要 坐 十 个 多 小时 。\n\n我 问 爸爸 ： “ 英国 现在 几 点 ？ ” 爸爸 说 ： “ 英国 比 北京 晚 八 个 小时 。 ”\n\n那 天 早上 六 点 ， 我们 坐 出租车 去 机场 。 我 太 想 去 了 ， 每 天 都 问 妈妈 ： “ 还 有 几 天 ？ ”",
+  "translationEn": "Next month Mum, Dad and I are going on holiday to Britain. I’ve never been abroad!\n\nDad bought three plane tickets online. We’re flying, and it’s more than ten hours on the plane.\n\nI ask Dad: \"What time is it in Britain now?\" Dad says: \"Britain is eight hours behind Beijing.\"\n\nAt six that morning we’ll take a taxi to the airport. I can’t wait to go; every day I ask Mum: \"How many more days?\"",
+  "newLemmas": [
+    "准备",
+    "英国",
+    "旅游",
+    "外国",
+    "网上",
+    "机票",
+    "飞机",
+    "晚",
+    "出租车",
+    "机场"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "十 个 多 小时",
+      "gloss": "more than ten hours",
+      "note": "With a measure word, 多 comes after it: 十个多小时 is ten-something hours."
+    },
+    {
+      "s": "还 有 几 天",
+      "gloss": "how many days are left"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "hsk2-u9-06-wo-men-yi-jia",
+  "level": "HSK2",
+  "unit": 9,
+  "order": 6,
+  "title": "我们一家",
+  "titleEn": "My family",
+  "blurbEn": "Husband and wife, sons and daughters, two cats. Unit 9 put together.",
+  "grammarRefs": [
+    "yinwei-suiran",
+    "more-sentence-patterns"
+  ],
+  "body": "王 先生 是 我 爸爸 ， 李 女士 是 我 妈妈 。 爸爸 是 妈妈 的 丈夫 ， 妈妈 是 爸爸 的 妻子 。\n\n他们 有 三 个 孩子 ： 两 个 女儿 ， 一 个 儿子 。 我 就 是 那 个 儿子 ！ 我 的 两 个 姐姐 都 比 我 大 ， 她们 从小 就 跟 我 一起 玩 。 大 姐姐 已经 有 男朋友 了 ！\n\n我们 家 还 有 两 只 猫 ， 它们 是 咪咪 和 黑黑 。 我们 家 有 三 间 房间 。\n\n爸爸 工作 很 忙 ， 每 天 都 有 很 多 事情 。 虽然 他 的 手表 坏 了 ， 但是 他 没有 时间 去 买 新 的 。 妈妈 说 ： “ 你 太 累 了 ！ ” 爸爸 说 ： “ 没事 。 ”\n\n过年 的 时候 ， 爷爷 奶奶 都 来 我们 家 。 妈妈 正 做 饭 呢 ， 爸爸 在 和 爷爷 说话 。",
+  "translationEn": "Mr Wang is my dad and Ms Li is my mum. Dad is Mum’s husband, and Mum is Dad’s wife.\n\nThey have three children: two daughters and a son. I’m the son! My two sisters are both older than me; we have played together since we were little. My eldest sister already has a boyfriend!\n\nWe also have two cats: Mimi and Heihei. Our home has three rooms.\n\nDad is very busy at work, with lots to do every day. His watch is broken, but he has no time to buy a new one. Mum says: \"You’re worn out!\" Dad says: \"I’m fine.\"\n\nAt New Year, Grandpa and Grandma come to stay. Mum is busy cooking and Dad is chatting with Grandpa.",
+  "newLemmas": [
+    "丈夫",
+    "妻子",
+    "孩子",
+    "女儿",
+    "儿子",
+    "她们",
+    "从小",
+    "男朋友",
+    "它们",
+    "间",
+    "事情",
+    "手表",
+    "坏",
+    "没事",
+    "过年",
+    "正"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "正 做 饭 呢",
+      "gloss": "is busy cooking"
+    }
+  ]
+}

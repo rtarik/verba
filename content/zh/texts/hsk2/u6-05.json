@@ -1,0 +1,38 @@
+{
+  "id": "hsk2-u6-05-bei-jing-hen-da",
+  "level": "HSK2",
+  "unit": 6,
+  "order": 5,
+  "title": "北京很大",
+  "titleEn": "Beijing is big",
+  "blurbEn": "The city in numbers: thousands, ten-thousands, and \"more than\" with 多.",
+  "grammarRefs": [
+    "big-numbers",
+    "comparisons"
+  ],
+  "body": "北京 非常 大 ， 有 两千 多 万 人 。 我 在 北京 住 了 十五 年 。\n\n北京 的 地铁 很 多 。 我 每 天 坐 地铁 上学 。\n\n我 最 喜欢 我 家 旁边 的 公园 。 星期天 公园 里 的 人 最 多 ： 有 跑步 的 ， 有 唱 歌 的 ， 还 有 很 多 小朋友 在 玩 。 我们 学校 旁边 也 有 一 个 小 公园 。\n\n你 家 旁边 有 公园 吗 ？",
+  "translationEn": "Beijing is huge: it has over twenty million people. I have lived in Beijing for fifteen years.\n\nBeijing has lots of metro lines. Every day I take the metro to school.\n\nMy favourite place is the park next to our home. On Sundays it is at its busiest: there are people running, people singing, and lots of children playing. There is a small park next to our school too.\n\nIs there a park near your home?",
+  "newLemmas": [
+    "千",
+    "万",
+    "年",
+    "地铁",
+    "上学",
+    "公园",
+    "跑步",
+    "小朋友"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "两千 多 万",
+      "gloss": "over twenty million",
+      "note": "万 is ten thousand: 两千万 is 2,000 ten-thousands. 多 after a number: \"and more\"."
+    },
+    {
+      "s": "有 跑步 的 ， 有 唱 歌 的",
+      "gloss": "some are running, some singing",
+      "note": "有…的，有…的 lists the kinds of people there."
+    }
+  ]
+}

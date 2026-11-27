@@ -1,0 +1,52 @@
+{
+  "id": "hsk2-u9-02-jin-lai-ba",
+  "level": "HSK2",
+  "unit": 9,
+  "order": 2,
+  "title": "进来吧！",
+  "titleEn": "Come in!",
+  "blurbEn": "A bird flies in, the cat jumps up: movement with 来 and 去.",
+  "grammarRefs": [
+    "direction-complements",
+    "bie-buyao"
+  ],
+  "body": "下午 五 点 ， 我 回 家 了 。 我 打开 门 ， 咪咪 就 跑 过来 了 。\n\n弟弟 在 楼 上 叫 ： “ 哥哥 ， 你 回来 了 ！ 快 上来 ！ ” 我 说 ： “ 你 下来 吧 ！ ” 他 就 从 楼 上 跑 下来 了 。\n\n外面 下雨 了 。 一 只 小 鸟 从 外面 飞 进来 了 ！ 咪咪 看见 了 ， 站 起来 想 跑 过去 。 弟弟 说 ： “ 咪咪 ， 别 动 ！ ”\n\n妈妈 在 里面 听见 了 。 她 走 出来 ， 打开 门 ， 小 鸟 飞 出去 了 。",
+  "translationEn": "At five in the afternoon I came home. I opened the door and Mimi came running over.\n\nMy little brother called from upstairs: \"You’re back! Come up, quick!\" I said: \"You come down!\" And he came running down the stairs.\n\nIt had started raining outside. A little bird flew in from outside! Mimi saw it, stood up and wanted to run over to it. My brother said: \"Mimi, don’t move!\"\n\nMum heard from inside. She came out and opened the door, and the little bird flew out.",
+  "newLemmas": [
+    "门",
+    "过来",
+    "回来",
+    "上来",
+    "下来",
+    "外面",
+    "飞",
+    "进来",
+    "看见",
+    "起来",
+    "过去",
+    "别",
+    "里面",
+    "听见",
+    "出来"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "跑 过来",
+      "gloss": "came running over",
+      "note": "来: towards the speaker. 去: away from the speaker."
+    },
+    {
+      "s": "飞 进来",
+      "gloss": "flew in"
+    },
+    {
+      "s": "站 起来",
+      "gloss": "stood up"
+    },
+    {
+      "s": "飞 出去",
+      "gloss": "flew out"
+    }
+  ]
+}

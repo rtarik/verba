@@ -1,0 +1,52 @@
+{
+  "id": "hsk2-u8-03-wo-men-de-xue-xiao",
+  "level": "HSK2",
+  "unit": 8,
+  "order": 3,
+  "title": "我们的学校",
+  "titleEn": "Our school",
+  "blurbEn": "Primary, secondary, university: school words, and before and after.",
+  "grammarRefs": [
+    "de-complement",
+    "le"
+  ],
+  "body": "我 是 中学生 ， 今年 十五 岁 。 姐姐 在 大学 读书 ， 弟弟 在 上 小学 。\n\n九 月 一 号 开学 。 开学 前 ， 妈妈 给 我 买 了 新 本子 和 笔 。\n\n我们 中学 很 大 ， 有 五 个 楼 。 学校 门口 有 一 个 小 商店 ， 下课 后 很 多 学生 去 买 东西 。\n\n我们 的 中文 老师 姓 李 。 她 教 得 很 好 ， 我们 都 喜欢 她 。\n\n明年 我 就 上 高中 了 。 我 希望 三 年 后 能 上 大学 ！",
+  "translationEn": "I’m at secondary school and I’m fifteen this year. My sister studies at university, and my little brother is at primary school.\n\nSchool starts on 1 September. Before it starts, Mum buys me new notebooks and pens.\n\nOur school is big, with five buildings. At the gate there’s a little shop, and after class lots of students go and buy things there.\n\nOur Chinese teacher is called Li. She teaches really well, and we all like her.\n\nNext year I’ll start upper school. I hope to go to university in three years’ time!",
+  "newLemmas": [
+    "中学生",
+    "大学",
+    "读书",
+    "小学",
+    "开学",
+    "前",
+    "本子",
+    "笔",
+    "中学",
+    "楼",
+    "门口",
+    "后",
+    "教",
+    "明年",
+    "高中",
+    "希望"
+  ],
+  "glosses": {
+    "上": {
+      "lemma": "上",
+      "gloss": "to attend (a school)",
+      "pos": "verb",
+      "py": "shàng",
+      "note": "上小学, to be at primary school; 上大学, to go to university."
+    }
+  },
+  "phrases": [
+    {
+      "s": "开学 前",
+      "gloss": "before school starts"
+    },
+    {
+      "s": "三 年 后",
+      "gloss": "in three years’ time"
+    }
+  ]
+}

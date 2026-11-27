@@ -1,0 +1,37 @@
+{
+  "id": "hsk2-u8-04-jie-shao-zi-ji",
+  "level": "HSK2",
+  "unit": 8,
+  "order": 4,
+  "title": "介绍一下自己",
+  "titleEn": "Introduce yourself",
+  "blurbEn": "A new teacher, a new classmate: introductions, why, and asking for help.",
+  "grammarRefs": [
+    "more-sentence-patterns",
+    "zenme-zenmeyang"
+  ],
+  "body": "今天 我们 有 一 位 新 老师 。 她 说 ： “ 大家 好 ！ 我 姓 王 ， 你们 可以 叫 我 王 老师 。 ”\n\n王 老师 让 我们 介绍 自己 。 大卫 说 ： “ 我 叫 大卫 ， 是 英国人 。 ” 老师 问 他 ： “ 你 为什么 学 中文 ？ ” 大卫 说 ： “ 我 觉得 中文 很 有意思 。 ”\n\n下课 了 ， 一 个 新 同学 问 我 ： “ 不好意思 ， 我 有 一 个 问题 。 这里 哪个 是 我们 的 教室 ？ ”\n\n我 说 ： “ 在 那边 。 没 问题 ， 我 帮 你 ！ ” 她 很 高兴 ： “ 谢谢 你 帮忙 ！ 你 能 帮 我 写 我 的 中文 姓名 吗 ？ ”",
+  "translationEn": "Today we have a new teacher. She says: \"Hello, everyone! My surname is Wang; you can call me Teacher Wang.\"\n\nTeacher Wang has us introduce ourselves. David says: \"My name is David, and I’m British.\" The teacher asks him: \"Why are you learning Chinese?\" David says: \"I find Chinese really interesting.\"\n\nAfter class a new classmate asks me: \"Excuse me, I have a question. Which one here is our classroom?\"\n\nI say: \"It’s over there. No problem, I’ll help you!\" She is delighted: \"Thanks for your help! Could you help me write my full name in Chinese?\"",
+  "newLemmas": [
+    "位",
+    "让",
+    "介绍",
+    "自己",
+    "为什么",
+    "不好意思",
+    "问题",
+    "这里",
+    "哪个",
+    "那边",
+    "帮",
+    "帮忙",
+    "姓名"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "没 问题",
+      "gloss": "no problem"
+    }
+  ]
+}

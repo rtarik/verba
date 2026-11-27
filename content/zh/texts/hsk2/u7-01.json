@@ -1,0 +1,39 @@
+{
+  "id": "hsk2-u7-01-ni-qu-guo-chang-cheng-ma",
+  "level": "HSK2",
+  "unit": 7,
+  "order": 1,
+  "title": "你去过长城吗？",
+  "titleEn": "Have you been to the Great Wall?",
+  "blurbEn": "David has never seen the Great Wall. Experiences with 过, and distance with 离.",
+  "grammarRefs": [
+    "guo",
+    "li-and-cong"
+  ],
+  "body": "李月 问 大卫 ： “ 你 去 过 长城 吗 ？ ”\n\n大卫 说 ： “ 没 去 过 。 我 来 北京 半 年 了 ， 还 没 去 过 长城 。 你 呢 ？ ”\n\n李月 说 ： “ 我 去 过 三 次 。 长城 很 长 ， 也 非常 漂亮 。 我们 星期六 一起 去 吧 ！ ”\n\n大卫 问 ： “ 长城 离 这儿 远 吗 ？ 我们 怎么 去 ？ ” 李月 说 ： “ 不 太 远 。 我们 坐 火车 去 ， 两 个 小时 就 到 了 。 ”\n\n大卫 很 高兴 ： “ 太 好 了 ！ 我 还 没 坐 过 中国 的 火车 。 ”",
+  "translationEn": "Li Yue asks David: \"Have you been to the Great Wall?\"\n\nDavid says: \"No, I haven’t. I’ve been in Beijing for half a year and I still haven’t been. Have you?\"\n\nLi Yue says: \"I’ve been three times. The Great Wall is very long, and really beautiful. Let’s go together on Saturday!\"\n\nDavid asks: \"Is the Great Wall far from here? How do we get there?\" Li Yue says: \"Not too far. We take the train; you’re there in just two hours.\"\n\nDavid is delighted: \"Great! I’ve never been on a Chinese train.\"",
+  "newLemmas": [
+    "过",
+    "长城",
+    "长",
+    "离",
+    "这儿",
+    "火车",
+    "小时",
+    "就",
+    "到"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "没 去 过",
+      "at": 10,
+      "gloss": "have never been",
+      "note": "没 + verb + 过: you have never done it."
+    },
+    {
+      "s": "两 个 小时 就 到 了",
+      "gloss": "you’re there in just two hours"
+    }
+  ]
+}

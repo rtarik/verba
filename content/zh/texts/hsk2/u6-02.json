@@ -1,0 +1,35 @@
+{
+  "id": "hsk2-u6-02-yan-se",
+  "level": "HSK2",
+  "unit": 6,
+  "order": 2,
+  "title": "你喜欢什么颜色？",
+  "titleEn": "What colour do you like?",
+  "blurbEn": "Buying clothes with Mum: colours, and choosing with 还是.",
+  "grammarRefs": [
+    "comparisons",
+    "de-possession"
+  ],
+  "body": "星期六 ， 我 和 妈妈 去 商场 买 衣服 。\n\n妈妈 问 ： “ 这 件 白色 的 好看 还是 那 件 红色 的 好看 ？ ” 我 说 ： “ 红色 的 比 白色 的 好看 。 ”\n\n妈妈 问 我 ： “ 你 最 喜欢 什么 颜色 ？ ” 我 最 喜欢 黑色 ， 我 有 很 多 黑色 的 衣服 。\n\n红色 的 那 件 比 白色 的 贵 一点儿 ， 但是 妈妈 很 喜欢 ， 她 买 了 。 明天 她 想 穿 ！",
+  "translationEn": "On Saturday Mum and I go to the shopping centre to buy clothes.\n\nMum asks: \"Which looks better, this white one or that red one?\" I say: \"The red one looks better than the white one.\"\n\nShe asks me: \"What’s your favourite colour?\" Mine is black; I have lots of black clothes.\n\nThe red one is a bit more expensive than the white one, but Mum really likes it, so she buys it. She wants to wear it tomorrow!",
+  "newLemmas": [
+    "商场",
+    "衣服",
+    "件",
+    "白色",
+    "还是",
+    "红色",
+    "颜色",
+    "黑色",
+    "穿"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "白色 的",
+      "gloss": "the white one",
+      "at": 12,
+      "note": "Colour + 的 stands for the thing: \"the white one\"."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "hsk2-u8-01-ta-shuo-de-hen-kuai",
+  "level": "HSK2",
+  "unit": 8,
+  "order": 1,
+  "title": "他说得很快",
+  "titleEn": "He speaks fast",
+  "blurbEn": "Who runs fastest, who sings best: saying how well with 得.",
+  "grammarRefs": [
+    "de-complement",
+    "comparisons",
+    "adverbs-hsk2"
+  ],
+  "body": "大卫 学 中文 学 了 一 年 了 。 他 说 得 不错 ， 但是 说 得 太 快 了 ！ 老师 经常 说 ： “ 大卫 ， 请 说 慢 一点儿 。 ”\n\n李月 的 字 写 得 非常 漂亮 。 大卫 的 字 写 得 不 太 好 ， 他 也 写 得 很 慢 。\n\n男 同学 里 ， 大卫 跑 得 最 快 ， 他 跑 得 比 我 快 多 了 。 女 同学 里 ， 李月 游泳 游 得 最 好 。 她 唱 歌 也 唱 得 很 好听 ， 有时 还 跳舞 。\n\n大卫 说 ： “ 李月 ， 你 什么 都 做 得 这么 好 ！ ” 李月 笑 着 说 ： “ 没有 那样 好 ！ ”\n\n你 呢 ？ 你 中文 说 得 怎么样 ？",
+  "translationEn": "David has been learning Chinese for a year. He speaks it pretty well, but much too fast! The teacher often says: \"David, please speak a bit more slowly.\"\n\nLi Yue’s characters are beautifully written. David’s aren’t so good, and he writes slowly too.\n\nAmong the boys, David runs fastest: he runs much faster than me. Among the girls, Li Yue swims best. She sings beautifully too, and sometimes she dances.\n\nDavid says: \"Li Yue, you do everything so well!\" Li Yue laughs: \"Not that well!\"\n\nAnd you? How well do you speak Chinese?",
+  "newLemmas": [
+    "学",
+    "得",
+    "不错",
+    "经常",
+    "慢",
+    "男",
+    "跑",
+    "女",
+    "游泳",
+    "游",
+    "好听",
+    "有时",
+    "跳舞",
+    "那样"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "学 中文 学 了 一 年",
+      "gloss": "has been learning Chinese for a year",
+      "note": "With an object and a length of time, the verb is said twice."
+    },
+    {
+      "s": "说 慢 一点儿",
+      "gloss": "speak a bit more slowly"
+    },
+    {
+      "s": "游泳 游 得 最 好",
+      "gloss": "swims best",
+      "note": "The verb is repeated before 得 when it has an object: 游泳 → 游得."
+    }
+  ]
+}

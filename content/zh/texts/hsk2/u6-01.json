@@ -1,0 +1,37 @@
+{
+  "id": "hsk2-u6-01-wo-bi-ge-ge-gao",
+  "level": "HSK2",
+  "unit": 6,
+  "order": 1,
+  "title": "我比哥哥高",
+  "titleEn": "Taller than my brother",
+  "blurbEn": "Who is older, taller, faster: comparing with 比 and 最.",
+  "grammarRefs": [
+    "comparisons",
+    "hen-adjectives"
+  ],
+  "body": "我 哥哥 二十 岁 ， 我 十五 岁 。 哥哥 比 我 大 五 岁 。\n\n但是 我 的 个子 比 哥哥 高 ！ 在 我们 家 ， 我 最 高 。 爸爸 比 妈妈 高 一点儿 ， 妈妈 没有 爸爸 那么 高 。\n\n黑黑 比 咪咪 大 ， 但是 咪咪 比 黑黑 快 。 黑黑 每 天 都 想 和 咪咪 玩 ， 咪咪 不 想 ！\n\n哥哥 说 ： “ 你 比 我 高 ， 但是 我 比 你 快 ！ ”\n\n你 和 你 的 朋友 ， 谁 高 ？",
+  "translationEn": "My brother is twenty and I am fifteen. He is five years older than me.\n\nBut I am taller than him! In our family I am the tallest. Dad is a little taller than Mum; Mum is not as tall as Dad.\n\nHeihei is bigger than Mimi, but Mimi is faster. Every day Heihei wants to play with Mimi. Mimi doesn’t!\n\nMy brother says: \"You’re taller than me, but I’m faster than you!\"\n\nYou and your friend: who is taller?",
+  "newLemmas": [
+    "比",
+    "个子",
+    "最",
+    "一点儿",
+    "那么",
+    "快",
+    "每",
+    "玩"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "比 我 大 五 岁",
+      "gloss": "five years older than me",
+      "note": "The difference comes after the adjective."
+    },
+    {
+      "s": "没有 爸爸 那么 高",
+      "gloss": "not as tall as Dad"
+    }
+  ]
+}

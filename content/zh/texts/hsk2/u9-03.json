@@ -1,0 +1,43 @@
+{
+  "id": "hsk2-u9-03-wo-sheng-bing-le",
+  "level": "HSK2",
+  "unit": 9,
+  "order": 3,
+  "title": "我生病了",
+  "titleEn": "I’m ill",
+  "blurbEn": "A day off school: reasons with 因为…所以, and \"although\" with 虽然…但是.",
+  "grammarRefs": [
+    "yinwei-suiran",
+    "bie-buyao"
+  ],
+  "body": "五 月 八 日 ， 星期一 。\n\n今天 我 没 去 上学 ， 因为 我 生病 了 。 我 头 疼 ， 眼睛 也 疼 ， 非常 不 舒服 。\n\n妈妈 说 ： “ 别 去 学校 了 ， 在 家 睡 一会儿 吧 。 ” 我 睡 了 两 个 小时 ， 下午 从 楼 上 走 下去 ， 吃 了 些 米饭 。 因为 家 里 没有 药 ， 所以 妈妈 去 了 药店 。\n\n虽然 我 很 不 舒服 ， 但是 我 还 想 看 书 。 妈妈 说 ： “ 不要 看 了 ！ 你 眼睛 疼 ， 不 能 这样 。 ”\n\n吃 晚饭 时 ， 李月 给 我 打电话 ： “ 你 好 一点儿 了 吗 ？ ” 我 说 ： “ 好 一点儿 了 。 但 我 明天 可能 还 不 能 去 学校 。 ”",
+  "translationEn": "Monday, 8 May.\n\nI didn’t go to school today, because I’m ill. My head hurts, my eyes hurt too, and I feel awful.\n\nMum said: \"Don’t go to school; stay home and sleep for a while.\" I slept for two hours, then in the afternoon went downstairs and ate some rice. Because there was no medicine at home, Mum went to the chemist’s.\n\nAlthough I feel awful, I still want to read. Mum said: \"Stop reading! Your eyes hurt; you can’t do this.\"\n\nAt dinner time Li Yue phoned me: \"Are you feeling better?\" I said: \"A bit better. But I may not be able to go to school tomorrow either.\"",
+  "newLemmas": [
+    "日",
+    "因为",
+    "头",
+    "疼",
+    "眼睛",
+    "下去",
+    "些",
+    "所以",
+    "药店",
+    "虽然",
+    "不要",
+    "这样",
+    "时",
+    "但"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "五 月 八 日",
+      "gloss": "8 May"
+    },
+    {
+      "s": "好 一点儿 了",
+      "at": 90,
+      "gloss": "a bit better"
+    }
+  ]
+}

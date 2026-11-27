@@ -1,0 +1,40 @@
+{
+  "id": "hsk2-u7-04-cong-che-zhan-dao-jiu-dian",
+  "level": "HSK2",
+  "unit": 7,
+  "order": 4,
+  "title": "从车站到酒店",
+  "titleEn": "From the station to the hotel",
+  "blurbEn": "Taxi, bus or on foot? From … to … with 从 and 到.",
+  "grammarRefs": [
+    "li-and-cong",
+    "le"
+  ],
+  "body": "下午 两 点 ， 我们 到 了 车站 。 从 车站 到 酒店 不 远 ， 走路 二十 分钟 。\n\n但是 我们 的 东西 很 多 ， 妈妈 也 很 累 。 爸爸 说 ： “ 我们 坐 出租车 吧 。 ”\n\n我们 等 了 十 分钟 ， 还是 没有 出租车 。 爸爸 说 ： “ 那 我们 走路 去 吧 ！ ”\n\n我们 走 了 半 个 小时 。 到 酒店 的 时候 ， 我们 都 很 累 ， 但是 也 很 高兴 。",
+  "translationEn": "At two in the afternoon we arrived at the station. It isn’t far from the station to the hotel: twenty minutes on foot.\n\nBut we had a lot of luggage, and Mum was tired. Dad said: \"Let’s take a taxi.\"\n\nWe waited ten minutes, and there was still no taxi. Dad said: \"Then let’s walk!\"\n\nWe walked for half an hour. When we got to the hotel we were all tired, but happy too.",
+  "newLemmas": [
+    "车站",
+    "从",
+    "酒店",
+    "走路",
+    "分钟",
+    "累",
+    "等",
+    "走"
+  ],
+  "glosses": {
+    "还是": {
+      "lemma": "还是",
+      "gloss": "still",
+      "pos": "adverb",
+      "py": "hái shi",
+      "note": "Here 还是 is \"still\", not \"or\"."
+    }
+  },
+  "phrases": [
+    {
+      "s": "从 车站 到 酒店",
+      "gloss": "from the station to the hotel"
+    }
+  ]
+}

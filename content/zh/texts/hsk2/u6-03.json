@@ -1,0 +1,36 @@
+{
+  "id": "hsk2-u6-03-xia-xue-le",
+  "level": "HSK2",
+  "unit": 6,
+  "order": 3,
+  "title": "下雪了！",
+  "titleEn": "It’s snowing!",
+  "blurbEn": "A snowy day in Beijing: comparing today with yesterday and last year.",
+  "grammarRefs": [
+    "comparisons",
+    "le"
+  ],
+  "body": "今天 比 昨天 冷 多 了 。 早上 下雪 了 ， 外边 都 是 白色 的 ， 非常 漂亮 。\n\n中午 天气 晴 了 ， 没有 早上 那么 冷 。 去年 这个 时候 ， 北京 没有 雪 。\n\n明天 呢 ？ 明天 阴 ， 可能 还 下雪 。\n\n下午 我 和 哥哥 去 外边 玩 雪 ， 玩 了 一 个 下午 。\n\n你 喜欢 下雪 吗 ？ 我 最 喜欢 下雪 的 时候 ！",
+  "translationEn": "Today is much colder than yesterday. This morning it snowed; everything outside is white, and very beautiful.\n\nAt noon the sky cleared, and it isn’t as cold as in the morning. At this time last year, there was no snow in Beijing.\n\nAnd tomorrow? Tomorrow will be cloudy, and it may snow again.\n\nIn the afternoon my brother and I go outside to play in the snow, and we play all afternoon.\n\nDo you like snow? I love it when it snows!",
+  "newLemmas": [
+    "下雪",
+    "外边",
+    "非常",
+    "中午",
+    "晴",
+    "去年",
+    "这个",
+    "时候",
+    "雪",
+    "阴",
+    "可能"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "冷 多 了",
+      "gloss": "much colder",
+      "note": "Adjective + 多了 after a comparison: \"a lot more\"."
+    }
+  ]
+}

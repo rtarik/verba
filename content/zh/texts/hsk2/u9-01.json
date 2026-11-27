@@ -1,0 +1,60 @@
+{
+  "id": "hsk2-u9-01-shi-zuo-huo-che-lai-de",
+  "level": "HSK2",
+  "unit": 9,
+  "order": 1,
+  "title": "我是坐火车来的",
+  "titleEn": "I came by train",
+  "blurbEn": "How, when and with whom: picking out the detail with 是…的.",
+  "grammarRefs": [
+    "shi-de",
+    "adverbs-hsk2"
+  ],
+  "body": "上 周 星期日 ， 我 女朋友 来 北京 看 我 。\n\n我 问 她 ： “ 你 是 怎么 来 的 ？ 是 坐 飞机 来 的 吗 ？ ” 她 说 ： “ 不 是 ， 我 是 坐 火车 来 的 。 ”\n\n“ 你 是 几 点 到 的 ？ ” “ 早上 八 点 零 五 分 。 ” 她 是 一 个 人 来 的 。 她 一 到 车站 ， 就 给 我 打电话 。\n\n“ 路上 怎么样 ？ ” “ 很 好 ， 火车 上 人 不 多 。 ”\n\n那 天 我 要 上班 。 我 在 公司 工作 ， 下午 五 点 下班 。 下班 后 ， 我 打车 去 找 她 ， 我们 进 了 一 个 饭馆 吃 饭 。 她 问 我 ： “ 你 的 家人 都 好 吗 ？ ”\n\n我 问 她 ： “ 你 什么 时候 回去 ？ ” 她 说 ： “ 星期三 。 我 还是 坐 火车 回去 。 ”",
+  "translationEn": "Last Sunday my girlfriend came to Beijing to see me.\n\nI asked her: \"How did you come? By plane?\" She said: \"No, I came by train.\"\n\n\"What time did you get in?\" \"At five past eight this morning.\" She came on her own. As soon as she got to the station, she phoned me.\n\n\"How was the journey?\" \"Fine; there weren’t many people on the train.\"\n\nThat day I had to work. I work at a company and finish at five. After work I took a taxi to meet her, and we went into a restaurant to eat. She asked me: \"Is your family all well?\"\n\nI asked her: \"When are you going back?\" She said: \"On Wednesday. I’m going back by train again.\"",
+  "newLemmas": [
+    "周",
+    "星期日",
+    "女朋友",
+    "零",
+    "打电话",
+    "路上",
+    "上班",
+    "公司",
+    "下班",
+    "打车",
+    "进",
+    "饭馆",
+    "家人",
+    "回去"
+  ],
+  "glosses": {
+    "还是": {
+      "lemma": "还是",
+      "gloss": "still",
+      "pos": "adverb",
+      "py": "hái shi",
+      "note": "Here 还是 is \"still, as before\", not \"or\"."
+    }
+  },
+  "phrases": [
+    {
+      "s": "是 怎么 来 的",
+      "gloss": "how did you come",
+      "note": "是…的 asks about the how, when or who of something that has already happened."
+    },
+    {
+      "s": "是 坐 火车 来 的",
+      "gloss": "came by train"
+    },
+    {
+      "s": "八 点 零 五 分",
+      "gloss": "8:05"
+    },
+    {
+      "s": "一 到 车站 ， 就",
+      "gloss": "as soon as she got to the station",
+      "note": "一…就…: as soon as …, then …."
+    }
+  ]
+}

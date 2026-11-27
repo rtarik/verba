@@ -1,0 +1,44 @@
+{
+  "id": "hsk2-u9-04-zai-fan-guan",
+  "level": "HSK2",
+  "unit": 9,
+  "order": 4,
+  "title": "在饭馆",
+  "titleEn": "At the restaurant",
+  "blurbEn": "Buns, noodles, fish and three kinds of tea.",
+  "grammarRefs": [
+    "measure-words",
+    "comparisons"
+  ],
+  "body": "星期六 中午 ， 我们 一起 去 饭馆 吃 饭 。 我们 进去 的 时候 ， 一 位 女士 说 ： “ 你们 好 ！ 请 这边 坐 。 ”\n\n这 个 饭馆 的 菜 很 多 ： 有 包子 、 面条儿 、 鸡蛋 、 肉 和 鱼 。 女士 问 ： “ 你们 想 吃 哪些 ？ ”\n\n爸爸 要 了 一 条 鱼 ， 妈妈 要 了 一些 包子 。 我 不 吃 肉 ， 我 要 了 鸡蛋 面条儿 。 吃 饭 前 ， 妈妈 让 我们 去 洗 手 。\n\n喝 的 呢 ？ 有 红茶 、 绿茶 ， 还 有 奶茶 。 有些 人 喜欢 红茶 ， 有些 人 喜欢 绿茶 ， 我 最 喜欢 奶茶 ！\n\n妈妈 说 ： “ 这里 的 包子 很 好吃 ， 但是 我 包 的 包子 比 这里 的 还 好吃 ！ ”",
+  "translationEn": "On Saturday at noon we all went to a restaurant for lunch. As we went in, a lady said: \"Hello! Please sit over here.\"\n\nThe restaurant has lots of dishes: buns, noodles, eggs, meat and fish. The lady asked: \"Which would you like?\"\n\nDad ordered a fish, and Mum ordered some buns. I don’t eat meat, so I had egg noodles. Before eating, Mum sent us to wash our hands.\n\nAnd to drink? There’s black tea, green tea, and milk tea too. Some people like black tea, some like green tea; I like milk tea best!\n\nMum said: \"The buns here are delicious, but the ones I make are even better!\"",
+  "newLemmas": [
+    "进去",
+    "女士",
+    "这边",
+    "包子",
+    "面条儿",
+    "鸡蛋",
+    "肉",
+    "鱼",
+    "哪些",
+    "条",
+    "洗",
+    "红茶",
+    "绿茶",
+    "奶茶",
+    "有些",
+    "包"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "喝 的",
+      "gloss": "things to drink"
+    },
+    {
+      "s": "我 包 的 包子",
+      "gloss": "the buns I make"
+    }
+  ]
+}
