@@ -1,0 +1,34 @@
+{
+  "id": "hsk1-u3-05-ji-kou-ren",
+  "level": "HSK1",
+  "unit": 3,
+  "order": 5,
+  "title": "你家有几口人？",
+  "titleEn": "How many people are in your family?",
+  "blurbEn": "Families: older and younger brothers and sisters, and the measure word 口.",
+  "grammarRefs": [
+    "you-meiyou",
+    "measure-words",
+    "ji-and-duoshao",
+    "reading-chinese-text"
+  ],
+  "body": "我 家 有 四 口 人 ： 爸爸 、 妈妈 、 哥哥 和 我 。 咪咪 呢 ？ 咪咪 不 是 人 ， 但是 它 也 是 我们 家 的 ！\n\n李月 家 有 几 口 人 ？ 她 有 一 个 姐姐 ， 没有 哥哥 。 她 姐姐 二十二 岁 ， 是 医生 ， 在 美国 工作 。\n\n大卫 有 两 个 妹妹 和 一 个 弟弟 ， 他 家 有 六 口 人 。\n\n你 家 有 几 口 人 ？ 你 有 哥哥 姐姐 吗 ？",
+  "translationEn": "There are four people in my family: Dad, Mum, my brother and me. What about Mimi? Mimi is not a person, but she is part of our family too!\n\nHow many people are in Li Yue’s family? She has an older sister and no older brother. Her sister is twenty-two; she is a doctor and works in America.\n\nDavid has two younger sisters and a younger brother: there are six people in his family.\n\nHow many people are in your family? Do you have older brothers or sisters?",
+  "newLemmas": [
+    "口",
+    "姐姐",
+    "美国",
+    "医生",
+    "工作",
+    "妹妹",
+    "弟弟"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "在 美国 工作",
+      "gloss": "works in America",
+      "note": "在 + place comes before the verb: \"in America works\"."
+    }
+  ]
+}

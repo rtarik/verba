@@ -1,0 +1,37 @@
+{
+  "id": "hsk1-u3-01-mi-mi-zai-nar",
+  "level": "HSK1",
+  "unit": 3,
+  "order": 1,
+  "title": "咪咪在哪儿？",
+  "titleEn": "Where is Mimi?",
+  "blurbEn": "Looking for the cat: 在 for where something is, and on, under, in.",
+  "grammarRefs": [
+    "location",
+    "shi"
+  ],
+  "body": "现在 七 点 。 咪咪 在 哪儿 ？\n\n它 不 在 床 上 ， 也 不 在 桌子 下 。 桌子 下 是 黑黑 ， 不 是 咪咪 。\n\n啊 ！ 咪咪 在 我 的 书包 里 ！ 咪咪 ， 你 不 是 学生 ， 你 不 上课 ！",
+  "translationEn": "It is seven o’clock. Where is Mimi?\n\nShe is not on the bed, and not under the table. Under the table is Heihei, not Mimi.\n\nAh! Mimi is in my school bag! Mimi, you are not a student, you don’t go to class!",
+  "newLemmas": [
+    "哪儿",
+    "床",
+    "上",
+    "桌子",
+    "下",
+    "啊",
+    "书包",
+    "里"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "在 床 上",
+      "gloss": "on the bed",
+      "note": "在 + place + 上: the \"on\" comes after the noun."
+    },
+    {
+      "s": "在 桌子 下",
+      "gloss": "under the table"
+    }
+  ]
+}

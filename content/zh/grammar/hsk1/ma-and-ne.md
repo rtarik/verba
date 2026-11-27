@@ -42,3 +42,10 @@ Answer with the verb or adjective: `是` / `不是`, `有` / (没有, coming lat
 
 A question with a question word is already a question, so it **never takes 吗**:
 ~~你叫什么名字吗？~~ is wrong.
+
+The same goes for every question word you meet: 哪儿 (where), 几 and 多少 (how many).
+
+## Negative questions sound surprised
+
+`你不喝茶吗？` Don't you drink tea? As in English, a negative question expects a yes, and is a
+little surprised to be asking.

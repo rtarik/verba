@@ -1,0 +1,31 @@
+{
+  "id": "hsk1-u4-03-wo-hui-shuo-zhong-wen",
+  "level": "HSK1",
+  "unit": 4,
+  "order": 3,
+  "title": "我会说中文",
+  "titleEn": "I can speak Chinese",
+  "blurbEn": "What people can do: 会 for skills, 能 for what is possible.",
+  "grammarRefs": [
+    "hui-neng"
+  ],
+  "body": "大卫 会 说 中文 ， 也 会 写 汉字 。 他 的 汉字 很 漂亮 ！\n\n我 哥哥 会 开车 。 我 不 会 开车 。 我 十五 岁 ， 不 能 开车 。\n\n李月 会 做 中国 菜 。 我 不 会 做 菜 ， 但是 我 会 吃 ！\n\n你 会 说 中文 吗 ？ 你 会 做 中国 菜 吗 ？",
+  "translationEn": "David can speak Chinese, and he can write characters too. His characters are beautiful!\n\nMy brother can drive. I can’t drive. I’m fifteen, so I’m not allowed to.\n\nLi Yue can cook Chinese food. I can’t cook, but I can eat!\n\nCan you speak Chinese? Can you cook Chinese food?",
+  "newLemmas": [
+    "会",
+    "写",
+    "汉字",
+    "开车",
+    "能",
+    "做",
+    "菜"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "做 菜",
+      "gloss": "to cook",
+      "at": 35
+    }
+  ]
+}

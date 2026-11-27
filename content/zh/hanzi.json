@@ -474,5 +474,764 @@
       "huān"
     ],
     "gloss": "joyful"
+  },
+  "几": {
+    "py": [
+      "jǐ",
+      "jī"
+    ],
+    "gloss": "how many; a few"
+  },
+  "岁": {
+    "py": [
+      "suì"
+    ],
+    "gloss": "year of age"
+  },
+  "十": {
+    "py": [
+      "shí"
+    ],
+    "gloss": "ten"
+  },
+  "五": {
+    "py": [
+      "wǔ"
+    ],
+    "gloss": "five"
+  },
+  "二": {
+    "py": [
+      "èr"
+    ],
+    "gloss": "two"
+  },
+  "三": {
+    "py": [
+      "sān"
+    ],
+    "gloss": "three"
+  },
+  "两": {
+    "py": [
+      "liǎng"
+    ],
+    "gloss": "two (of something)"
+  },
+  "四": {
+    "py": [
+      "sì"
+    ],
+    "gloss": "four"
+  },
+  "现": {
+    "py": [
+      "xiàn"
+    ],
+    "gloss": "now; to appear"
+  },
+  "点": {
+    "py": [
+      "diǎn"
+    ],
+    "gloss": "dot; o’clock"
+  },
+  "六": {
+    "py": [
+      "liù",
+      "lù"
+    ],
+    "gloss": "six"
+  },
+  "半": {
+    "py": [
+      "bàn"
+    ],
+    "gloss": "half"
+  },
+  "起": {
+    "py": [
+      "qǐ"
+    ],
+    "gloss": "to rise"
+  },
+  "床": {
+    "py": [
+      "chuáng"
+    ],
+    "gloss": "bed"
+  },
+  "七": {
+    "py": [
+      "qī"
+    ],
+    "gloss": "seven"
+  },
+  "八": {
+    "py": [
+      "bā"
+    ],
+    "gloss": "eight"
+  },
+  "今": {
+    "py": [
+      "jīn"
+    ],
+    "gloss": "now, this"
+  },
+  "天": {
+    "py": [
+      "tiān"
+    ],
+    "gloss": "day; sky"
+  },
+  "星": {
+    "py": [
+      "xīng"
+    ],
+    "gloss": "star"
+  },
+  "期": {
+    "py": [
+      "qī",
+      "jī"
+    ],
+    "gloss": "period of time"
+  },
+  "上": {
+    "py": [
+      "shàng",
+      "shǎng"
+    ],
+    "gloss": "up, on; to go to"
+  },
+  "课": {
+    "py": [
+      "kè"
+    ],
+    "gloss": "lesson, class"
+  },
+  "九": {
+    "py": [
+      "jiǔ"
+    ],
+    "gloss": "nine"
+  },
+  "号": {
+    "py": [
+      "hào",
+      "háo"
+    ],
+    "gloss": "number; day of the month"
+  },
+  "日": {
+    "py": [
+      "rì"
+    ],
+    "gloss": "sun; day"
+  },
+  "快": {
+    "py": [
+      "kuài"
+    ],
+    "gloss": "fast; happy"
+  },
+  "乐": {
+    "py": [
+      "lè",
+      "yuè"
+    ],
+    "gloss": "happy; music (yuè)"
+  },
+  "年": {
+    "py": [
+      "nián"
+    ],
+    "gloss": "year"
+  },
+  "说": {
+    "py": [
+      "shuō",
+      "shuì"
+    ],
+    "gloss": "to say, to speak"
+  },
+  "多": {
+    "py": [
+      "duō"
+    ],
+    "gloss": "many, much"
+  },
+  "少": {
+    "py": [
+      "shǎo",
+      "shào"
+    ],
+    "gloss": "few, little"
+  },
+  "百": {
+    "py": [
+      "bǎi"
+    ],
+    "gloss": "hundred"
+  },
+  "个": {
+    "py": [
+      "gè"
+    ],
+    "gloss": "(general measure word)"
+  },
+  "班": {
+    "py": [
+      "bān"
+    ],
+    "gloss": "class (group of students)"
+  },
+  "男": {
+    "py": [
+      "nán"
+    ],
+    "gloss": "male"
+  },
+  "女": {
+    "py": [
+      "nǚ"
+    ],
+    "gloss": "female"
+  },
+  "吃": {
+    "py": [
+      "chī"
+    ],
+    "gloss": "to eat"
+  },
+  "早": {
+    "py": [
+      "zǎo"
+    ],
+    "gloss": "early; morning"
+  },
+  "饭": {
+    "py": [
+      "fàn"
+    ],
+    "gloss": "cooked rice; meal"
+  },
+  "去": {
+    "py": [
+      "qù"
+    ],
+    "gloss": "to go"
+  },
+  "回": {
+    "py": [
+      "huí"
+    ],
+    "gloss": "to return"
+  },
+  "晚": {
+    "py": [
+      "wǎn"
+    ],
+    "gloss": "evening; late"
+  },
+  "睡": {
+    "py": [
+      "shuì"
+    ],
+    "gloss": "to sleep"
+  },
+  "觉": {
+    "py": [
+      "jiào",
+      "jué"
+    ],
+    "gloss": "sleep (jiào); to feel (jué)"
+  },
+  "儿": {
+    "py": [
+      "ér"
+    ],
+    "gloss": "child; (suffix)"
+  },
+  "桌": {
+    "py": [
+      "zhuō"
+    ],
+    "gloss": "table"
+  },
+  "子": {
+    "py": [
+      "zǐ"
+    ],
+    "gloss": "child; (noun suffix)"
+  },
+  "啊": {
+    "py": [
+      "ā",
+      "á",
+      "ǎ",
+      "à",
+      "a"
+    ],
+    "gloss": "(exclamation)"
+  },
+  "书": {
+    "py": [
+      "shū"
+    ],
+    "gloss": "book"
+  },
+  "包": {
+    "py": [
+      "bāo"
+    ],
+    "gloss": "bag; to wrap"
+  },
+  "里": {
+    "py": [
+      "lǐ"
+    ],
+    "gloss": "inside"
+  },
+  "下": {
+    "py": [
+      "xià"
+    ],
+    "gloss": "down, under"
+  },
+  "房": {
+    "py": [
+      "fáng"
+    ],
+    "gloss": "house; room"
+  },
+  "间": {
+    "py": [
+      "jiān",
+      "jiàn"
+    ],
+    "gloss": "room; between"
+  },
+  "张": {
+    "py": [
+      "zhāng"
+    ],
+    "gloss": "(measure word for flat things)"
+  },
+  "本": {
+    "py": [
+      "běn"
+    ],
+    "gloss": "root; (measure word for books)"
+  },
+  "杯": {
+    "py": [
+      "bēi"
+    ],
+    "gloss": "cup"
+  },
+  "茶": {
+    "py": [
+      "chá"
+    ],
+    "gloss": "tea"
+  },
+  "没": {
+    "py": [
+      "méi",
+      "mò"
+    ],
+    "gloss": "not (have)"
+  },
+  "椅": {
+    "py": [
+      "yǐ"
+    ],
+    "gloss": "chair"
+  },
+  "还": {
+    "py": [
+      "hái",
+      "huán"
+    ],
+    "gloss": "still, also; to give back (huán)"
+  },
+  "手": {
+    "py": [
+      "shǒu"
+    ],
+    "gloss": "hand"
+  },
+  "机": {
+    "py": [
+      "jī"
+    ],
+    "gloss": "machine"
+  },
+  "新": {
+    "py": [
+      "xīn"
+    ],
+    "gloss": "new"
+  },
+  "东": {
+    "py": [
+      "dōng"
+    ],
+    "gloss": "east"
+  },
+  "西": {
+    "py": [
+      "xī"
+    ],
+    "gloss": "west"
+  },
+  "后": {
+    "py": [
+      "hòu"
+    ],
+    "gloss": "behind, after"
+  },
+  "面": {
+    "py": [
+      "miàn"
+    ],
+    "gloss": "face, side; noodles"
+  },
+  "近": {
+    "py": [
+      "jìn"
+    ],
+    "gloss": "near"
+  },
+  "前": {
+    "py": [
+      "qián"
+    ],
+    "gloss": "front, before"
+  },
+  "商": {
+    "py": [
+      "shāng"
+    ],
+    "gloss": "trade"
+  },
+  "店": {
+    "py": [
+      "diàn"
+    ],
+    "gloss": "shop"
+  },
+  "旁": {
+    "py": [
+      "páng"
+    ],
+    "gloss": "side"
+  },
+  "边": {
+    "py": [
+      "biān"
+    ],
+    "gloss": "side, edge"
+  },
+  "口": {
+    "py": [
+      "kǒu"
+    ],
+    "gloss": "mouth"
+  },
+  "姐": {
+    "py": [
+      "jiě"
+    ],
+    "gloss": "older sister"
+  },
+  "医": {
+    "py": [
+      "yī"
+    ],
+    "gloss": "medicine, doctor"
+  },
+  "工": {
+    "py": [
+      "gōng"
+    ],
+    "gloss": "work"
+  },
+  "作": {
+    "py": [
+      "zuò"
+    ],
+    "gloss": "to do, to make"
+  },
+  "妹": {
+    "py": [
+      "mèi"
+    ],
+    "gloss": "younger sister"
+  },
+  "弟": {
+    "py": [
+      "dì"
+    ],
+    "gloss": "younger brother"
+  },
+  "教": {
+    "py": [
+      "jiāo",
+      "jiào"
+    ],
+    "gloss": "to teach"
+  },
+  "室": {
+    "py": [
+      "shì"
+    ],
+    "gloss": "room"
+  },
+  "把": {
+    "py": [
+      "bǎ",
+      "bà"
+    ],
+    "gloss": "(measure word for things with a handle)"
+  },
+  "台": {
+    "py": [
+      "tái"
+    ],
+    "gloss": "platform; (measure word for machines)"
+  },
+  "电": {
+    "py": [
+      "diàn"
+    ],
+    "gloss": "electricity"
+  },
+  "脑": {
+    "py": [
+      "nǎo"
+    ],
+    "gloss": "brain"
+  },
+  "午": {
+    "py": [
+      "wǔ"
+    ],
+    "gloss": "noon"
+  },
+  "想": {
+    "py": [
+      "xiǎng"
+    ],
+    "gloss": "to think; to want; to miss"
+  },
+  "喝": {
+    "py": [
+      "hē",
+      "hè"
+    ],
+    "gloss": "to drink"
+  },
+  "咖": {
+    "py": [
+      "kā",
+      "gā"
+    ],
+    "gloss": "(in 咖啡, coffee)"
+  },
+  "啡": {
+    "py": [
+      "fēi"
+    ],
+    "gloss": "(in 咖啡, coffee)"
+  },
+  "要": {
+    "py": [
+      "yào",
+      "yāo"
+    ],
+    "gloss": "to want; will; must"
+  },
+  "水": {
+    "py": [
+      "shuǐ"
+    ],
+    "gloss": "water"
+  },
+  "买": {
+    "py": [
+      "mǎi"
+    ],
+    "gloss": "to buy"
+  },
+  "苹": {
+    "py": [
+      "píng"
+    ],
+    "gloss": "(in 苹果, apple)"
+  },
+  "果": {
+    "py": [
+      "guǒ"
+    ],
+    "gloss": "fruit"
+  },
+  "钱": {
+    "py": [
+      "qián"
+    ],
+    "gloss": "money"
+  },
+  "块": {
+    "py": [
+      "kuài"
+    ],
+    "gloss": "piece; yuan (spoken)"
+  },
+  "贵": {
+    "py": [
+      "guì"
+    ],
+    "gloss": "expensive"
+  },
+  "问": {
+    "py": [
+      "wèn"
+    ],
+    "gloss": "to ask"
+  },
+  "了": {
+    "py": [
+      "le",
+      "liǎo"
+    ],
+    "gloss": "(completed action; change)"
+  },
+  "会": {
+    "py": [
+      "huì",
+      "kuài"
+    ],
+    "gloss": "can (learned skill); meeting"
+  },
+  "写": {
+    "py": [
+      "xiě"
+    ],
+    "gloss": "to write"
+  },
+  "汉": {
+    "py": [
+      "hàn"
+    ],
+    "gloss": "Chinese (the Han people)"
+  },
+  "开": {
+    "py": [
+      "kāi"
+    ],
+    "gloss": "to open; to drive"
+  },
+  "车": {
+    "py": [
+      "chē",
+      "jū"
+    ],
+    "gloss": "vehicle, car"
+  },
+  "能": {
+    "py": [
+      "néng"
+    ],
+    "gloss": "can, be able to"
+  },
+  "做": {
+    "py": [
+      "zuò"
+    ],
+    "gloss": "to do, to make"
+  },
+  "菜": {
+    "py": [
+      "cài"
+    ],
+    "gloss": "dish; vegetable"
+  },
+  "昨": {
+    "py": [
+      "zuó"
+    ],
+    "gloss": "yesterday"
+  },
+  "看": {
+    "py": [
+      "kàn",
+      "kān"
+    ],
+    "gloss": "to look, to watch, to read"
+  },
+  "影": {
+    "py": [
+      "yǐng"
+    ],
+    "gloss": "shadow; film"
+  },
+  "病": {
+    "py": [
+      "bìng"
+    ],
+    "gloss": "illness; to be ill"
+  },
+  "院": {
+    "py": [
+      "yuàn"
+    ],
+    "gloss": "courtyard; institution"
+  },
+  "给": {
+    "py": [
+      "gěi",
+      "jǐ"
+    ],
+    "gloss": "to give; for, to"
+  },
+  "打": {
+    "py": [
+      "dǎ",
+      "dá"
+    ],
+    "gloss": "to hit; to make (a call)"
+  },
+  "话": {
+    "py": [
+      "huà"
+    ],
+    "gloss": "speech, words"
+  },
+  "来": {
+    "py": [
+      "lái"
+    ],
+    "gloss": "to come"
+  },
+  "忙": {
+    "py": [
+      "máng"
+    ],
+    "gloss": "busy"
+  },
+  "节": {
+    "py": [
+      "jié"
+    ],
+    "gloss": "festival; (measure word for lessons)"
+  },
+  "出": {
+    "py": [
+      "chū"
+    ],
+    "gloss": "to go out"
   }
 }

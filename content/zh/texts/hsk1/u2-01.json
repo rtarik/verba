@@ -1,0 +1,34 @@
+{
+  "id": "hsk1-u2-01-ni-ji-sui",
+  "level": "HSK1",
+  "unit": 2,
+  "order": 1,
+  "title": "你几岁？",
+  "titleEn": "How old are you?",
+  "blurbEn": "Numbers up to a hundred, and ages, which need no verb at all.",
+  "grammarRefs": [
+    "numbers",
+    "ji-and-duoshao"
+  ],
+  "body": "我 十五 岁 。 我 哥哥 二十 岁 ， 他 是 大学生 。\n\n咪咪 是 我 的 猫 ， 它 三 岁 。 黑黑 是 我 哥哥 的 狗 ， 它 两 岁 。\n\n我 爸爸 五十 岁 ， 我 妈妈 四十五 岁 。\n\n你 几 岁 ？ 你 有 猫 吗 ？ 它 几 岁 ？",
+  "translationEn": "I am fifteen. My brother is twenty; he is a university student.\n\nMimi is my cat; she is three. Heihei is my brother’s dog; he is two.\n\nMy dad is fifty, and my mum is forty-five.\n\nHow old are you? Do you have a cat? How old is it?",
+  "newLemmas": [
+    "几",
+    "岁",
+    "十",
+    "五",
+    "二",
+    "三",
+    "两",
+    "四",
+    "大学生"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "十五 岁",
+      "gloss": "fifteen years old",
+      "note": "No 是: an age follows the person directly."
+    }
+  ]
+}

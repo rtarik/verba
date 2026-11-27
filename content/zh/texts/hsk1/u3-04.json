@@ -1,0 +1,30 @@
+{
+  "id": "hsk1-u3-04-wo-jia-zai-xue-xiao-hou-mian",
+  "level": "HSK1",
+  "unit": 3,
+  "order": 4,
+  "title": "我家在学校后面",
+  "titleEn": "My home is behind the school",
+  "blurbEn": "In front of, behind, next to: where places are.",
+  "grammarRefs": [
+    "location",
+    "you-meiyou"
+  ],
+  "body": "我 家 在 哪儿 ？ 我 家 在 学校 后面 ， 很 近 。\n\n学校 前面 有 一 个 小 商店 。 商店 旁边 是 李月 的 家 。\n\n李月 家 前面 有 一 只 黑 狗 。 它 不 是 黑黑 ！ 李月 很 喜欢 它 。\n\n你 家 在 哪儿 ？ 你 家 旁边 有 商店 吗 ？",
+  "translationEn": "Where is my home? It is behind the school, very close.\n\nIn front of the school there is a little shop. Next to the shop is Li Yue’s house.\n\nIn front of Li Yue’s house there is a black dog. It is not Heihei! Li Yue really likes it.\n\nWhere is your home? Is there a shop next to it?",
+  "newLemmas": [
+    "后面",
+    "近",
+    "前面",
+    "商店",
+    "旁边"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "在 学校 后面",
+      "gloss": "behind the school",
+      "note": "\"School-behind\": the place word follows the noun."
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Phrase, Text, WordToken } from '@content/schema'
+import { isVocabulary } from '@content/pos'
 import { useVocab, useVocabStore } from '@/lib/vocab'
 import { useCourse } from '@/lib/course'
 import type { PinyinMode } from '@/lib/pinyin'
@@ -67,10 +68,10 @@ export function TextBody({
     // it, sweeping the cursor across a line would mark the whole line known.
     dwellTimer.current = window.setTimeout(() => {
       const lemmas = phrase
-        ? words.filter((w) => w.i >= phrase.from && w.i <= phrase.to && w.pos !== 'name').map((w) => w.lemma)
-        : word.pos === 'name'
-          ? []
-          : [word.lemma]
+        ? words.filter((w) => w.i >= phrase.from && w.i <= phrase.to && isVocabulary(w.pos)).map((w) => w.lemma)
+        : isVocabulary(word.pos)
+          ? [word.lemma]
+          : []
       if (lemmas.length) vocab.markKnown(lemmas)
     }, DWELL_MS)
   }
@@ -100,10 +101,10 @@ export function TextBody({
           // Proper nouns are not vocabulary — they are skipped by the tracker, so
           // if they were tinted they would stay tinted forever. Render them plain
           // while keeping them hoverable for the gloss.
-          const status = t.pos === 'name' ? 'known' : state[t.lemma]?.status ?? 'unknown'
+          const status = !isVocabulary(t.pos) ? 'known' : state[t.lemma]?.status ?? 'unknown'
           const inPhrase = hoveredPhrase && t.i >= hoveredPhrase.from && t.i <= hoveredPhrase.to
-          // Names are never "learned", so in 'unknown' mode their pinyin stays.
-          const hidePinyin = pinyin === 'unknown' && status === 'known' && t.pos !== 'name'
+          // Names and numbers are never "learned", so in 'unknown' mode their pinyin stays.
+          const hidePinyin = pinyin === 'unknown' && status === 'known' && isVocabulary(t.pos)
 
           return (
             <span
@@ -118,7 +119,7 @@ export function TextBody({
               ].join(' ')}
               onMouseEnter={(e) => enter(t, e.currentTarget)}
               onMouseLeave={leave}
-              onClick={() => t.pos !== 'name' && vocab.toggle(t.lemma)}
+              onClick={() => isVocabulary(t.pos) && vocab.toggle(t.lemma)}
             >
               {showPinyin && t.py ? <ruby>{t.s}<rt>{t.py}</rt></ruby> : t.s}
             </span>

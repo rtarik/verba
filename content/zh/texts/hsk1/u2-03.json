@@ -1,0 +1,39 @@
+{
+  "id": "hsk1-u2-03-jin-tian-xing-qi-ji",
+  "level": "HSK1",
+  "unit": 2,
+  "order": 3,
+  "title": "今天星期几？",
+  "titleEn": "What day is it today?",
+  "blurbEn": "The days of the week, which are simply numbered.",
+  "grammarRefs": [
+    "dates",
+    "telling-time",
+    "reading-chinese-text"
+  ],
+  "body": "今天 星期 几 ？ 今天 星期五 。 明天 是 星期六 ！\n\n我 星期一 、 星期二 、 星期三 、 星期四 和 星期五 都 上课 。 星期六 和 星期天 我 不 上课 。\n\n我 很 喜欢 星期六 。 星期六 我 九 点 起床 ！\n\n你 呢 ？ 你 星期 几 上课 ？",
+  "translationEn": "What day is it today? Today is Friday. Tomorrow is Saturday!\n\nI have classes on Monday, Tuesday, Wednesday, Thursday and Friday. On Saturday and Sunday I have no classes.\n\nI really like Saturdays. On Saturday I get up at nine!\n\nAnd you? Which days do you have classes?",
+  "newLemmas": [
+    "今天",
+    "星期",
+    "星期一",
+    "星期二",
+    "星期三",
+    "星期四",
+    "星期五",
+    "星期六",
+    "星期天",
+    "明天",
+    "上课",
+    "九"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "星期 几",
+      "gloss": "which day of the week",
+      "note": "The days are numbered, so the question asks \"week-how-many?\"",
+      "at": 1
+    }
+  ]
+}

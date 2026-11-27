@@ -17,6 +17,8 @@ import {
 import { createConjugator, type VerbSpecs } from '../../engine/conjugate.ts'
 import { annotate, createAnalyzer } from '../../engine/analyze.ts'
 import { applySandhi, checkWord, joinSyllables, type RunSyllable } from '../../engine/pinyin.ts'
+import { isCompoundNumber, numberValue } from '../../engine/chinese-numbers.ts'
+import { UNTRACKED_NUMBER } from '../../content/pos.ts'
 import { tokenize, wordSurfaces, hashBody, isHan, type TokenizerMode } from './tokenize.ts'
 
 export const ROOT = resolve(fileURLToPath(new URL('../..', import.meta.url)))
@@ -50,6 +52,13 @@ export interface Diagnostics { errors: string[]; warnings: string[] }
  * suffixes in «-ron» and «-ra».
  */
 const isName = (pos?: string) => pos === 'name' || pos === 'suffix'
+
+/**
+ * A compound number in a segmented course (十八, 二〇二六). Its meaning and
+ * pinyin are derived from its characters, so it is not vocabulary of its own;
+ * the gate checks its digits instead.
+ */
+const NUMBER_POS = UNTRACKED_NUMBER
 
 function walkJson(dir: string): string[] {
   if (!existsSync(dir)) return []
@@ -167,6 +176,10 @@ export function compileAll(language: Language, dir = courseDir(language.id)): Co
     const unexplained = new Set<string>()
     for (const word of text.tokens.filter((t): t is WordToken => t.k === 'w')) {
       if (isName(word.pos)) continue
+      if (word.pos === NUMBER_POS) {
+        for (const c of new Set(word.s)) if (!introduced.has(c) && !declared.has(c)) unexplained.add(c)
+        continue
+      }
       const lemma = word.lemma
       if (!introduced.has(lemma) && !declared.has(lemma)) unexplained.add(lemma)
       if (!lexicon[lemma]) {
@@ -421,7 +434,8 @@ function compileText(
       src.glosses[t.s] ??
       src.glosses[t.s.toLowerCase()] ??
       curated[t.s] ??
-      curated[t.s.toLowerCase()]
+      curated[t.s.toLowerCase()] ??
+      (mode === 'segmented' && isCompoundNumber(t.s) ? numberEntry(src.id, t.s, curated, errors) : undefined)
     if (!entry) {
       missing.add(t.s)
       // Keep compiling so one run reports every missing gloss, not just the first.
@@ -553,6 +567,22 @@ function checkPunctuation(src: SourceText, raw: ReturnType<typeof tokenize>, err
  * printed in this text: 一 and 不 change tone with the word after them, and a
  * pause (any punctuation, or a paragraph break) resets that.
  */
+/** The derived entry for a compound number: 十八 -> "18", shí bā. */
+function numberEntry(id: string, s: string, curated: Record<string, { py?: string }>, errors: string[]) {
+  const value = numberValue(s)
+  if (value === null) {
+    errors.push(`${id}: "${s}" is not a well-formed number`)
+    return undefined
+  }
+  const parts = [...s].map((c) => curated[c]?.py)
+  const missing = [...s].filter((_, k) => !parts[k])
+  if (missing.length) {
+    errors.push(`${id}: the number "${s}" needs a lexicon entry with pinyin for ${[...new Set(missing)].join('、')}`)
+    return undefined
+  }
+  return { lemma: s, gloss: String(value), pos: NUMBER_POS, py: parts.join(' ') }
+}
+
 function attachPinyin(
   id: string,
   tokens: Token[],

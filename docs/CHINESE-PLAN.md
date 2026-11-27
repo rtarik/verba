@@ -268,7 +268,19 @@ Each step is one commit and leaves the site working.
 
 **Content, one unit per commit**
 
-- [ ] 7. Units 2–4 (finishes HSK 1), then **audit**
+- [x] 7. Units 2–4 (finishes HSK 1), then **audit**
+  *Done.* 18 texts (50–94 characters), all with audio passing the exact-text check. HSK 1 now
+  has 24 texts, 1,211 words, 187 lemmas, 197 characters, and no budget warnings. 18 grammar
+  pages, plus the audit's two new ones. **Compound numbers** (十八, 四十五, 二〇二六) are now derived
+  by the compiler (`engine/chinese-numbers.ts`): meaning and pinyin come from their digits, the
+  gate checks the digits, and the app treats them like names (`content/pos.ts`). Spanish is
+  untouched: its own `number` part of speech is still vocabulary.
+  **HSK 1 audit:** five structures used but unexplained: 也/都 before the verb (15 texts), nouns
+  and adjectives before nouns without 的 (10), 去/来/回 + place (6), quotes and the list comma 、
+  (5 and 4), 给 + person (2), and the negative question 你不喝茶吗 (1). Fixed with a word-order
+  page, a reading-the-page page, and sections added to 的 and 吗/呢. No text needed changing.
+  Not yet checked in the browser beyond the content build. HSK levels on 咖啡, 咖啡店 and 苹果
+  are set to HSK2 by hand; all levels still want a check against the official list.
 - [ ] 8. Units 5–9 (HSK 2), then **audit**
 - [ ] 9. Units 10–16 (HSK 3), then **audit**
 - [ ] 10. Units 17–24 (HSK 4), then a **final audit**

@@ -1,0 +1,43 @@
+{
+  "id": "hsk1-u4-02-duo-shao-qian",
+  "level": "HSK1",
+  "unit": 4,
+  "order": 2,
+  "title": "多少钱？",
+  "titleEn": "How much is it?",
+  "blurbEn": "Shopping with Mum: prices, and a first 了 in 太贵了.",
+  "grammarRefs": [
+    "prices",
+    "xiang-yao",
+    "measure-words"
+  ],
+  "body": "今天 星期六 ， 我 和 妈妈 去 商店 买 东西 。\n\n妈妈 要 买 苹果 。 她 问 ： “ 苹果 多少 钱 一 个 ？ ” “ 三 块 。 ” “ 太 贵 了 ！ ”\n\n我 要 买 一 本 书 。 这 本 书 三十八 块 钱 ， 不 贵 。\n\n你 喜欢 买 东西 吗 ？",
+  "translationEn": "Today is Saturday. Mum and I go to the shops.\n\nMum wants to buy apples. She asks: \"How much are the apples each?\" \"Three yuan.\" \"That’s too expensive!\"\n\nI want to buy a book. This book is thirty-eight yuan: not expensive.\n\nDo you like shopping?",
+  "newLemmas": [
+    "买",
+    "苹果",
+    "问",
+    "钱",
+    "块",
+    "贵",
+    "了"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "多少 钱 一 个",
+      "gloss": "how much each?",
+      "note": "The price question, with the unit at the end: \"how much money one?\""
+    },
+    {
+      "s": "太 贵 了",
+      "gloss": "too expensive!",
+      "note": "太 … 了: \"too …!\" The 了 belongs to the pattern."
+    },
+    {
+      "s": "买 东西",
+      "gloss": "to go shopping",
+      "at": 7
+    }
+  ]
+}

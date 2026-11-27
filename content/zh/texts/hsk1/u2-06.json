@@ -1,0 +1,34 @@
+{
+  "id": "hsk1-u2-06-wo-de-yi-tian",
+  "level": "HSK1",
+  "unit": 2,
+  "order": 6,
+  "title": "我的一天",
+  "titleEn": "My day",
+  "blurbEn": "Wang Ming’s day from breakfast to bed. Unit 2 put together.",
+  "grammarRefs": [
+    "telling-time",
+    "numbers",
+    "word-order"
+  ],
+  "body": "这 是 我 的 一 天 。\n\n我 六 点 半 起床 ， 七 点 吃 早饭 。 七 点 半 我 去 学校 。 我们 八 点 上课 。\n\n五 点 我 回 家 。 六 点 半 我 和 爸爸 妈妈 吃 晚饭 。\n\n晚上 十 点 我 睡觉 。\n\n你 呢 ？ 你 几 点 吃 早饭 ？ 几 点 睡觉 ？",
+  "translationEn": "This is my day.\n\nI get up at half past six and have breakfast at seven. At half past seven I go to school. Classes start at eight.\n\nAt five I go home. At half past six I have dinner with my mum and dad.\n\nIn the evening, at ten, I go to bed.\n\nAnd you? What time do you have breakfast? What time do you go to bed?",
+  "newLemmas": [
+    "天",
+    "吃",
+    "早饭",
+    "去",
+    "回",
+    "晚饭",
+    "晚上",
+    "睡觉"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "回 家",
+      "gloss": "to go home",
+      "note": "No word for \"to\": the place follows 回 or 去 directly."
+    }
+  ]
+}

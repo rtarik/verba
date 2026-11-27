@@ -6,6 +6,7 @@
 import { mkdirSync, writeFileSync, rmSync } from 'node:fs'
 import { join } from 'node:path'
 import { compileAll, isBuilt, listLanguages, ROOT } from './lib/compile.ts'
+import { isVocabulary } from '../content/pos.ts'
 
 const languages = listLanguages()
 const corpora = languages.filter(isBuilt).map((lang) => ({ lang, ...compileAll(lang) }))
@@ -58,7 +59,7 @@ for (const { lang, texts, lexicon, curriculum, verbs, hanzi } of corpora) {
             ? { charCount: t.tokens.reduce((n, x) => n + (x.k === 'w' ? [...x.s].length : 0), 0) }
             : {}),
           hasAudio: Boolean(t.audio),
-          lemmas: [...new Set(t.tokens.flatMap((x) => (x.k === 'w' && x.pos !== 'name' ? [x.lemma] : [])))],
+          lemmas: [...new Set(t.tokens.flatMap((x) => (x.k === 'w' && isVocabulary(x.pos) ? [x.lemma] : [])))],
         })),
       },
       null,

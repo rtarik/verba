@@ -1,0 +1,32 @@
+{
+  "id": "hsk1-u4-01-wo-xiang-he-cha",
+  "level": "HSK1",
+  "unit": 4,
+  "order": 1,
+  "title": "我想喝茶",
+  "titleEn": "I’d like some tea",
+  "blurbEn": "Three friends in a café: wanting with 想 and 要.",
+  "grammarRefs": [
+    "xiang-yao",
+    "ma-and-ne"
+  ],
+  "body": "现在 下午 三 点 。 我 、 李月 和 大卫 去 一 个 小 咖啡店 。\n\n我 想 喝 茶 ， 李月 想 喝 咖啡 。 大卫 呢 ？ 他 不 想 喝 茶 ， 也 不 想 喝 咖啡 。 他 要 一 杯 水 。\n\n李月 说 ： “ 大卫 ， 你 是 英国人 ， 你 不 喝 茶 吗 ？ ”\n\n大卫 说 ： “ 我 不 喜欢 喝 茶 ！ ”",
+  "translationEn": "It is three in the afternoon. Li Yue, David and I go to a little café.\n\nI’d like tea, and Li Yue would like coffee. What about David? He doesn’t want tea, or coffee either. He’ll have a glass of water.\n\nLi Yue says: \"David, you’re British. Don’t you drink tea?\"\n\nDavid says: \"I don’t like tea!\"",
+  "newLemmas": [
+    "下午",
+    "想",
+    "喝",
+    "咖啡",
+    "咖啡店",
+    "要",
+    "水"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "你 不 喝 茶 吗",
+      "gloss": "don’t you drink tea?",
+      "note": "A negative question with 吗 sounds surprised, as in English."
+    }
+  ]
+}

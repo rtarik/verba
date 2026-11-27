@@ -1,0 +1,33 @@
+{
+  "id": "hsk1-u2-05-duo-shao-xue-sheng",
+  "level": "HSK1",
+  "unit": 2,
+  "order": 5,
+  "title": "多少学生？",
+  "titleEn": "How many students?",
+  "blurbEn": "Counting people with 个, and asking with 多少.",
+  "grammarRefs": [
+    "ji-and-duoshao",
+    "measure-words",
+    "numbers"
+  ],
+  "body": "我们 学校 不 大 。 我们 学校 有 多少 学生 ？ 有 四百 个 。 也 有 四十 个 老师 。\n\n我 是 三 班 的 学生 ， 李月 也 是 。 三 班 有 三十 个 学生 ： 十六 个 男生 ， 十四 个 女生 。\n\n你们 班 有 多少 人 ？",
+  "translationEn": "Our school is not big. How many students does it have? Four hundred. There are also forty teachers.\n\nI am in class three, and so is Li Yue. Class three has thirty students: sixteen boys and fourteen girls.\n\nHow many people are in your class?",
+  "newLemmas": [
+    "多少",
+    "百",
+    "个",
+    "班",
+    "男生",
+    "女生",
+    "你们"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "四百 个",
+      "gloss": "four hundred (of them)",
+      "note": "The noun can be left out once it is clear, but the measure word stays."
+    }
+  ]
+}

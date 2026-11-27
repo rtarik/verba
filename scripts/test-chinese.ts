@@ -9,6 +9,7 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { applySandhi, checkWord, joinSyllables, type RunSyllable } from '../engine/pinyin.ts'
 import { compileAll, courseDir, listLanguages } from './lib/compile.ts'
+import { isCompoundNumber, numberValue } from '../engine/chinese-numbers.ts'
 
 const RED = '\x1b[31m', GRN = '\x1b[32m', OFF = '\x1b[0m'
 let failed = 0
@@ -87,6 +88,20 @@ for (const [words, want, name] of sandhiCases) {
 
 check('joinSyllables — apostrophe before a vowel', joinSyllables(['Xī', 'ān']) === "Xī'ān", joinSyllables(['Xī', 'ān']))
 check('joinSyllables — names stay apart', joinSyllables(['Wáng', 'Míng']) === 'Wáng Míng', joinSyllables(['Wáng', 'Míng']))
+
+/* ---- compound numbers ---------------------------------------------------- */
+
+const numberCases: Array<[string, number | string | null]> = [
+  ['十八', 18], ['二十', 20], ['四十八', 48], ['一百', 100], ['一百零五', 105], ['两千', 2000],
+  ['三万五千', 35000], ['二〇二六', '2026'], ['十二', 12], ['九十九', 99],
+  ['八八', '88'], ['十十', null], ['二三十', null],
+]
+for (const [s, want] of numberCases) {
+  const got = numberValue(s)
+  check(`numberValue ${s}`, got === want, `expected ${want}, got ${got}`)
+}
+check('isCompoundNumber — one character is a word, not a compound', !isCompoundNumber('八'))
+check('isCompoundNumber — 星期一 is not a number', !isCompoundNumber('星期一'))
 
 /* ---- the compiler, on broken copies of the course ------------------------ */
 

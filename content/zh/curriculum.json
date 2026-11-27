@@ -34,7 +34,14 @@
         "几 and 多少"
       ],
       "summaryEn": "Numbers, the time, dates, and an ordinary day.",
-      "textIds": []
+      "textIds": [
+        "hsk1-u2-01-ni-ji-sui",
+        "hsk1-u2-02-xian-zai-ji-dian",
+        "hsk1-u2-03-jin-tian-xing-qi-ji",
+        "hsk1-u2-04-sheng-ri-kuai-le",
+        "hsk1-u2-05-duo-shao-xue-sheng",
+        "hsk1-u2-06-wo-de-yi-tian"
+      ]
     },
     {
       "unit": 3,
@@ -49,7 +56,14 @@
         "上 下 里"
       ],
       "summaryEn": "Where things are, what there is, and counting things.",
-      "textIds": []
+      "textIds": [
+        "hsk1-u3-01-mi-mi-zai-nar",
+        "hsk1-u3-02-wo-de-fang-jian",
+        "hsk1-u3-03-zhe-shi-shei-de",
+        "hsk1-u3-04-wo-jia-zai-xue-xiao-hou-mian",
+        "hsk1-u3-05-ji-kou-ren",
+        "hsk1-u3-06-jiao-shi-li"
+      ]
     },
     {
       "unit": 4,
@@ -63,7 +77,14 @@
         "多少钱"
       ],
       "summaryEn": "Wanting, being able to, and the first look at 了. HSK 1 complete.",
-      "textIds": []
+      "textIds": [
+        "hsk1-u4-01-wo-xiang-he-cha",
+        "hsk1-u4-02-duo-shao-qian",
+        "hsk1-u4-03-wo-hui-shuo-zhong-wen",
+        "hsk1-u4-04-zuo-tian",
+        "hsk1-u4-05-wo-mei-qu-xue-xiao",
+        "hsk1-u4-06-zhe-ge-xing-qi"
+      ]
     },
     {
       "unit": 5,

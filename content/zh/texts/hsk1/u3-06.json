@@ -1,0 +1,24 @@
+{
+  "id": "hsk1-u3-06-jiao-shi-li",
+  "level": "HSK1",
+  "unit": 3,
+  "order": 6,
+  "title": "教室里",
+  "titleEn": "In the classroom",
+  "blurbEn": "The classroom counted, desk by desk. And a surprise visitor.",
+  "grammarRefs": [
+    "you-meiyou",
+    "measure-words",
+    "location"
+  ],
+  "body": "这 是 我们 的 教室 。 教室 里 有 三十 张 桌子 和 三十 把 椅子 。\n\n老师 的 桌子 在 前面 。 桌子 上 有 一 台 电脑 和 很 多 书 。\n\n教室 里 没有 猫 ， 也 没有 狗 。 但是 今天 ， 老师 的 桌子 上 有 一 只 白 猫 ！\n\n那 是 谁 的 猫 ？ 是 我 的 咪咪 ！",
+  "translationEn": "This is our classroom. In the classroom there are thirty desks and thirty chairs.\n\nThe teacher’s desk is at the front. On it there is a computer and lots of books.\n\nThere are no cats in the classroom, and no dogs. But today, on the teacher’s desk, there is a white cat!\n\nWhose cat is that? It is my Mimi!",
+  "newLemmas": [
+    "教室",
+    "把",
+    "台",
+    "电脑"
+  ],
+  "glosses": {},
+  "phrases": []
+}

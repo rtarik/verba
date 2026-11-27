@@ -1,0 +1,35 @@
+{
+  "id": "hsk1-u2-04-sheng-ri-kuai-le",
+  "level": "HSK1",
+  "unit": 2,
+  "order": 4,
+  "title": "生日快乐！",
+  "titleEn": "Happy birthday!",
+  "blurbEn": "Dates, months, and a birthday at Wang Ming’s house.",
+  "grammarRefs": [
+    "dates",
+    "numbers"
+  ],
+  "body": "今天 几 月 几 号 ？ 今天 九 月 十八 号 ， 星期四 。\n\n今天 是 我 妈妈 的 生日 ！ 她 今年 四十六 岁 。 我 和 我 哥哥 都 说 ： “ 妈妈 ， 生日 快乐 ！ ”\n\n我 的 生日 是 三 月 二十 号 。\n\n你 的 生日 是 几 月 几 号 ？",
+  "translationEn": "What is the date today? Today is the 18th of September, a Thursday.\n\nToday is my mum’s birthday! She is forty-six this year. My brother and I both say: \"Happy birthday, Mum!\"\n\nMy birthday is the 20th of March.\n\nWhen is your birthday?",
+  "newLemmas": [
+    "月",
+    "号",
+    "生日",
+    "今年",
+    "快乐",
+    "说"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "九 月 十八 号",
+      "gloss": "18 September",
+      "note": "Biggest unit first: month, then day."
+    },
+    {
+      "s": "生日 快乐",
+      "gloss": "happy birthday"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "hsk1-u4-05-wo-mei-qu-xue-xiao",
+  "level": "HSK1",
+  "unit": 4,
+  "order": 5,
+  "title": "我没去学校",
+  "titleEn": "I didn’t go to school",
+  "blurbEn": "A sick day: 没 for what did not happen, and 不 for what will not.",
+  "grammarRefs": [
+    "bu-and-mei",
+    "le",
+    "xiang-yao",
+    "word-order"
+  ],
+  "body": "今天 星期三 ， 我 没 去 学校 。 我 病 了 。\n\n妈妈 和 我 去 医院 。 医生 问 我 ： “ 你 吃 早饭 了 吗 ？ ” 我 说 ： “ 没 吃 。 我 不 想 吃 。 ”\n\n医生 说 ： “ 你 要 多 喝 水 ， 多 睡觉 。 明天 不 能 去 学校 。 ”\n\n晚上 ， 李月 给 我 打 电话 。 她 说 ： “ 你 今天 没 来 ， 我们 都 想 你 ！ ”",
+  "translationEn": "Today is Wednesday, and I didn’t go to school. I’m ill.\n\nMum and I go to the hospital. The doctor asks me: \"Have you had breakfast?\" I say: \"No. I don’t want to eat.\"\n\nThe doctor says: \"You must drink lots of water and sleep a lot. You can’t go to school tomorrow.\"\n\nIn the evening Li Yue calls me. She says: \"You didn’t come today. We all miss you!\"",
+  "newLemmas": [
+    "没",
+    "病",
+    "医院",
+    "给",
+    "打",
+    "电话",
+    "来"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "我 病 了",
+      "gloss": "I’m ill",
+      "note": "了 at the end: a new situation. \"I have become ill.\""
+    },
+    {
+      "s": "多 喝 水",
+      "gloss": "drink plenty of water",
+      "note": "多 before a verb: do more of it."
+    },
+    {
+      "s": "给 我 打 电话",
+      "gloss": "calls me",
+      "note": "给 + person comes before the verb: \"to me makes a call\"."
+    }
+  ]
+}

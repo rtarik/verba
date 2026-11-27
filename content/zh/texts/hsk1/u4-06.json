@@ -1,0 +1,31 @@
+{
+  "id": "hsk1-u4-06-zhe-ge-xing-qi",
+  "level": "HSK1",
+  "unit": 4,
+  "order": 6,
+  "title": "这个星期",
+  "titleEn": "This week",
+  "blurbEn": "Wang Ming’s busy week. HSK 1 put together.",
+  "grammarRefs": [
+    "le",
+    "bu-and-mei",
+    "dates",
+    "word-order"
+  ],
+  "body": "这 个 星期 我 很 忙 。\n\n星期一 ， 我 有 六 节 课 。 星期三 ， 我 病 了 ， 没 去 学校 。\n\n星期五 是 李月 的 生日 。 我 给 她 买 了 一 本 书 ， 八十 块 钱 。 她 很 高兴 ！\n\n星期六 ， 我 和 哥哥 去 看 了 一 个 电影 。 星期天 我 没 出去 ， 在 家 看 书 。\n\n你 这 个 星期 忙 吗 ？ 你 做 了 什么 ？",
+  "translationEn": "This week I was very busy.\n\nOn Monday I had six classes. On Wednesday I was ill and didn’t go to school.\n\nFriday was Li Yue’s birthday. I bought her a book, eighty yuan. She was very happy!\n\nOn Saturday my brother and I went to see a film. On Sunday I didn’t go out; I stayed home and read.\n\nWere you busy this week? What did you do?",
+  "newLemmas": [
+    "忙",
+    "节",
+    "课",
+    "出去"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "在 家 看 书",
+      "gloss": "read at home",
+      "note": "在 + place before the verb. 看书 is \"to read\" (look at books)."
+    }
+  ]
+}

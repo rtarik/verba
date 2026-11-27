@@ -1,0 +1,35 @@
+{
+  "id": "hsk1-u3-02-wo-de-fang-jian",
+  "level": "HSK1",
+  "unit": 3,
+  "order": 2,
+  "title": "我的房间",
+  "titleEn": "My room",
+  "blurbEn": "What there is and what there isn’t: 有 and 没有, and three new measure words.",
+  "grammarRefs": [
+    "you-meiyou",
+    "measure-words",
+    "location"
+  ],
+  "body": "这 是 我 的 房间 。 我 的 房间 很 小 ， 但是 很 漂亮 。\n\n房间 里 有 一 张 床 和 一 张 桌子 。 桌子 上 有 三 本 书 和 一 杯 茶 。\n\n房间 里 没有 椅子 。 咪咪 很 喜欢 我 的 床 ！\n\n你 的 房间 里 有 什么 ？",
+  "translationEn": "This is my room. My room is small, but very pretty.\n\nIn the room there is a bed and a desk. On the desk there are three books and a cup of tea.\n\nThere is no chair in the room. Mimi really likes my bed!\n\nWhat is there in your room?",
+  "newLemmas": [
+    "房间",
+    "张",
+    "本",
+    "书",
+    "杯",
+    "茶",
+    "没有",
+    "椅子"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "房间 里 有",
+      "gloss": "in the room there is",
+      "note": "Place first, then 有: \"room-in has…\"",
+      "at": 13
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "hsk1-u4-04-zuo-tian",
+  "level": "HSK1",
+  "unit": 4,
+  "order": 4,
+  "title": "昨天",
+  "titleEn": "Yesterday",
+  "blurbEn": "A Sunday out with friends, told with 了.",
+  "grammarRefs": [
+    "le",
+    "telling-time"
+  ],
+  "body": "昨天 是 星期天 。 下午 ， 我 和 李月 、 大卫 去 看 了 一 个 中国 电影 。 电影 很 好看 。\n\n看 了 电影 ， 我们 去 饭店 吃 了 晚饭 。 大卫 吃 了 很 多 ！ 他 说 ： “ 中国 菜 太 好吃 了 ！ ”\n\n晚上 九 点 ， 我 回 家 了 。 我 很 高兴 。\n\n你 昨天 做 了 什么 ？",
+  "translationEn": "Yesterday was Sunday. In the afternoon, Li Yue, David and I went to see a Chinese film. It was very good.\n\nAfter the film we went to a restaurant for dinner. David ate a lot! He said: \"Chinese food is so delicious!\"\n\nAt nine in the evening I went home. I was very happy.\n\nWhat did you do yesterday?",
+  "newLemmas": [
+    "昨天",
+    "看",
+    "电影",
+    "好看",
+    "饭店",
+    "好吃"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "看 了 电影",
+      "gloss": "after the film",
+      "note": "Verb + 了, then the next thing: \"having seen the film, …\""
+    }
+  ]
+}

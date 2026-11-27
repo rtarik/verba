@@ -9,7 +9,8 @@
   "grammarRefs": [
     "de-possession",
     "shi",
-    "hen-adjectives"
+    "hen-adjectives",
+    "word-order"
   ],
   "body": "这 是 我 的 爸爸 和 妈妈 。\n\n我 爸爸 是 老师 ， 我 妈妈 也 是 老师 。 他们 都 是 好 老师 。\n\n我 爸爸 很 高 ， 我 妈妈 不 高 。 他们 也 住 在 北京 。\n\n你 的 爸爸 妈妈 呢 ？ 他们 也 是 老师 吗 ？",
   "translationEn": "These are my dad and mum.\n\nMy dad is a teacher, and my mum is a teacher too. They are both good teachers.\n\nMy dad is tall; my mum is not. They live in Beijing too.\n\nWhat about your parents? Are they teachers too?",

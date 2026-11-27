@@ -1,0 +1,32 @@
+{
+  "id": "hsk1-u2-02-xian-zai-ji-dian",
+  "level": "HSK1",
+  "unit": 2,
+  "order": 2,
+  "title": "现在几点？",
+  "titleEn": "What time is it?",
+  "blurbEn": "Telling the time, and where a time goes in a sentence.",
+  "grammarRefs": [
+    "telling-time",
+    "numbers"
+  ],
+  "body": "现在 几 点 ？ 现在 六 点 半 。\n\n我 六 点 半 起床 。 我 爸爸 妈妈 都 六 点 起床 ， 我 哥哥 七 点 起床 。\n\n咪咪 呢 ？ 咪咪 八 点 起床 ！ 它 是 猫 ， 它 不 是 学生 。\n\n你 几 点 起床 ？",
+  "translationEn": "What time is it? It is half past six.\n\nI get up at half past six. My mum and dad both get up at six; my brother gets up at seven.\n\nWhat about Mimi? Mimi gets up at eight! She is a cat, not a student.\n\nWhat time do you get up?",
+  "newLemmas": [
+    "现在",
+    "点",
+    "六",
+    "半",
+    "起床",
+    "七",
+    "八"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "我 六 点 半 起床",
+      "gloss": "I get up at half past six",
+      "note": "The time comes before the verb, never at the end as in English."
+    }
+  ]
+}

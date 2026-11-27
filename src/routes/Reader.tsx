@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import type { Text } from '@content/schema'
+import { isVocabulary } from '@content/pos'
 import { assetUrl } from '@/lib/content'
 import { useCourse, useCoursePath } from '@/lib/course'
 import { useAudioSync } from '@/lib/useAudioSync'
@@ -32,7 +33,7 @@ export default function Reader() {
 
   const markRead = useCallback(() => {
     if (!text) return
-    const lemmas = [...new Set(text.tokens.flatMap((x) => (x.k === 'w' && x.pos !== 'name' ? [x.lemma] : [])))]
+    const lemmas = [...new Set(text.tokens.flatMap((x) => (x.k === 'w' && isVocabulary(x.pos) ? [x.lemma] : [])))]
     progress.markRead(id, coverage(lemmas, vocabState))
   }, [text, id, vocabState, progress])
 
@@ -47,7 +48,7 @@ export default function Reader() {
         if (!live) return
         setText(t)
         // Encountering a word counts even before you judge whether you know it.
-        vocab.markSeen(t.tokens.flatMap((x) => (x.k === 'w' && x.pos !== 'name' ? [x.lemma] : [])))
+        vocab.markSeen(t.tokens.flatMap((x) => (x.k === 'w' && isVocabulary(x.pos) ? [x.lemma] : [])))
       })
       .catch(() => live && setError(`No text found for "${id}".`))
     return () => {

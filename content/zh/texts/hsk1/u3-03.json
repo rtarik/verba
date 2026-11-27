@@ -1,0 +1,38 @@
+{
+  "id": "hsk1-u3-03-zhe-shi-shei-de",
+  "level": "HSK1",
+  "unit": 3,
+  "order": 3,
+  "title": "这是谁的？",
+  "titleEn": "Whose is this?",
+  "blurbEn": "Li Yue’s bag: 这本, 那个, and saying whose things are.",
+  "grammarRefs": [
+    "zhe-na",
+    "measure-words",
+    "de-possession"
+  ],
+  "body": "这 是 李月 的 书包 。 她 的 书包 里 有 很 多 东西 。\n\n书包 里 有 两 本 书 ： 这 本 是 中文 书 ， 那 本 是 英文 书 。 书包 里 还 有 一 个 手机 和 一 个 杯子 。\n\n这 个 手机 是 新 的 。 那 个 杯子 是 李月 的 吗 ？ 不 是 ， 是 大卫 的 。",
+  "translationEn": "This is Li Yue’s school bag. There are lots of things in her bag.\n\nThere are two books in it: this one is a Chinese book, that one is an English book. There is also a phone and a cup.\n\nThis phone is new. Is that cup Li Yue’s? No, it is David’s.",
+  "newLemmas": [
+    "多",
+    "东西",
+    "英文",
+    "还",
+    "手机",
+    "新",
+    "杯子"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "这 本",
+      "gloss": "this one (book)",
+      "note": "这 and 那 take a measure word before a noun, or in place of one: 这本书, 这本."
+    },
+    {
+      "s": "是 新 的",
+      "gloss": "is a new one",
+      "note": "Adjective + 的 makes \"a … one\": 新的, a new one."
+    }
+  ]
+}
