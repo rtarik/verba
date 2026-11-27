@@ -15,24 +15,59 @@ import { TENSE_IDS, TENSES, type VerbSpec } from '../engine/conjugate.ts'
  * Courses
  *
  * Each course lives in content/<id>/ and declares itself in
- * content/<id>/language.json. A 'planned' course is listed in the app's
- * language switch as coming soon and is otherwise ignored by the build.
+ * content/<id>/language.json. Its status decides how far it gets:
+ *   planned  nothing to build; listed in the app's switch as coming soon
+ *   draft    checked and built like a live course, still coming soon in the app
+ *   live     checked, built, and shown
  * ------------------------------------------------------------------ */
 
 export const zLanguage = z.object({
   id: z.string().regex(/^[a-z]{2,3}$/),
   name: z.string().min(1),
   nativeName: z.string().min(1),
-  status: z.enum(['live', 'planned']),
+  status: z.enum(['live', 'draft', 'planned']),
   /** In course order, with the name shown beside each in the library filter. */
   levels: z.array(z.object({ id: z.string().min(1), name: z.string().min(1) })).min(1),
+  /**
+   * How prose becomes words. 'latin': a word is a run of letters, as in
+   * Spanish. 'segmented': the author writes a space between words and the
+   * build drops the spaces, for scripts that put none between words (Chinese).
+   */
+  tokenizer: z.enum(['latin', 'segmented']).default('latin'),
+  /**
+   * Grammar sections, in the order they are displayed. Keeping this a closed
+   * set (rather than free text) is what stops the reference fragmenting into
+   * thirty ad-hoc headings as it grows.
+   *
+   * Spanish ends with 'Conjugation reference', deliberately different: the
+   * other sections teach, one idea per page, and their tables are cut down to
+   * the forms a learner needs at that moment. Those are lookup tables — every
+   * person including `vosotros`, every irregular spelled out, and the same verb
+   * repeated across pages on purpose.
+   */
+  grammarCategories: z.array(z.string().min(1)).min(1),
+  /** Per-text limits, warned on (not errors) from the second text on. */
+  budget: z.object({
+    /** New words a text may introduce. */
+    words: z.number().int().positive(),
+    /** New characters a text may introduce. Only for courses with pinyin. */
+    chars: z.number().int().positive().optional(),
+  }),
   tts: z.object({ voice: z.string().min(1), rate: z.string() }),
   features: z.object({
     /** The conjugation engine: verb checks, morphology in the hover card, the Practice tab. */
     conjugation: z.boolean(),
+    /**
+     * Pinyin and characters: every word carries pinyin, checked syllable by
+     * syllable against content/<id>/hanzi.json, with 一/不 tone changes applied.
+     */
+    pinyin: z.boolean().default(false),
   }),
 })
 export type Language = z.infer<typeof zLanguage>
+
+/** A level id such as "A1" or "HSK1". Checked against the course's levels by the compiler. */
+const zLevel = z.string().min(1)
 
 /** A real word: hoverable, trackable, and time-synced to audio. */
 export const zWordToken = z.object({
@@ -54,6 +89,10 @@ export const zWordToken = z.object({
   pos: z.string().optional(),
   /** Optional longer explanation, e.g. why this form is reflexive. */
   note: z.string().optional(),
+  /** Pinyin as shown, tone changes applied: "yí ge", "Zhōngguórén". Pinyin courses only. */
+  py: z.string().optional(),
+  /** Dictionary pinyin, present only when a tone change made `py` differ from it. */
+  pyDict: z.string().optional(),
   /**
    * Verbs only, added by the build from the conjugation engine: every
    * reading of the form (hable → present subjunctive, yo or él). A form of
@@ -103,7 +142,7 @@ export const zAudio = z.object({
 export const zText = z
   .object({
     id: z.string().regex(/^[a-z0-9-]+$/, 'id must be kebab-case'),
-    level: z.enum(['A1', 'A2', 'B1', 'B2']),
+    level: zLevel,
     unit: z.number().int().positive(),
     order: z.number().int().positive(),
     title: z.string().min(1),
@@ -158,14 +197,21 @@ export const zLexiconEntry = z.object({
   lemma: z.string().min(1),
   gloss: z.string().min(1),
   pos: z.string().min(1),
-  level: z.enum(['A1', 'A2', 'B1', 'B2']).optional(),
+  level: zLevel.optional(),
   note: z.string().optional(),
+  /**
+   * Pinyin courses: dictionary pinyin, one syllable per character separated by
+   * spaces ("zhōng guó rén"; "yī diǎnr" for 一点儿). Neutral tones unmarked.
+   */
+  py: z.string().optional(),
+  /** false to keep 一/不 at their dictionary tone in this word (第一, 一月). */
+  sandhi: z.boolean().optional(),
 })
 export const zLexicon = z.record(z.string(), zLexiconEntry)
 
 export const zUnit = z.object({
   unit: z.number().int().positive(),
-  level: z.enum(['A1', 'A2', 'B1', 'B2']),
+  level: zLevel,
   title: z.string().min(1),
   titleEn: z.string().min(1),
   focus: z.array(z.string()),
@@ -193,38 +239,16 @@ export const zUnit = z.object({
 })
 export const zCurriculum = z.object({ units: z.array(zUnit) })
 
-/**
- * Grammar sections, in the order they are displayed. Keeping this a closed set
- * (rather than free text) is what stops the reference fragmenting into thirty
- * ad-hoc headings as it grows.
- *
- * 'Conjugation reference' is deliberately last and deliberately different: the
- * other sections teach, one idea per page, and their tables are cut down to the
- * forms a learner needs at that moment. These are lookup tables — every person
- * including `vosotros`, every irregular spelled out, and the same verb repeated
- * across pages on purpose. Redundancy is the feature; you should never have to
- * hold two pages in your head at once to conjugate something.
- */
-export const GRAMMAR_CATEGORIES = [
-  'Verbs',
-  'Nouns & articles',
-  'Pronouns & possessives',
-  'Numbers & time',
-  'Sentences & questions',
-  'Conjugation reference',
-] as const
-
 export const zGrammarMeta = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
   title: z.string().min(1),
-  level: z.enum(['A1', 'A2', 'B1', 'B2']),
-  category: z.enum(GRAMMAR_CATEGORIES),
+  level: zLevel,
+  /** One of the course's grammarCategories, checked by the compiler. */
+  category: z.string().min(1),
   /** Sort order within the category. Lower comes first. */
   order: z.number().int().nonnegative().default(50),
   related: z.array(z.string()).default([]),
 })
-
-export type GrammarCategory = (typeof GRAMMAR_CATEGORIES)[number]
 
 export type WordToken = z.infer<typeof zWordToken>
 export type Token = z.infer<typeof zToken>
@@ -254,6 +278,9 @@ export const zGlossEntry = z.object({
   gloss: z.string().min(1),
   pos: z.string().optional(),
   note: z.string().optional(),
+  /** As in the lexicon: dictionary pinyin, one syllable per character. */
+  py: z.string().optional(),
+  sandhi: z.boolean().optional(),
 })
 
 export const zSourcePhrase = z.object({
@@ -266,7 +293,7 @@ export const zSourcePhrase = z.object({
 
 export const zSourceText = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/, 'id must be kebab-case'),
-  level: z.enum(['A1', 'A2', 'B1', 'B2']),
+  level: zLevel,
   unit: z.number().int().positive(),
   order: z.number().int().positive(),
   title: z.string().min(1),
@@ -274,7 +301,10 @@ export const zSourceText = z.object({
   blurbEn: z.string().min(1),
   grammarRefs: z.array(z.string()).default([]),
   newLemmas: z.array(z.string()).default([]),
-  /** The Spanish text. Blank line = paragraph break. */
+  /**
+   * The text. Blank line = paragraph break. For a 'segmented' course, a space
+   * between every word and before punctuation: "我 叫 王明 。"
+   */
   body: z.string().min(1),
   /** Surface form -> gloss. Overrides the lexicon for context-specific meaning. */
   glosses: z.record(z.string(), zGlossEntry).default({}),
@@ -354,5 +384,23 @@ void _specsAgree
 export interface VerbEntry {
   inf: string
   gloss: string
-  level: 'A1' | 'A2' | 'B1' | 'B2'
+  level: string
 }
+
+/* ------------------------------------------------------------------ *
+ * Characters (pinyin courses)
+ *
+ * content/<id>/hanzi.json: every character the course uses, with all of its
+ * dictionary readings. A word's pinyin is checked against it one syllable per
+ * character, so a wrong tone or a misread polyphone (长 cháng / zhǎng) fails
+ * the build. The app gets the subset the texts use, for the hover card's
+ * character breakdown.
+ * ------------------------------------------------------------------ */
+
+export const zHanziEntry = z.object({
+  /** Every reading, tone-marked: ["zhǎng", "cháng"]. Neutral-tone use needs no entry. */
+  py: z.array(z.string().min(1)).min(1),
+  gloss: z.string().min(1),
+})
+export const zHanzi = z.record(z.string().length(1), zHanziEntry)
+export type HanziEntry = z.infer<typeof zHanziEntry>

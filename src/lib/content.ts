@@ -11,7 +11,6 @@
  * course.tsx rather than calling this directly.
  */
 import type { Text, Unit, LexiconEntry, Language } from '@content/schema'
-import { GRAMMAR_CATEGORIES } from '@content/schema'
 import languagesJson from '@content/build/languages.json'
 
 export type { Text, Unit, Language } from '@content/schema'
@@ -127,7 +126,7 @@ function buildCourse(meta: Language): Course {
     .filter((d): d is GrammarDoc => Boolean(d))
     .sort((a, b) => a.order - b.order || a.title.localeCompare(b.title))
 
-  const grammarByCategory = GRAMMAR_CATEGORIES.map((category) => ({
+  const grammarByCategory = meta.grammarCategories.map((category) => ({
     category,
     docs: grammarDocs.filter((d) => d.category === category),
   })).filter((g) => g.docs.length > 0)

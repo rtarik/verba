@@ -1,0 +1,313 @@
+{
+  "units": [
+    {
+      "unit": 1,
+      "level": "HSK1",
+      "title": "你好",
+      "titleEn": "Hello",
+      "focus": [
+        "是",
+        "吗 and 呢",
+        "的 for possession",
+        "很 + adjective",
+        "tones and pinyin"
+      ],
+      "summaryEn": "Saying who you are and where you are from.",
+      "textIds": [
+        "hsk1-u1-01-wo-jiao-wang-ming"
+      ]
+    },
+    {
+      "unit": 2,
+      "level": "HSK1",
+      "title": "我的一天",
+      "titleEn": "My day",
+      "focus": [
+        "numbers",
+        "telling the time",
+        "dates and weekdays",
+        "几 and 多少"
+      ],
+      "summaryEn": "Numbers, the time, dates, and an ordinary day.",
+      "textIds": []
+    },
+    {
+      "unit": 3,
+      "level": "HSK1",
+      "title": "在哪儿？",
+      "titleEn": "Where is it?",
+      "focus": [
+        "在 for location",
+        "有 / 没有",
+        "measure words 个 本 只 杯",
+        "这 and 那",
+        "上 下 里"
+      ],
+      "summaryEn": "Where things are, what there is, and counting things.",
+      "textIds": []
+    },
+    {
+      "unit": 4,
+      "level": "HSK1",
+      "title": "我想吃饭",
+      "titleEn": "I would like to eat",
+      "focus": [
+        "想 要 会 能",
+        "不 vs 没",
+        "了 for completed actions",
+        "多少钱"
+      ],
+      "summaryEn": "Wanting, being able to, and the first look at 了. HSK 1 complete.",
+      "textIds": []
+    },
+    {
+      "unit": 5,
+      "level": "HSK2",
+      "title": "我去过中国",
+      "titleEn": "I have been to China",
+      "focus": [
+        "过 for experience",
+        "已经",
+        "了 for a change of state"
+      ],
+      "summaryEn": "Things you have done, and things that have changed.",
+      "textIds": []
+    },
+    {
+      "unit": 6,
+      "level": "HSK2",
+      "title": "他正在看书",
+      "titleEn": "He is reading",
+      "focus": [
+        "正在 and 在",
+        "着",
+        "要……了"
+      ],
+      "summaryEn": "What is happening now, and what is about to happen.",
+      "textIds": []
+    },
+    {
+      "unit": 7,
+      "level": "HSK2",
+      "title": "比一比",
+      "titleEn": "Comparing",
+      "focus": [
+        "比",
+        "跟……一样",
+        "更 and 最"
+      ],
+      "summaryEn": "Bigger, better, the same.",
+      "textIds": []
+    },
+    {
+      "unit": 8,
+      "level": "HSK2",
+      "title": "说得很好",
+      "titleEn": "Speaks well",
+      "focus": [
+        "degree complements with 得",
+        "因为……所以",
+        "虽然……但是"
+      ],
+      "summaryEn": "How well things are done, and why.",
+      "textIds": []
+    },
+    {
+      "unit": 9,
+      "level": "HSK2",
+      "title": "回家",
+      "titleEn": "Going home",
+      "focus": [
+        "direction complements 来 / 去",
+        "result complements 完 到 好",
+        "就 vs 才",
+        "还是 vs 或者",
+        "一边……一边"
+      ],
+      "summaryEn": "Coming and going, finishing, and choosing. HSK 2 complete.",
+      "textIds": []
+    },
+    {
+      "unit": 10,
+      "level": "HSK3",
+      "title": "把门关上",
+      "titleEn": "Close the door",
+      "focus": [
+        "把"
+      ],
+      "summaryEn": "Doing something to something: the 把 sentence.",
+      "textIds": []
+    },
+    {
+      "unit": 11,
+      "level": "HSK3",
+      "title": "被偷了",
+      "titleEn": "It was stolen",
+      "focus": [
+        "被",
+        "让 and 叫 in the passive"
+      ],
+      "summaryEn": "Things that happen to you.",
+      "textIds": []
+    },
+    {
+      "unit": 12,
+      "level": "HSK3",
+      "title": "听得懂吗？",
+      "titleEn": "Can you understand?",
+      "focus": [
+        "potential complements: 听得懂 / 看不见"
+      ],
+      "summaryEn": "Whether something can be done.",
+      "textIds": []
+    },
+    {
+      "unit": 13,
+      "level": "HSK3",
+      "title": "你是怎么来的？",
+      "titleEn": "How did you come?",
+      "focus": [
+        "是……的",
+        "compound direction complements: 走进来, 拿出来"
+      ],
+      "summaryEn": "When, where and how something happened.",
+      "textIds": []
+    },
+    {
+      "unit": 14,
+      "level": "HSK3",
+      "title": "越来越好",
+      "titleEn": "Better and better",
+      "focus": [
+        "越来越",
+        "一……就",
+        "除了……以外"
+      ],
+      "summaryEn": "Change over time, and what happens next.",
+      "textIds": []
+    },
+    {
+      "unit": 15,
+      "level": "HSK3",
+      "title": "只要努力",
+      "titleEn": "As long as you try",
+      "focus": [
+        "只要……就",
+        "如果……就",
+        "连……都",
+        "reduplication: 看看, 高高兴兴"
+      ],
+      "summaryEn": "Conditions, emphasis, and doubled words.",
+      "textIds": []
+    },
+    {
+      "unit": 16,
+      "level": "HSK3",
+      "title": "对我来说",
+      "titleEn": "For me",
+      "focus": [
+        "separable verbs (离合词)",
+        "对……来说"
+      ],
+      "summaryEn": "Points of view. HSK 3 complete.",
+      "textIds": []
+    },
+    {
+      "unit": 17,
+      "level": "HSK4",
+      "title": "不但……而且",
+      "titleEn": "Not only, but also",
+      "focus": [
+        "不但……而且",
+        "无论……都"
+      ],
+      "summaryEn": "Adding to an argument.",
+      "textIds": []
+    },
+    {
+      "unit": 18,
+      "level": "HSK4",
+      "title": "即使下雨",
+      "titleEn": "Even if it rains",
+      "focus": [
+        "即使……也",
+        "既然",
+        "尽管"
+      ],
+      "summaryEn": "Concessions and givens.",
+      "textIds": []
+    },
+    {
+      "unit": 19,
+      "level": "HSK4",
+      "title": "难道你不知道？",
+      "titleEn": "Surely you know?",
+      "focus": [
+        "难道",
+        "竟然 and 居然",
+        "rhetorical questions"
+      ],
+      "summaryEn": "Surprise and disbelief.",
+      "textIds": []
+    },
+    {
+      "unit": 20,
+      "level": "HSK4",
+      "title": "毕竟",
+      "titleEn": "After all",
+      "focus": [
+        "毕竟",
+        "到底 and 究竟",
+        "attitude adverbs"
+      ],
+      "summaryEn": "Saying what you think of what you say.",
+      "textIds": []
+    },
+    {
+      "unit": 21,
+      "level": "HSK4",
+      "title": "书面语",
+      "titleEn": "Written Chinese",
+      "focus": [
+        "之 于 而",
+        "以……为"
+      ],
+      "summaryEn": "The register of signs, letters and articles.",
+      "textIds": []
+    },
+    {
+      "unit": 22,
+      "level": "HSK4",
+      "title": "成语",
+      "titleEn": "Idioms",
+      "focus": [
+        "four-character idioms (成语)"
+      ],
+      "summaryEn": "The first chengyu, read in context.",
+      "textIds": []
+    },
+    {
+      "unit": 23,
+      "level": "HSK4",
+      "title": "辩论",
+      "titleEn": "Debate",
+      "focus": [
+        "argumentation and connectors"
+      ],
+      "summaryEn": "Making a case and answering one.",
+      "textIds": []
+    },
+    {
+      "unit": 24,
+      "level": "HSK4",
+      "title": "读新闻",
+      "titleEn": "Reading the news",
+      "focus": [
+        "news style",
+        "literary reading"
+      ],
+      "summaryEn": "News-style and literary reading. The course complete.",
+      "textIds": []
+    }
+  ]
+}

@@ -1,15 +1,14 @@
 /**
- * Compiles every live course in content/<lang>/ into content/build/<lang>/,
+ * Compiles every live and draft course in content/<lang>/ into content/build/<lang>/,
  * which is what the app imports. Refuses to emit anything if any course has
  * errors, so a broken course never ships beside a working one.
  */
 import { mkdirSync, writeFileSync, rmSync } from 'node:fs'
 import { join } from 'node:path'
-import { compileAll, listLanguages, ROOT } from './lib/compile.ts'
+import { compileAll, isBuilt, listLanguages, ROOT } from './lib/compile.ts'
 
 const languages = listLanguages()
-const live = languages.filter((l) => l.status === 'live')
-const corpora = live.map((lang) => ({ lang, ...compileAll(lang) }))
+const corpora = languages.filter(isBuilt).map((lang) => ({ lang, ...compileAll(lang) }))
 
 let failed = 0
 for (const { lang, diagnostics } of corpora) {
@@ -29,7 +28,7 @@ mkdirSync(BUILD, { recursive: true })
 // The course list, planned ones included, for the app's language switch.
 writeFileSync(join(BUILD, 'languages.json'), JSON.stringify(languages, null, 2))
 
-for (const { lang, texts, lexicon, curriculum, verbs } of corpora) {
+for (const { lang, texts, lexicon, curriculum, verbs, hanzi } of corpora) {
   const OUT = join(BUILD, lang.id)
   mkdirSync(join(OUT, 'texts'), { recursive: true })
 
@@ -40,6 +39,8 @@ for (const { lang, texts, lexicon, curriculum, verbs } of corpora) {
   // Irregularity data plus the course's verb list: all the app needs to run the
   // conjugation engine in the browser. Empty for courses without conjugation.
   writeFileSync(join(OUT, 'verbs.json'), JSON.stringify(verbs))
+  // Readings and meanings of the characters the texts use, for the hover card.
+  if (lang.features.pinyin) writeFileSync(join(OUT, 'hanzi.json'), JSON.stringify(hanzi))
 
   // Library index: everything needed to list and sort texts without loading them.
   writeFileSync(

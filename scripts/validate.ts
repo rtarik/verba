@@ -4,21 +4,21 @@
  * Checks every live course. Exits non-zero on any error, so it drops straight
  * into CI or a git hook.
  */
-import { compileAll, listLanguages } from './lib/compile.ts'
+import { compileAll, isBuilt, listLanguages } from './lib/compile.ts'
 
 const RED = '\x1b[31m', YEL = '\x1b[33m', GRN = '\x1b[32m', DIM = '\x1b[2m', OFF = '\x1b[0m'
 
 let failed = false
 
 for (const lang of listLanguages()) {
-  if (lang.status !== 'live') {
+  if (!isBuilt(lang)) {
     console.log(`\n${DIM}${lang.name} (${lang.id}) — planned, nothing to check${OFF}`)
     continue
   }
-  const { texts, lexicon, curriculum, verbs, diagnostics } = compileAll(lang)
+  const { texts, lexicon, curriculum, verbs, hanzi, diagnostics } = compileAll(lang)
   const { errors, warnings } = diagnostics
 
-  console.log(`\n${lang.name} (${lang.id})`)
+  console.log(`\n${lang.name} (${lang.id})${lang.status === 'draft' ? `  ${DIM}draft — built, not yet shown in the app${OFF}` : ''}`)
   if (warnings.length) {
     console.log(`\n${YEL}warnings (${warnings.length})${OFF}`)
     for (const w of warnings) console.log(`  ${YEL}!${OFF} ${w}`)
@@ -37,6 +37,7 @@ for (const lang of listLanguages()) {
   console.log(`  texts      ${texts.length}  ${DIM}(${withAudio} with audio)${OFF}`)
   console.log(`  words      ${words}`)
   console.log(`  lexicon    ${Object.keys(lexicon).length} lemmas`)
+  if (lang.features.pinyin) console.log(`  characters ${Object.keys(hanzi).length}`)
   if (lang.features.conjugation) {
     console.log(`  verbs      ${verbs.entries.length}  ${DIM}(${Object.keys(verbs.specs).length} with irregularities)${OFF}`)
   }

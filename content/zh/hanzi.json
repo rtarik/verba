@@ -1,0 +1,231 @@
+{
+  "你": {
+    "py": [
+      "nǐ"
+    ],
+    "gloss": "you"
+  },
+  "好": {
+    "py": [
+      "hǎo",
+      "hào"
+    ],
+    "gloss": "good; to like (hào)"
+  },
+  "我": {
+    "py": [
+      "wǒ"
+    ],
+    "gloss": "I, me"
+  },
+  "叫": {
+    "py": [
+      "jiào"
+    ],
+    "gloss": "to call; to be called"
+  },
+  "王": {
+    "py": [
+      "wáng"
+    ],
+    "gloss": "king; the surname Wang"
+  },
+  "明": {
+    "py": [
+      "míng"
+    ],
+    "gloss": "bright, clear"
+  },
+  "是": {
+    "py": [
+      "shì"
+    ],
+    "gloss": "to be; yes"
+  },
+  "中": {
+    "py": [
+      "zhōng",
+      "zhòng"
+    ],
+    "gloss": "middle; to hit a target (zhòng)"
+  },
+  "国": {
+    "py": [
+      "guó"
+    ],
+    "gloss": "country"
+  },
+  "人": {
+    "py": [
+      "rén"
+    ],
+    "gloss": "person"
+  },
+  "住": {
+    "py": [
+      "zhù"
+    ],
+    "gloss": "to live, to stay"
+  },
+  "在": {
+    "py": [
+      "zài"
+    ],
+    "gloss": "at, in; to be at"
+  },
+  "北": {
+    "py": [
+      "běi"
+    ],
+    "gloss": "north"
+  },
+  "京": {
+    "py": [
+      "jīng"
+    ],
+    "gloss": "capital city"
+  },
+  "很": {
+    "py": [
+      "hěn"
+    ],
+    "gloss": "very"
+  },
+  "大": {
+    "py": [
+      "dà",
+      "dài"
+    ],
+    "gloss": "big"
+  },
+  "的": {
+    "py": [
+      "de",
+      "dí",
+      "dì"
+    ],
+    "gloss": "possessive particle ('s); target (dì)"
+  },
+  "家": {
+    "py": [
+      "jiā"
+    ],
+    "gloss": "home; family"
+  },
+  "不": {
+    "py": [
+      "bù"
+    ],
+    "gloss": "not"
+  },
+  "但": {
+    "py": [
+      "dàn"
+    ],
+    "gloss": "but; only"
+  },
+  "漂": {
+    "py": [
+      "piào",
+      "piāo",
+      "piǎo"
+    ],
+    "gloss": "to float (piāo); to bleach (piǎo); in 漂亮 (piào)"
+  },
+  "亮": {
+    "py": [
+      "liàng"
+    ],
+    "gloss": "bright"
+  },
+  "有": {
+    "py": [
+      "yǒu"
+    ],
+    "gloss": "to have; there is"
+  },
+  "一": {
+    "py": [
+      "yī"
+    ],
+    "gloss": "one"
+  },
+  "只": {
+    "py": [
+      "zhī",
+      "zhǐ"
+    ],
+    "gloss": "measure word for animals; only (zhǐ)"
+  },
+  "猫": {
+    "py": [
+      "māo"
+    ],
+    "gloss": "cat"
+  },
+  "它": {
+    "py": [
+      "tā"
+    ],
+    "gloss": "it"
+  },
+  "咪": {
+    "py": [
+      "mī"
+    ],
+    "gloss": "meow; used in pet names"
+  },
+  "黑": {
+    "py": [
+      "hēi"
+    ],
+    "gloss": "black"
+  },
+  "白": {
+    "py": [
+      "bái"
+    ],
+    "gloss": "white"
+  },
+  "呢": {
+    "py": [
+      "ne",
+      "ní"
+    ],
+    "gloss": "question particle; woollen cloth (ní)"
+  },
+  "什": {
+    "py": [
+      "shén",
+      "shí"
+    ],
+    "gloss": "what (in 什么); ten (shí)"
+  },
+  "么": {
+    "py": [
+      "me",
+      "mó"
+    ],
+    "gloss": "suffix in 什么 and 怎么"
+  },
+  "名": {
+    "py": [
+      "míng"
+    ],
+    "gloss": "name"
+  },
+  "字": {
+    "py": [
+      "zì"
+    ],
+    "gloss": "written character; word"
+  },
+  "哪": {
+    "py": [
+      "nǎ",
+      "něi",
+      "na"
+    ],
+    "gloss": "which"
+  }
+}

@@ -21,11 +21,24 @@
       "name": "Advanced"
     }
   ],
+  "tokenizer": "latin",
+  "grammarCategories": [
+    "Verbs",
+    "Nouns & articles",
+    "Pronouns & possessives",
+    "Numbers & time",
+    "Sentences & questions",
+    "Conjugation reference"
+  ],
+  "budget": {
+    "words": 12
+  },
   "tts": {
     "voice": "es-ES-ElviraNeural",
     "rate": "-15%"
   },
   "features": {
-    "conjugation": true
+    "conjugation": true,
+    "pinyin": false
   }
 }

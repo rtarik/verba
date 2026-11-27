@@ -196,9 +196,21 @@ Each step is one commit and leaves the site working.
   To fit it, the phone header tightens its spacing and uses 28px buttons. Even before this change,
   the header overflowed below about 368px wide (on 360px Android phones, for example), which is
   still the case.
-- [ ] **3. Chinese content model.** Spaced tokenizer, schema additions, `hanzi.json`, the pinyin
+- [x] **3. Chinese content model.** Spaced tokenizer, schema additions, `hanzi.json`, the pinyin
   and character checks, 一/不 tone changes at build. Exit: one hand-written text passes, and the
   validator correctly fails on each new rule.
+  *Done.* Levels, grammar categories and budgets now come from each course's `language.json`.
+  A new `draft` status means a course is checked and built but not yet shown. Chinese is draft,
+  with the 24-unit outline and its first text, 我叫王明 (49 words, 29 lemmas, 36 characters).
+  `npm run test:chinese` (also in CI) runs 40 checks: the pinyin engine on known cases (儿
+  suffixes, neutral tones, every 一/不 rule), and the compiler on broken copies of the course.
+  Each of these fails: digits, Latin letters, half-width punctuation, bad segmentation, a wrong
+  tone, a syllable count mismatch, a character missing from `hanzi.json`, missing pinyin, a
+  wrong level, a word never introduced, a wrong grammar category, and the character budget.
+  The Spanish output is still byte-identical, with the same 73 warnings.
+  **A limit to know:** the pinyin check catches readings a character *cannot* have (长 as
+  chāng), not the wrong one of two real readings (长城 written zhǎngchéng). That still needs a
+  reader's eye, as does the voice's pronunciation (§2.4).
 - [ ] **4. Chinese audio.** Character-position alignment in `tts.py`. Exit: the karaoke highlight
   tracks the sample text against the audio clock.
 - [ ] **5. Chinese reader.** Font, pinyin above characters with the three modes, hover card with

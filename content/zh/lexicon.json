@@ -1,0 +1,229 @@
+{
+  "你好": {
+    "lemma": "你好",
+    "gloss": "hello",
+    "pos": "interjection",
+    "py": "nǐ hǎo",
+    "level": "HSK1"
+  },
+  "我": {
+    "lemma": "我",
+    "gloss": "I, me",
+    "pos": "pronoun",
+    "py": "wǒ",
+    "level": "HSK1"
+  },
+  "叫": {
+    "lemma": "叫",
+    "gloss": "to be called; to call",
+    "pos": "verb",
+    "py": "jiào",
+    "level": "HSK1"
+  },
+  "王明": {
+    "lemma": "王明",
+    "gloss": "Wang Ming",
+    "pos": "name",
+    "py": "Wáng Míng",
+    "note": "A name: surname 王 (Wang) first, then the given name 明 (Ming)."
+  },
+  "是": {
+    "lemma": "是",
+    "gloss": "to be",
+    "pos": "verb",
+    "py": "shì",
+    "level": "HSK1",
+    "note": "Links two nouns: 我是中国人, I am Chinese. Not used before adjectives — see 很."
+  },
+  "中国人": {
+    "lemma": "中国人",
+    "gloss": "Chinese person",
+    "pos": "noun",
+    "py": "Zhōng guó rén",
+    "level": "HSK1",
+    "note": "中国 (China) + 人 (person). Nationalities are all built this way."
+  },
+  "住": {
+    "lemma": "住",
+    "gloss": "to live (somewhere)",
+    "pos": "verb",
+    "py": "zhù",
+    "level": "HSK1"
+  },
+  "在": {
+    "lemma": "在",
+    "gloss": "in, at",
+    "pos": "preposition",
+    "py": "zài",
+    "level": "HSK1"
+  },
+  "北京": {
+    "lemma": "北京",
+    "gloss": "Beijing",
+    "pos": "noun",
+    "py": "Běi jīng",
+    "level": "HSK1",
+    "note": "北 (north) + 京 (capital)."
+  },
+  "很": {
+    "lemma": "很",
+    "gloss": "very",
+    "pos": "adverb",
+    "py": "hěn",
+    "level": "HSK1",
+    "note": "Links a subject to an adjective. 北京很大 is simply \"Beijing is big\": the \"very\" is weak, and the sentence needs no 是."
+  },
+  "大": {
+    "lemma": "大",
+    "gloss": "big",
+    "pos": "adjective",
+    "py": "dà",
+    "level": "HSK1"
+  },
+  "的": {
+    "lemma": "的",
+    "gloss": "(possession) ’s",
+    "pos": "particle",
+    "py": "de",
+    "level": "HSK1",
+    "note": "我的家, my home: 的 works like English ’s."
+  },
+  "家": {
+    "lemma": "家",
+    "gloss": "home; family",
+    "pos": "noun",
+    "py": "jiā",
+    "level": "HSK1"
+  },
+  "不": {
+    "lemma": "不",
+    "gloss": "not",
+    "pos": "adverb",
+    "py": "bù",
+    "level": "HSK1",
+    "note": "Changes to bú before a fourth tone: 不是 búshì, 不大 búdà."
+  },
+  "但是": {
+    "lemma": "但是",
+    "gloss": "but",
+    "pos": "conjunction",
+    "py": "dàn shì",
+    "level": "HSK1"
+  },
+  "漂亮": {
+    "lemma": "漂亮",
+    "gloss": "pretty",
+    "pos": "adjective",
+    "py": "piào liang",
+    "level": "HSK1"
+  },
+  "有": {
+    "lemma": "有",
+    "gloss": "to have",
+    "pos": "verb",
+    "py": "yǒu",
+    "level": "HSK1"
+  },
+  "一": {
+    "lemma": "一",
+    "gloss": "one; a",
+    "pos": "numeral",
+    "py": "yī",
+    "level": "HSK1",
+    "note": "Said yī on its own, yí before a fourth tone and yì before the others: 一只 yì zhī."
+  },
+  "只": {
+    "lemma": "只",
+    "gloss": "(measure word for animals)",
+    "pos": "measure word",
+    "py": "zhī",
+    "level": "HSK1",
+    "note": "Chinese puts a measure word between a number and a noun: 一只猫, one cat."
+  },
+  "猫": {
+    "lemma": "猫",
+    "gloss": "cat",
+    "pos": "noun",
+    "py": "māo",
+    "level": "HSK1"
+  },
+  "它": {
+    "lemma": "它",
+    "gloss": "it",
+    "pos": "pronoun",
+    "py": "tā",
+    "level": "HSK1"
+  },
+  "咪咪": {
+    "lemma": "咪咪",
+    "gloss": "Mimi",
+    "pos": "name",
+    "py": "Mī mī",
+    "note": "A pet name, from the sound a cat makes."
+  },
+  "黑": {
+    "lemma": "黑",
+    "gloss": "black",
+    "pos": "adjective",
+    "py": "hēi",
+    "level": "HSK1"
+  },
+  "白": {
+    "lemma": "白",
+    "gloss": "white",
+    "pos": "adjective",
+    "py": "bái",
+    "level": "HSK1"
+  },
+  "你": {
+    "lemma": "你",
+    "gloss": "you",
+    "pos": "pronoun",
+    "py": "nǐ",
+    "level": "HSK1"
+  },
+  "呢": {
+    "lemma": "呢",
+    "gloss": "and …?",
+    "pos": "particle",
+    "py": "ne",
+    "level": "HSK1",
+    "note": "Turns a question back: 你呢？ means \"and you?\""
+  },
+  "什么": {
+    "lemma": "什么",
+    "gloss": "what",
+    "pos": "pronoun",
+    "py": "shén me",
+    "level": "HSK1",
+    "note": "Goes where the answer goes: 你叫什么名字？ — literally \"you are called what name?\""
+  },
+  "名字": {
+    "lemma": "名字",
+    "gloss": "name",
+    "pos": "noun",
+    "py": "míng zi",
+    "level": "HSK1"
+  },
+  "哪": {
+    "lemma": "哪",
+    "gloss": "which",
+    "pos": "pronoun",
+    "py": "nǎ",
+    "level": "HSK1"
+  },
+  "国": {
+    "lemma": "国",
+    "gloss": "country",
+    "pos": "noun",
+    "py": "guó",
+    "level": "HSK1"
+  },
+  "人": {
+    "lemma": "人",
+    "gloss": "person",
+    "pos": "noun",
+    "py": "rén",
+    "level": "HSK1"
+  }
+}

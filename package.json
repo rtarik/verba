@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "content:check": "tsx scripts/validate.ts",
     "test:conjugation": "tsx scripts/test-conjugation.ts",
+    "test:chinese": "tsx scripts/test-chinese.ts",
     "content:audio": ".venv/bin/python scripts/tts.py",
     "content:new": "tsx scripts/new-text.ts",
     "content:build": "tsx scripts/build.ts",

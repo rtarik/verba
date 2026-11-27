@@ -2,7 +2,7 @@
   "id": "zh",
   "name": "Chinese",
   "nativeName": "中文",
-  "status": "planned",
+  "status": "draft",
   "levels": [
     {
       "id": "HSK1",
@@ -21,11 +21,27 @@
       "name": "Upper intermediate"
     }
   ],
+  "tokenizer": "segmented",
+  "grammarCategories": [
+    "Pronunciation & writing",
+    "Sentence structure",
+    "Particles",
+    "Aspect & time",
+    "Measure words & numbers",
+    "Complements",
+    "Comparison & emphasis",
+    "Connectors"
+  ],
+  "budget": {
+    "words": 14,
+    "chars": 8
+  },
   "tts": {
     "voice": "zh-CN-XiaoxiaoNeural",
     "rate": "-20%"
   },
   "features": {
-    "conjugation": false
+    "conjugation": false,
+    "pinyin": true
   }
 }

@@ -10,13 +10,14 @@ import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import {
-  zSourceText, zLexicon, zCurriculum, zAudioSidecar, zText, zGrammarMeta, zVerbSpecs, zLanguage,
-  type Language, type SourceText, type Text, type Token, type WordToken,
+  zSourceText, zLexicon, zCurriculum, zAudioSidecar, zText, zGrammarMeta, zVerbSpecs, zLanguage, zHanzi,
+  type Language, type SourceText, type HanziEntry, type Text, type Token, type WordToken,
   type Phrase, type LexiconEntry, type Curriculum, type AudioSidecar, type VerbEntry,
 } from '../../content/schema.ts'
 import { createConjugator, type VerbSpecs } from '../../engine/conjugate.ts'
 import { annotate, createAnalyzer } from '../../engine/analyze.ts'
-import { tokenize, wordSurfaces, hashBody } from './tokenize.ts'
+import { applySandhi, checkWord, joinSyllables, type RunSyllable } from '../../engine/pinyin.ts'
+import { tokenize, wordSurfaces, hashBody, isHan, type TokenizerMode } from './tokenize.ts'
 
 export const ROOT = resolve(fileURLToPath(new URL('../..', import.meta.url)))
 const CONTENT = join(ROOT, 'content')
@@ -27,7 +28,7 @@ export const courseDir = (lang: string) => join(CONTENT, lang)
 /**
  * Every course that declares itself with a language.json, in id order.
  * Planned courses are included, so the app can list them as coming soon;
- * callers that compile filter to status 'live'.
+ * callers that compile filter with isBuilt().
  */
 export function listLanguages(): Language[] {
   return readdirSync(CONTENT)
@@ -59,7 +60,21 @@ function walkJson(dir: string): string[] {
   })
 }
 
+/** Live and draft courses are checked and built; planned ones have nothing to build. */
+export const isBuilt = (l: Language) => l.status !== 'planned'
+
 const readJson = (p: string) => JSON.parse(readFileSync(p, 'utf8'))
+
+/** Everything about the course that compiling one text needs. */
+interface Ctx {
+  lang: string
+  dir: string
+  mode: TokenizerMode
+  levels: Set<string>
+  categories: Set<string>
+  /** Character readings; null for courses without pinyin. */
+  hanzi: Record<string, HanziEntry> | null
+}
 
 export type CompiledText = Text & { body: string; bodyHash: string }
 
@@ -70,17 +85,41 @@ export interface CompiledCorpus {
   curriculum: Curriculum
   /** Every verb the course uses, and the irregularity data to conjugate them. */
   verbs: { specs: VerbSpecs; entries: VerbEntry[] }
+  /** Pinyin courses: the hanzi.json entries for every character the texts use. */
+  hanzi: Record<string, HanziEntry>
   diagnostics: Diagnostics
 }
 
-export function compileAll(language: Language): CompiledCorpus {
+/**
+ * Compile one course. `dir` defaults to content/<lang>/; the tests point it at
+ * a scratch copy to check that each rule fails when it should.
+ */
+export function compileAll(language: Language, dir = courseDir(language.id)): CompiledCorpus {
   const errors: string[] = []
   const warnings: string[] = []
   const lang = language.id
-  const dir = courseDir(lang)
 
   const curriculum = zCurriculum.parse(readJson(join(dir, 'curriculum.json')))
   const curated = zLexicon.parse(readJson(join(dir, 'lexicon.json')))
+
+  let hanzi: Record<string, HanziEntry> | null = null
+  if (language.features.pinyin) {
+    const file = join(dir, 'hanzi.json')
+    const parsed = existsSync(file) ? zHanzi.safeParse(readJson(file)) : null
+    if (!parsed) errors.push(`content/${lang}/hanzi.json is missing — a pinyin course needs every character's readings`)
+    else if (!parsed.success) for (const issue of parsed.error.issues) errors.push(`hanzi.json: ${issue.path.join('.')} — ${issue.message}`)
+    hanzi = parsed?.success ? parsed.data : {}
+  }
+
+  const ctx: Ctx = {
+    lang, dir, mode: language.tokenizer, hanzi,
+    levels: new Set(language.levels.map((l) => l.id)),
+    categories: new Set(language.grammarCategories),
+  }
+  const levelList = language.levels.map((l) => l.id).join(', ')
+  for (const u of curriculum.units) {
+    if (!ctx.levels.has(u.level)) errors.push(`curriculum.json: unit ${u.unit} has level "${u.level}" — this course's levels are ${levelList}`)
+  }
 
   // ---- load sources -------------------------------------------------------
   const sources = new Map<string, SourceText>()
@@ -94,6 +133,7 @@ export function compileAll(language: Language): CompiledCorpus {
     }
     const rel = file.slice(ROOT.length + 1)
     if (sources.has(parsed.data.id)) errors.push(`${rel}: duplicate text id "${parsed.data.id}"`)
+    if (!ctx.levels.has(parsed.data.level)) errors.push(`${parsed.data.id}: level "${parsed.data.level}" — this course's levels are ${levelList}`)
     sources.set(parsed.data.id, parsed.data)
   }
 
@@ -110,11 +150,14 @@ export function compileAll(language: Language): CompiledCorpus {
   const texts: CompiledText[] = []
   const lexicon: CompiledCorpus['lexicon'] = {}
   const introduced = new Set<string>()
+  /** Characters met so far, for the per-text character budget. */
+  const charsMet = new Set<string>()
+  const charsUsed = new Set<string>()
 
   for (const id of ordered) {
     const src = sources.get(id)
     if (!src) continue
-    const { text, errors: e, warnings: w } = compileText(src, curated, lang)
+    const { text, errors: e, warnings: w } = compileText(src, curated, ctx)
     errors.push(...e)
     warnings.push(...w)
     if (!text) continue
@@ -137,6 +180,8 @@ export function compileAll(language: Language): CompiledCorpus {
           pos: own?.pos ?? word.pos ?? 'unknown',
           level: own?.level ?? src.level,
           ...(own?.note ? { note: own.note } : {}),
+          // Dictionary pinyin, printed: the vocabulary list shows the word, not this text's tone changes.
+          ...(word.py ? { py: word.pyDict ?? word.py } : {}),
           firstSeenIn: id,
         }
       }
@@ -155,25 +200,46 @@ export function compileAll(language: Language): CompiledCorpus {
     declared.forEach((l) => introduced.add(l))
 
     const isFirst = id === ordered[0]
-    if (!isFirst && src.newLemmas.length > 12) {
-      warnings.push(`${id}: introduces ${src.newLemmas.length} new lemmas (target is 8–12) — consider splitting`)
+    if (!isFirst && src.newLemmas.length > language.budget.words) {
+      warnings.push(`${id}: introduces ${src.newLemmas.length} new lemmas (budget is ${language.budget.words}) — consider splitting`)
+    }
+
+    // --- the character budget (pinyin courses) ---------------------------
+    // A new word built from known characters is cheap; a new character is the
+    // real cost. Names are left out, as they are from the vocabulary gate.
+    if (hanzi) {
+      const fresh = new Set<string>()
+      for (const word of text.tokens) {
+        if (word.k !== 'w') continue
+        for (const c of word.s) charsUsed.add(c)
+        if (isName(word.pos)) continue
+        for (const c of word.s) if (!charsMet.has(c)) fresh.add(c)
+      }
+      const budget = language.budget.chars
+      if (!isFirst && budget && fresh.size > budget) {
+        warnings.push(`${id}: introduces ${fresh.size} new characters (budget is ${budget}): ${[...fresh].join('')}`)
+      }
+      fresh.forEach((c) => charsMet.add(c))
     }
 
     // --- grammar cross-references ----------------------------------------
     for (const ref of src.grammarRefs) {
-      if (!grammar(lang).ids.has(ref)) errors.push(`${id}: grammarRefs "${ref}" has no matching doc in content/${lang}/grammar/`)
+      if (!grammar(ctx).ids.has(ref)) errors.push(`${id}: grammarRefs "${ref}" has no matching doc in content/${lang}/grammar/`)
     }
 
-    texts.push({ ...text, body: src.body, bodyHash: hashBody(src.body) })
+    texts.push({ ...text, body: src.body, bodyHash: hashBody(src.body, ctx.mode) })
   }
 
-  errors.push(...grammar(lang).errors)
+  errors.push(...grammar(ctx).errors)
 
   const verbs = language.features.conjugation
-    ? checkVerbs(lang, texts, lexicon, curated, errors, warnings)
+    ? checkVerbs(dir, texts, lexicon, curated, errors, warnings)
     : { specs: {}, entries: [] }
 
-  return { texts, lexicon, curriculum, verbs, diagnostics: { errors, warnings } }
+  const usedHanzi: Record<string, HanziEntry> = {}
+  for (const c of [...charsUsed].sort()) if (hanzi?.[c]) usedHanzi[c] = hanzi[c]
+
+  return { texts, lexicon, curriculum, verbs, hanzi: usedHanzi, diagnostics: { errors, warnings } }
 }
 
 /** Words that only ever come before a noun, never before a verb. */
@@ -186,14 +252,14 @@ const DETERMINERS = new Set(['el', 'un', 'una', 'unos', 'unas', 'del', 'mi', 'tu
  * asks for a form the engine gets wrong.
  */
 function checkVerbs(
-  lang: string,
+  dir: string,
   texts: CompiledText[],
   lexicon: CompiledCorpus['lexicon'],
   curated: Record<string, LexiconEntry>,
   errors: string[],
   warnings: string[],
 ): CompiledCorpus['verbs'] {
-  const parsed = zVerbSpecs.safeParse(readJson(join(courseDir(lang), 'verbs.json')))
+  const parsed = zVerbSpecs.safeParse(readJson(join(dir, 'verbs.json')))
   if (!parsed.success) {
     for (const issue of parsed.error.issues) errors.push(`verbs.json: ${issue.path.join('.')} — ${issue.message}`)
     return { specs: {}, entries: [] }
@@ -280,9 +346,9 @@ function checkVerbs(
 
 const _grammar = new Map<string, { ids: Set<string>; errors: string[] }>()
 
-/** Parse every grammar page's frontmatter, so a bad category fails the check. */
-function grammar(lang: string): { ids: Set<string>; errors: string[] } {
-  const hit = _grammar.get(lang)
+/** Parse every grammar page's frontmatter, so a bad category or level fails the check. */
+function grammar(ctx: Ctx): { ids: Set<string>; errors: string[] } {
+  const hit = _grammar.get(ctx.dir)
   if (hit) return hit
   const ids = new Set<string>()
   const errs: string[] = []
@@ -312,28 +378,37 @@ function grammar(lang: string): { ids: Set<string>; errors: string[] } {
         continue
       }
       if (ids.has(parsed.data.id)) errs.push(`${rel}: duplicate grammar id "${parsed.data.id}"`)
+      if (!ctx.categories.has(parsed.data.category)) {
+        errs.push(`${rel}: category "${parsed.data.category}" — use one of: ${[...ctx.categories].join(', ')}`)
+      }
+      if (!ctx.levels.has(parsed.data.level)) errs.push(`${rel}: level "${parsed.data.level}" is not one of this course's levels`)
       ids.add(parsed.data.id)
     }
   }
-  walk(join(courseDir(lang), 'grammar'))
+  walk(join(ctx.dir, 'grammar'))
   const result = { ids, errors: errs }
-  _grammar.set(lang, result)
+  _grammar.set(ctx.dir, result)
   return result
 }
 
-export function compileText(
+function compileText(
   src: SourceText,
   curated: Record<string, LexiconEntry>,
-  lang: string,
+  ctx: Ctx,
 ): { text: Text | null; errors: string[]; warnings: string[] } {
   const errors: string[] = []
   const warnings: string[] = []
+  const { lang, mode } = ctx
 
   // ---- tokenize and attach glosses ----------------------------------------
-  const raw = tokenize(src.body)
+  const raw = tokenize(src.body, mode)
   const tokens: Token[] = []
   const missing = new Set<string>()
+  /** The entry each word resolved to, by word index — the pinyin pass needs it. */
+  const entries: Array<{ py?: string; sandhi?: boolean } | undefined> = []
   let wi = 0
+
+  if (mode === 'segmented') checkPunctuation(src, raw, errors)
 
   for (const t of raw) {
     if (t.k === 'br') { tokens.push({ k: 'br' }); continue }
@@ -350,9 +425,11 @@ export function compileText(
     if (!entry) {
       missing.add(t.s)
       // Keep compiling so one run reports every missing gloss, not just the first.
+      entries.push(undefined)
       tokens.push({ k: 'w', i: wi++, s: t.s, lemma: t.s.toLowerCase(), gloss: '???' })
       continue
     }
+    entries.push(entry)
     tokens.push({
       k: 'w', i: wi++, s: t.s,
       lemma: entry.lemma,
@@ -365,16 +442,19 @@ export function compileText(
   if (missing.size) {
     errors.push(
       `${src.id}: ${missing.size} word(s) have no gloss: ${[...missing].sort().join(', ')}\n` +
-        `      -> add to content/${lang}/lexicon.json (shared) or this text's "glosses" (context-specific)`
+        `      -> add to content/${lang}/lexicon.json (shared) or this text's "glosses" (context-specific)` +
+        (mode === 'segmented' ? `\n      -> or check the spaces: a word missing from the lexicon is often two words run together, or one split apart` : '')
     )
   }
 
+  if (ctx.hanzi) attachPinyin(src.id, tokens, entries, ctx.hanzi, errors)
+
   // ---- resolve phrases from surface text to word-index ranges -------------
-  const surfaces = wordSurfaces(src.body).map((s) => s.toLowerCase())
+  const surfaces = wordSurfaces(src.body, mode).map((s) => s.toLowerCase())
   const phrases: Phrase[] = []
 
   for (const p of src.phrases) {
-    const needle = wordSurfaces(p.s).map((s) => s.toLowerCase())
+    const needle = wordSurfaces(p.s, mode).map((s) => s.toLowerCase())
     if (!needle.length) { errors.push(`${src.id}: phrase "${p.s}" contains no words`); continue }
 
     const hits: number[] = []
@@ -392,11 +472,13 @@ export function compileText(
       errors.push(`${src.id}: phrase "${p.s}" has at=${from}, but it occurs at: ${hits.join(', ')}`)
       continue
     }
-    phrases.push({ from, to: from + needle.length - 1, s: p.s, gloss: p.gloss, ...(p.note ? { note: p.note } : {}) })
+    // A segmented phrase is written with spaces like the body; shown without them.
+    const shown = mode === 'segmented' ? p.s.replace(/\s+/g, '') : p.s
+    phrases.push({ from, to: from + needle.length - 1, s: shown, gloss: p.gloss, ...(p.note ? { note: p.note } : {}) })
   }
 
   // ---- attach audio if a sidecar exists and still matches the prose -------
-  const audio = loadAudio(lang, src, wi, errors, warnings)
+  const audio = loadAudio(ctx, src, wi, errors, warnings)
 
   const candidate = {
     id: src.id, level: src.level, unit: src.unit, order: src.order,
@@ -413,8 +495,8 @@ export function compileText(
   return { text: parsed.data, errors, warnings }
 }
 
-function loadAudio(lang: string, src: SourceText, wordCount: number, errors: string[], warnings: string[]) {
-  const file = join(courseDir(lang), 'audio', `${src.id}.json`)
+function loadAudio({ lang, dir, mode }: Ctx, src: SourceText, wordCount: number, errors: string[], warnings: string[]) {
+  const file = join(dir, 'audio', `${src.id}.json`)
   if (!existsSync(file)) {
     warnings.push(`${src.id}: no audio yet — run: npm run content:audio`)
     return null
@@ -426,7 +508,7 @@ function loadAudio(lang: string, src: SourceText, wordCount: number, errors: str
   }
   const side: AudioSidecar = parsed.data
 
-  if (side.bodyHash !== hashBody(src.body)) {
+  if (side.bodyHash !== hashBody(src.body, mode)) {
     warnings.push(`${src.id}: text changed since audio was generated — timings are stale, re-run: npm run content:audio`)
     return null
   }
@@ -435,4 +517,83 @@ function loadAudio(lang: string, src: SourceText, wordCount: number, errors: str
     return null
   }
   return { file: `audio/${lang}/${src.id}.mp3`, voice: side.voice, rate: side.rate, duration: side.duration, starts: side.starts }
+}
+
+/* ---- pinyin courses ------------------------------------------------------ */
+
+/** Punctuation a Chinese text may use. Everything else that is not Han is a mistake. */
+const ZH_PUNCT = new Set([...'，。！？、；：“”‘’《》（）—…·'])
+
+/**
+ * In a segmented text every non-Han character must be full-width punctuation.
+ * Digits and Latin letters are refused outright: the audio reads "2025" as one
+ * timed piece, which breaks per-character alignment, and pinyin belongs in the
+ * glosses, not the prose.
+ */
+function checkPunctuation(src: SourceText, raw: ReturnType<typeof tokenize>, errors: string[]) {
+  const digits = new Set<string>()
+  const latin = new Set<string>()
+  const halfWidth = new Set<string>()
+  for (const t of raw) {
+    if (t.k !== 'p') continue
+    for (const c of t.s) {
+      if (ZH_PUNCT.has(c)) continue
+      if (/\p{Nd}/u.test(c)) digits.add(c)
+      else if (/\p{L}/u.test(c)) latin.add(c)
+      else halfWidth.add(c)
+    }
+  }
+  if (digits.size) errors.push(`${src.id}: digits in the text (${[...digits].join(' ')}) — write numbers in characters: 二十五, not 25`)
+  if (latin.size) errors.push(`${src.id}: Latin letters in the text (${[...latin].join(' ')}) — the body is characters only; pinyin goes in the lexicon`)
+  if (halfWidth.size) errors.push(`${src.id}: half-width punctuation (${[...halfWidth].map((c) => `"${c}"`).join(' ')}) — use full-width: ，。！？：；“”（）`)
+}
+
+/**
+ * Check every word's pinyin against its characters, then work out how each is
+ * printed in this text: 一 and 不 change tone with the word after them, and a
+ * pause (any punctuation, or a paragraph break) resets that.
+ */
+function attachPinyin(
+  id: string,
+  tokens: Token[],
+  entries: Array<{ py?: string; sandhi?: boolean } | undefined>,
+  hanzi: Record<string, HanziEntry>,
+  errors: string[],
+) {
+  const readings = (c: string) => hanzi[c]?.py
+  const perWord: Array<{ token: WordToken; sylls: RunSyllable[] }> = []
+  const runs: RunSyllable[][] = [[]]
+  const noPinyin = new Set<string>()
+
+  for (const t of tokens) {
+    if (t.k !== 'w') {
+      // Any punctuation is a pause: 一 and 不 do not change across it.
+      if (runs[runs.length - 1].length) runs.push([])
+      continue
+    }
+    const entry = entries[t.i]
+    if (!entry) continue // already reported as a missing gloss
+    for (const c of t.s) if (!isHan(c)) errors.push(`${id}: "${t.s}" contains "${c}", which is not a character`)
+    if (!entry.py) {
+      noPinyin.add(t.s)
+      continue
+    }
+    const { syllables, errors: e } = checkWord(t.s, entry.py, readings)
+    for (const msg of e) errors.push(`${id}: ${msg}`)
+    if (e.length) continue
+    const sylls = syllables.map((syl) => ({ ...syl, word: t.i, noSandhi: entry.sandhi === false }))
+    perWord.push({ token: t, sylls })
+    runs[runs.length - 1].push(...sylls)
+  }
+  if (noPinyin.size) errors.push(`${id}: no pinyin for ${[...noPinyin].join('、')} — add "py" to its lexicon entry or gloss`)
+
+  const printed = new Map<RunSyllable, string>()
+  for (const run of runs) applySandhi(run, readings).forEach((py, k) => printed.set(run[k], py))
+
+  for (const { token, sylls } of perWord) {
+    const dict = joinSyllables(sylls.map((s) => s.py))
+    const shown = joinSyllables(sylls.map((s) => printed.get(s) ?? s.py))
+    token.py = shown
+    if (shown !== dict) token.pyDict = dict
+  }
 }

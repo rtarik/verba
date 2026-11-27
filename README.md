@@ -44,16 +44,23 @@ src/
   lib/course.tsx   the current course as React context; routes are #/<lang>/...
 ```
 
-Every course is checked and built by the same scripts. A course is `live` or `planned` in its
-`language.json`; planned courses are skipped by the build and shown in the header's course
-switch as coming soon. The conjugation engine and the Practice tab only exist for courses with
-`features.conjugation`.
+Every course is checked and built by the same scripts. A course's `language.json` sets its status:
+`live` (shown), `draft` (checked and built, not yet shown) or `planned` (nothing to build yet).
+Courses that aren't live appear in the header's course switch as coming soon. The same file sets
+its levels, grammar categories and per-text budgets. The conjugation engine and the Practice tab
+exist only for courses with `features.conjugation`.
+
+Chinese (`features.pinyin`, `tokenizer: "segmented"`) is written with a space between words
+(`我 叫 王明 。`), which the build removes. Each word's pinyin is written one syllable per character
+(`"zhōng guó rén"`) and checked against `content/zh/hanzi.json`. The build applies the 一/不 tone
+changes (`engine/pinyin.ts`). A second budget limits the new characters per text.
 
 ## Content workflow
 
 ```bash
 npm run content:check    # validate — no app code loaded, safe to run anytime
 npm run test:conjugation # golden tables from the reference pages, plus answer marking
+npm run test:chinese     # pinyin engine cases, and every Chinese rule failing on broken copies
 npm run content:build    # compile content/ -> content/build/
 npm run content:audio    # generate narration + word timings for anything missing
 npm run content:all      # build, generate audio, rebuild to attach timings

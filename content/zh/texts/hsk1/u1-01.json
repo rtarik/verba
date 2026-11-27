@@ -1,0 +1,56 @@
+{
+  "id": "hsk1-u1-01-wo-jiao-wang-ming",
+  "level": "HSK1",
+  "unit": 1,
+  "order": 1,
+  "title": "我叫王明",
+  "titleEn": "My name is Wang Ming",
+  "blurbEn": "Your first Chinese text. Meet Wang Ming, say who you are and where you live, and see how 是, 很 and 的 work.",
+  "grammarRefs": [],
+  "body": "你好 ！ 我 叫 王明 。 我 是 中国人 ， 我 住 在 北京 。\n\n北京 很 大 。 我 的 家 不 大 ， 但是 很 漂亮 。\n\n我 有 一 只 猫 ， 它 叫 咪咪 。 它 不 是 黑 猫 ， 是 白 猫 。\n\n你 呢 ？ 你 叫 什么 名字 ？ 你 是 哪 国 人 ？",
+  "translationEn": "Hello! My name is Wang Ming. I am Chinese, and I live in Beijing.\n\nBeijing is big. My home is not big, but it is very pretty.\n\nI have a cat. It is called Mimi. It is not a black cat, it is a white cat.\n\nAnd you? What is your name? Which country are you from?",
+  "newLemmas": [
+    "你好",
+    "我",
+    "叫",
+    "是",
+    "中国人",
+    "住",
+    "在",
+    "北京",
+    "很",
+    "大",
+    "的",
+    "家",
+    "不",
+    "但是",
+    "漂亮",
+    "有",
+    "一",
+    "只",
+    "猫",
+    "它",
+    "黑",
+    "白",
+    "你",
+    "呢",
+    "什么",
+    "名字",
+    "哪",
+    "国",
+    "人"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "你 呢",
+      "gloss": "and you?",
+      "note": "呢 hands the question back without repeating it."
+    },
+    {
+      "s": "哪 国 人",
+      "gloss": "what nationality?",
+      "note": "Literally \"which country person\": the answer slots straight in, 中国人."
+    }
+  ]
+}
