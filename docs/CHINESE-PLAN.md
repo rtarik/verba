@@ -1,0 +1,244 @@
+# Chinese — Execution Plan
+
+Mandarin from zero by reading, on the same model as the Spanish course: progressive texts,
+hover translation, word-synced audio, a grammar reference, vocabulary tracking. The Spanish
+course stays exactly as it is. Chinese is a second course on the same app.
+
+The approach is the one that worked for Spanish. Set the foundation first, prove it with a
+vertical slice (Unit 1 complete), then add content unit by unit with audits at each level
+boundary.
+
+---
+
+## 0. Decisions
+
+Recommended defaults. The ones marked **open** need a yes before step 2 starts.
+
+| Area | Choice | Why |
+|---|---|---|
+| Script | **Simplified** (open) | What HSK, mainland media and most learners use. A traditional toggle can be added later by converting at build time (OpenCC), so this choice does not block that |
+| Levels | **HSK 1–4, HSK 3.0 standard** (open) | The level system Chinese learners know. HSK 1–4 is roughly the territory Spanish A1–B2 covered |
+| Pinyin | **Shown above unknown words only** (open) | The Chinese version of the highlight that fades as you learn: once you know a word, its pinyin disappears. Toggle for always and never |
+| Tone marks | Stored as dictionary tones, with the 一/不 tone changes applied at build | Matches textbook practice. Third-tone sandhi is explained on a reference page but not marked, which is standard |
+| Word boundaries | **Written explicitly in the source** | See §2.1. Chinese has no spaces, so somebody has to decide where words end. That should be the author, and the validator should check it, not a segmenter guessing silently |
+| Vocabulary unit | Words, with characters as a second, derived count | Words are what you read. Characters are what you recognise, and they get their own budget and stats |
+| Audio | edge-tts, `zh-CN-XiaoxiaoNeural` at `-20%` | Same pipeline as Spanish. Timing is aligned by character position, see §2.4 |
+| URLs | `#/zh/...` and `#/es/...`, old Spanish links redirect | Each course gets its own namespace, and no existing link or saved progress breaks |
+| Practice tab | Spanish-only at first | It is a conjugation engine, and Chinese has no conjugation. Chinese drills (tones, characters, measure words) get their own plan once there is content to drill (§5) |
+
+---
+
+## 1. Curriculum shape
+
+**24 units, 144 texts**, with the same 4 / 5 / 7 / 8 weighting toward the upper levels that the
+Spanish audits ended up at.
+
+| Level | Units | Grammar territory |
+|---|---|---|
+| HSK 1 | 1–4 | 是, 吗/呢/什么 questions, 的, 很 + adjective, 有/没有, 在 for location, numbers, dates and time, basic measure words (个 本 只 杯), 想/要/会/能, 不 vs 没, 了 for completed actions |
+| HSK 2 | 5–9 | 过 for experience, 正在 and 着, 要…了, comparison with 比, degree complements with 得, 因为…所以, 虽然…但是, 就 vs 才, 已经, simple result complements (完 到 好), simple direction complements (来/去), 还是 vs 或者 |
+| HSK 3 | 10–16 | 把, 被, potential complements (听得懂 / 看不见), compound direction complements, 是…的, 越来越, 一…就, 除了…以外, 只要/如果…就, 连…都, reduplication, separable verbs (离合词), 对…来说 |
+| HSK 4 | 17–24 | 不但…而且, 无论…都, 即使…也, 既然, 尽管, 难道, 竟然/居然, 毕竟, written register (之 于 而 以…为), first chengyu, argumentation, news-style and literary reading |
+
+### Budgets
+
+Two budgets per text, both checked by the validator:
+
+- **New words: 10–14.** A little above Spanish's 8–13, because many Chinese words are built from
+  characters already known (学 + 生 → 学生), and those cost much less to learn.
+- **New characters: at most 8.** Unique to Chinese, and probably the more important of the two.
+  A word made only from known characters is cheap. A new character is the real cost.
+
+Text length grows by level, counted in characters: HSK 1 around 40–90, HSK 2 90–160, HSK 3
+160–260, HSK 4 260–400.
+
+**Expected total: about 1,700 words and 1,100 characters.** That covers HSK 1–3 vocabulary
+closely and the core of HSK 4. It does not cover all 3,245 HSK 4 words, and the plan does not
+claim to. As with Spanish, the health metric is the share of recycled vocabulary as texts grow
+longer.
+
+---
+
+## 2. Foundation: what has to change
+
+### 2.1 Words and segmentation
+
+The current tokenizer treats a run of letters as one word. For Chinese that would make a whole
+sentence one word. The fix is to write the boundaries in the source:
+
+```json
+"body": "我 叫 王明 。 我 是 中国人 。\n\n我 住在 北京 ……"
+```
+
+The build splits on spaces, separates full-width punctuation, and renders with no spaces. The
+reader shows where words end on hover and through the pinyin. The prose stays readable in a git
+diff, and every boundary is a decision you can review.
+
+Why not use an automatic segmenter (jieba and similar) at build time: it would make its own
+decisions, sometimes split differently from the lexicon, and nothing would flag it. A
+`content:segment` helper can still pre-segment a draft against the lexicon (longest match)
+for convenience. Its output is reviewed and committed, never run at build.
+
+### 2.2 The Chinese lexicon
+
+- `content/zh/lexicon.json`, keyed by word: `{ pinyin, gloss, pos, hsk? }`. No inflection, so the
+  surface form and the lemma are the same word. That makes this simpler than Spanish.
+- `content/zh/hanzi.json`, a new file keyed by character: `{ readings[], gloss }`. It powers the
+  character breakdown in the hover card (学生 → 学 *study* + 生 *be born; student*) and the
+  pinyin check below.
+- **Characters with several readings** (了 le/liǎo, 长 cháng/zhǎng, 得 de/dé/děi, 行
+  xíng/háng). The word's pinyin settles most of them. A single-character word that reads
+  differently in one text gets a per-text gloss override, as Spanish already does.
+
+### 2.3 New validator checks
+
+On top of the existing progressive-vocabulary, gloss, grammar-ref and phrase checks:
+
+- **Pinyin agrees with characters.** One syllable per character (儿 suffixes handled), and each
+  syllable must be one of that character's readings in `hanzi.json`. This plays the same role the
+  conjugation check plays for Spanish: a mechanical guarantee that what's shown is correct.
+- **Character budget** per text, as above.
+- **Every word is in the lexicon.** A word that isn't is almost always a segmentation mistake.
+- Full-width punctuation only, numbers written in characters (二十五, not 25), and no stray Latin
+  letters outside names.
+
+### 2.4 Audio alignment
+
+Spanish audio relies on edge-tts reporting one timing per word that matches the tokenizer
+exactly. For Chinese that will almost certainly fail, because Microsoft splits words its own
+way. The fix is to **align by character position instead of word count**. Join the reported
+pieces, map each one to its character range in the text, and give each of our words the start
+time of the piece containing its first character, interpolating when one piece covers several of
+our words.
+
+The safety check is just as strict: the reported text joined together must equal the text's
+characters exactly, or the script refuses to write audio. That is the Chinese equivalent of the
+Spanish word-count check.
+
+### The probe (step 1)
+
+`edge-tts` 7.2.8 got a 403 from Microsoft's endpoint, so Spanish regeneration was broken as well.
+7.3.1 fixes it, and `requirements.txt` now pins `>=7.3.1`. Spanish was rechecked on three texts
+(A1, B1 and the final B2 text, 44 / 124 / 225 words), and every timing matched its word.
+
+Mandarin, across 7 test passages and 4 voices:
+
+- **The joined pieces matched the source text exactly, every time**, with punctuation removed.
+  That held for quotes “”, 《》, ——, 、, ；, …… and 儿 words (一点儿, 在哪儿). So the exact-text
+  check is reliable.
+- **Microsoft's pieces don't match our word boundaries**, as expected, and they fail in three ways:
+  - They merge words: `我是中国人`, `不大`, and `你吃饭了吗` (5 words in one 1.16s piece).
+  - They follow their own idea of a word: `一点儿`, `在哪儿`, `二十五号`.
+  - **They straddle a boundary**: `小 | 张都` puts the name 小张 and the adverb 都 in different
+    pieces. That rules out mapping whole pieces to whole words. Timing has to work per character:
+    each character's time is interpolated across its piece, and a word starts at its first
+    character's time.
+- Pieces are long, sometimes 5 characters in one, so the highlight will be coarser within a
+  phrase than in Spanish. It is still accurate at every piece boundary.
+- Digits come back as one piece (`2025年3月5号`), which would make interpolation meaningless, so
+  numbers written in characters stays a hard rule.
+- **Not machine-checkable: whether the voice reads polyphones correctly** (长城 cháng vs 长大 zhǎng,
+  行 xíng vs 银行 háng). edge-tts accepts plain text only, with no way to force a pronunciation.
+  The Unit 1 slice needs a listening pass. If a voice misreads a common word, the fallback is
+  rewording that sentence.
+- Voices that work: `zh-CN-XiaoxiaoNeural`, `XiaoyiNeural` (female), `YunxiNeural`,
+  `YunjianNeural` (male). Default: **Xiaoxiao at `-20%`**. `-30%` adds about 15% duration, and
+  either rate works with the alignment.
+
+### 2.5 Two courses in one app
+
+- **Content moves to `content/es/`**, and Chinese goes in `content/zh/`. Each course gets a small
+  `language.json` declaring its levels, voice and rate, tokenizer, grammar categories, and
+  which features it has (conjugation, pinyin).
+- The schema keeps one shared core. Level becomes a per-language list instead of the hard-coded
+  `A1`–`B2`, and the word token gains optional `py` (pinyin) and `chars` fields.
+- **Saved progress.** Spanish keeps its existing `localStorage` keys untouched, so there is
+  nothing to migrate and nothing to lose. Chinese uses `verba.zh.*` keys. Export and import carry
+  both courses.
+- **Routing.** `#/es/...` and `#/zh/...`, plus a language switch in the header that remembers the
+  last course. Old `#/read/<id>` links redirect to `#/es/read/<id>`.
+
+### 2.6 Reading Chinese
+
+- A CJK font stack (PingFang SC, Noto Sans CJK SC, Microsoft YaHei), so no webfont download, at a
+  larger size, with line height that leaves room for pinyin above the characters.
+- Pinyin shown above characters (`<ruby>`), defaulting to unknown words only. Tone colours are
+  optional (§6).
+- The hover card shows the word, its pinyin, its gloss, a character-by-character breakdown, and
+  the HSK level.
+- Stats show words known, characters known (derived: a character counts once any known word
+  contains it), and coverage per HSK level.
+
+### 2.7 Grammar categories (Chinese)
+
+A closed set, as in Spanish: `Pronunciation & writing` (tones, pinyin, sandhi, radicals),
+`Sentence structure`, `Particles`, `Aspect & time`, `Measure words & numbers`, `Complements`,
+`Comparison & emphasis`, `Connectors`.
+
+---
+
+## 3. Steps
+
+Each step is one commit and leaves the site working.
+
+**Foundation**
+
+- [x] **1. Audio probe.** `edge-tts` updated to 7.3.1, Spanish confirmed working, Mandarin probed.
+  Character-position alignment is confirmed as necessary and workable (§2.4).
+- [ ] **2. Two-course refactor, no visible change.** `content/es/`, `language.json`,
+  per-language build output, `#/es/` routes with redirects, a header switch (Chinese shown as
+  "coming soon"). Exit: `content:check` and `test:conjugation` pass, the Spanish site is unchanged,
+  and existing progress survives.
+- [ ] **3. Chinese content model.** Spaced tokenizer, schema additions, `hanzi.json`, the pinyin
+  and character checks, 一/不 tone changes at build. Exit: one hand-written text passes, and the
+  validator correctly fails on each new rule.
+- [ ] **4. Chinese audio.** Character-position alignment in `tts.py`. Exit: the karaoke highlight
+  tracks the sample text against the audio clock.
+- [ ] **5. Chinese reader.** Font, pinyin above characters with the three modes, hover card with
+  character breakdown, library, grammar and stats per course, Practice hidden for Chinese. Exit:
+  the sample text reads end to end on desktop and phone, in light and dark.
+
+**Vertical slice**
+
+- [ ] **6. Unit 1 complete.** 6 texts, audio, and the first grammar pages (tones and pinyin, 是,
+  吗, 的, 很 + adjective). If anything about the pipeline is wrong, it surfaces at 6 texts, not
+  60. The Chinese course goes live after this step.
+
+**Content, one unit per commit**
+
+- [ ] 7. Units 2–4 (finishes HSK 1), then **audit**
+- [ ] 8. Units 5–9 (HSK 2), then **audit**
+- [ ] 9. Units 10–16 (HSK 3), then **audit**
+- [ ] 10. Units 17–24 (HSK 4), then a **final audit**
+
+Each audit is the sweep the Spanish course needed four times: structures *used* in the texts but
+*explained* nowhere. The vocabulary check cannot see these. In Spanish, four audits found 21 gaps,
+and 15 of them needed only a reference page. Expect the same in Chinese, especially with
+complements and 了, which texts use long before they are formally taught.
+
+---
+
+## 4. Risks
+
+| Risk | Severity | Mitigation |
+|---|---|---|
+| edge-tts timing pieces don't match our words | Confirmed | Character-position alignment with an exact-text check (§2.4). Exact-text match held in every probe |
+| Voice misreads a polyphone | Medium | Cannot be checked automatically. Listening pass in the Unit 1 slice; reword the sentence if needed |
+| edge-tts breaks again (the current 403) | Medium | Audio is generated once and committed. Kokoro/Piper + forced alignment is still the fallback |
+| Wrong word boundaries | Medium | Boundaries written by hand, and every word must be in the lexicon |
+| Wrong pinyin or tones, especially polyphones | High, since learners copy it | Per-character reading check against `hanzi.json`, plus per-text overrides |
+| The refactor breaks Spanish progress | High | Spanish storage keys unchanged, and step 2 must leave the Spanish site unchanged before it ships |
+| Content volume (144 texts, all hand-authored) | High | Vertical slice first, then unit by unit, as with Spanish |
+
+---
+
+## 5. Later: Chinese practice
+
+Its own plan once HSK 1 is written. Candidates: tone recognition (hear it, pick the tones),
+typing pinyin with tone numbers (`ni3 hao3`), measure-word choice, character → meaning recall
+from texts already read.
+
+## 6. Later: polish
+
+Tone colours on pinyin, a traditional-character toggle (OpenCC at build), stroke order for new
+characters, a radicals reference page.
