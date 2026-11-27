@@ -17,7 +17,7 @@ Recommended defaults. The ones marked **open** need a yes before step 2 starts.
 | Area | Choice | Why |
 |---|---|---|
 | Script | **Simplified** (open) | What HSK, mainland media and most learners use. A traditional toggle can be added later by converting at build time (OpenCC), so this choice does not block that |
-| Levels | **HSK 1–4, HSK 3.0 standard** (open) | The level system Chinese learners know. HSK 1–4 is roughly the territory Spanish A1–B2 covered |
+| Levels | **HSK 1–6, the November 2025 syllabus** | Revised 2026-11-27 (§1). Was HSK 1–4 under the 2021 standard. The 2025 syllabus is the one in force for exams from December 2026; HSK 5–6 is where the course becomes useful to an intermediate reader |
 | Pinyin | **Shown above unknown words only** (open) | The Chinese version of the highlight that fades as you learn: once you know a word, its pinyin disappears. Toggle for always and never |
 | Tone marks | Stored as dictionary tones, with the 一/不 tone changes applied at build | Matches textbook practice. Third-tone sandhi is explained on a reference page but not marked, which is standard |
 | Word boundaries | **Written explicitly in the source** | See §2.1. Chinese has no spaces, so somebody has to decide where words end. That should be the author, and the validator should check it, not a segmenter guessing silently |
@@ -30,34 +30,86 @@ Recommended defaults. The ones marked **open** need a yes before step 2 starts.
 
 ## 1. Curriculum shape
 
-**24 units, 144 texts**, with the same 4 / 5 / 7 / 8 weighting toward the upper levels that the
-Spanish audits ended up at.
+*Revised 2026-11-27.* The first version followed the 2021 HSK 3.0 standard and stopped at HSK 4.
+It now follows the **November 2025 syllabus**, which is the one in force for exams from December
+2026, and runs to **HSK 6**.
 
-| Level | Units | Grammar territory |
-|---|---|---|
-| HSK 1 | 1–4 | 是, 吗/呢/什么 questions, 的, 很 + adjective, 有/没有, 在 for location, numbers, dates and time, basic measure words (个 本 只 杯), 想/要/会/能, 不 vs 没, 了 for completed actions |
-| HSK 2 | 5–9 | 过 for experience, 正在 and 着, 要…了, comparison with 比, degree complements with 得, 因为…所以, 虽然…但是, 就 vs 才, 已经, simple result complements (完 到 好), simple direction complements (来/去), 还是 vs 或者 |
-| HSK 3 | 10–16 | 把, 被, potential complements (听得懂 / 看不见), compound direction complements, 是…的, 越来越, 一…就, 除了…以外, 只要/如果…就, 连…都, reduplication, separable verbs (离合词), 对…来说 |
-| HSK 4 | 17–24 | 不但…而且, 无论…都, 即使…也, 既然, 尽管, 难道, 竟然/居然, 毕竟, written register (之 于 而 以…为), first chengyu, argumentation, news-style and literary reading |
+### What the syllabus asks for
 
-### Budgets
+From the official query system, mirrored with checks by [ofou/hsk](https://github.com/ofou/hsk).
+The word list is kept in `content/zh/reference/hsk-2025-words.csv`. A second, independent list
+([bezlant/hsk-3-vocabulary](https://github.com/bezlant/hsk-3-vocabulary)) gives the same level
+for every one of the 10,894 words the two lists share.
 
-Two budgets per text, both checked by the validator:
+| Level | New words | Cumulative | New characters (reading) | New characters (writing) | Grammar points |
+|---|---|---|---|---|---|
+| HSK 1 | 300 | 300 | 246 | — | 70 |
+| HSK 2 | 200 | 500 | 125 | 100 | 78 |
+| HSK 3 | 500 | 1,000 | 284 | 150 | 96 |
+| HSK 4 | 1,000 | 2,000 | 441 | 150 | 95 |
+| HSK 5 | 1,600 | 3,600 | 431 | 150 | 70 |
+| HSK 6 | 1,800 | 5,400 | 413 | 150 | 50 |
 
-- **New words: 10–14.** A little above Spanish's 8–13, because many Chinese words are built from
-  characters already known (学 + 生 → 学生), and those cost much less to learn.
-- **New characters: at most 8.** Unique to Chinese, and probably the more important of the two.
-  A word made only from known characters is cheap. A new character is the real cost.
+Growth is far from linear: HSK 2 adds 200 words, HSK 6 nine times as many. New *characters*
+stay roughly level from HSK 3 on, at 280–440 a level. From HSK 4, most new words are built
+from characters already known, which is what makes the larger word counts readable.
 
-Text length grows by level, counted in characters: HSK 1 around 40–90, HSK 2 90–160, HSK 3
-160–260, HSK 4 260–400.
+### Units and budgets
 
-**Expected total: about 1,700 words and 1,100 characters.** That covers HSK 1–3 vocabulary
-closely and the core of HSK 4. It does not cover all 3,245 HSK 4 words, and the plan does not
-claim to. As with Spanish, the health metric is the share of recycled vocabulary as texts grow
-longer.
+The units follow the new words, not an even split. New words per text rise with the level, and
+texts grow longer so the share of new words in a text stays at about 5%.
 
----
+| Level | Units | Texts | New words per text | Text length (characters) | New characters per text |
+|---|---|---|---|---|---|
+| HSK 1 | 5 | 30 | ~10 (the first texts fewer) | 50–100 | ≤ 8 |
+| HSK 2 | 4 | 24 | ~12, including the rest of HSK 1 | 100–180 | ≤ 6 |
+| HSK 3 | 6 | 36 | ~14 | 180–320 | ≤ 8 |
+| HSK 4 | 8 | 48 | ~21 | 320–550 | ≤ 10 |
+| HSK 5 | 10 | 60 | ~27 | 550–850 | ≤ 8 |
+| HSK 6 | 10 | 60 | ~30 | 700–1,000 | ≤ 8 |
+
+**43 units, 258 texts, about 5,400 words and 1,940 characters.** That is all of HSK 1–6. HSK
+7–9 (5,600 more words) is out of scope.
+
+Budgets are per course in `language.json` today. They become **per level**, as in the table,
+when HSK 2 is written.
+
+### Where HSK 1 stands
+
+Four units are written (24 texts). Measured against the official list (`npm run content:hsk`):
+
+- **149 of the 300 HSK 1 words are taught.** The early texts were limited by the character
+  budget more than the word budget, so they introduced fewer words than planned. The other 151
+  include whole families still to come: food (米饭 面条儿 饺子 牛奶 水果), time (上午 中午 小时
+  时候 去年 明年), weather, transport, 听 读 学习 知道 觉得 可以, and the 这个/这里/这些 series.
+- **21 words in HSK 1 texts are officially HSK 2–3**: 但是 高 生日 快乐 班 床 啊 书包 后面 前面
+  旁边 近 教室 打 出去 咖啡 (HSK 2), and 张 把 节 男生 女生 (HSK 3). None is wrong to use. They
+  are a cost to the reader, and they leave less room for HSK 1 words.
+- **Proper nouns** (北京 美国 英国, 美国人 英文) are in an ungraded appendix of the syllabus, so
+  they carry no level (`"level": null`). Days of the week and compounds such as 中国人 take the
+  level of their parts.
+
+Unit 5 is added to HSK 1 for most of the remaining 151. The rest are spread through the HSK 2
+units, which have room: HSK 2 itself adds only 200 words.
+
+### What this means for the course's use
+
+HSK 1–3 is 1,000 words and comes quickly. For a reader who already knows that material, it is
+review and writing practice (§5). The bulk of the course, and of the work, is HSK 4–6.
+
+### Grammar territory
+
+| Level | Grammar territory |
+|---|---|
+| HSK 1 | 是, 吗/呢/question words, 的, 很 + adjective, 有/没有, 在, numbers, time and dates, measure words, 想/要/会/能, 不 vs 没, 了 |
+| HSK 2 | 过 for experience, 正在 and 着, 要…了, comparison with 比, degree complements with 得, 因为…所以, 虽然…但是, 就 vs 才, 已经, result complements (完 到 好), direction complements (来/去), 还是 vs 或者 |
+| HSK 3 | 把, 被, potential complements (听得懂 / 看不见), compound direction complements, 是…的, 越来越, 一…就, 除了…以外, 只要/如果…就, 连…都, reduplication, separable verbs, 对…来说 |
+| HSK 4 | 不但…而且, 无论…都, 即使…也, 既然, 尽管, 难道, 竟然/居然, 毕竟, first written register (之 于 而 以…为), first chengyu, argument |
+| HSK 5 | Written register in earnest: formal connectives (从而 进而 以便 鉴于), 所 + verb, 为…所 passives, four-character expressions, news and essay reading |
+| HSK 6 | Literary and classical traces (之乎者也 in set phrases), chengyu in running text, argument and commentary, long-form narrative |
+
+This is the course's own split. The official grammar list (`语法.csv` in the same source, 459
+points for HSK 1–6) is the check for each level's audit.
 
 ## 2. Foundation: what has to change
 
@@ -268,7 +320,7 @@ Each step is one commit and leaves the site working.
 
 **Content, one unit per commit**
 
-- [x] 7. Units 2–4 (finishes HSK 1), then **audit**
+- [x] 7. Units 2–4, then **audit** (planned as the end of HSK 1; under the 2025 list it is not, see step 8)
   *Done.* 18 texts (50–94 characters), all with audio passing the exact-text check. HSK 1 now
   has 24 texts, 1,211 words, 187 lemmas, 197 characters, and no budget warnings. 18 grammar
   pages, plus the audit's two new ones. **Compound numbers** (十八, 四十五, 二〇二六) are now derived
@@ -281,9 +333,19 @@ Each step is one commit and leaves the site working.
   page, a reading-the-page page, and sections added to 的 and 吗/呢. No text needed changing.
   Not yet checked in the browser beyond the content build. HSK levels on 咖啡, 咖啡店 and 苹果
   are set to HSK2 by hand; all levels still want a check against the official list.
-- [ ] 8. Units 5–9 (HSK 2), then **audit**
-- [ ] 9. Units 10–16 (HSK 3), then **audit**
-- [ ] 10. Units 17–24 (HSK 4), then a **final audit**
+- [x] 8. **Levels checked against the official list.** The curriculum was reshaped for the
+  2025 syllabus and HSK 5–6 (§1). Every word now carries its official level. 24 changed:
+  most HSK 1 guesses were in fact HSK 2 or 3, 苹果 went down to HSK 1, and 台 is HSK 4. The
+  compiler now rejects a lexicon level the course does not have. Our pinyin matched the
+  official pinyin on every listed word but one (学生 is xuéshēng, not xuésheng). `npm run
+  content:hsk` reports coverage per level, and lists what is missing at a level.
+- [ ] 9. Unit 5 (finishes HSK 1: most of the 151 missing words), per-level budgets, the
+  curriculum outline redrawn for 43 units, then the **HSK 1 audit** against the official grammar list
+- [ ] 10. HSK 2 (4 units), then **audit**
+- [ ] 11. HSK 3 (6 units), then **audit**
+- [ ] 12. HSK 4 (8 units), then **audit**
+- [ ] 13. HSK 5 (10 units), then **audit**
+- [ ] 14. HSK 6 (10 units), then a **final audit**
 
 Each audit is the sweep the Spanish course needed four times: structures *used* in the texts but
 *explained* nowhere. The vocabulary check cannot see these. In Spanish, four audits found 21 gaps,
@@ -311,6 +373,11 @@ complements and 了, which texts use long before they are formally taught.
 Its own plan once HSK 1 is written. Candidates: tone recognition (hear it, pick the tones),
 typing pinyin with tone numbers (`ni3 hao3`), measure-word choice, character → meaning recall
 from texts already read.
+
+**Writing practice** is the strongest candidate, since the early levels double as review. The
+syllabus has its own list of characters to *write*: 1,200 for HSK 2–6, 100–150 a level
+(`手写汉字.csv` in the same source). A drill could take each level's writing characters, show
+them in sentences from texts already read, and ask for them to be written or typed back.
 
 ## 6. Later: polish
 

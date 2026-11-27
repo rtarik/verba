@@ -129,6 +129,9 @@ export function compileAll(language: Language, dir = courseDir(language.id)): Co
   for (const u of curriculum.units) {
     if (!ctx.levels.has(u.level)) errors.push(`curriculum.json: unit ${u.unit} has level "${u.level}" — this course's levels are ${levelList}`)
   }
+  for (const [word, e] of Object.entries(curated)) {
+    if (e.level && !ctx.levels.has(e.level)) errors.push(`lexicon.json: "${word}" has level "${e.level}" — this course's levels are ${levelList}`)
+  }
 
   // ---- load sources -------------------------------------------------------
   const sources = new Map<string, SourceText>()
@@ -191,7 +194,7 @@ export function compileAll(language: Language, dir = courseDir(language.id)): Co
           lemma,
           gloss: own?.gloss ?? word.gloss,
           pos: own?.pos ?? word.pos ?? 'unknown',
-          level: own?.level ?? src.level,
+          ...(own?.level === null ? {} : { level: own?.level ?? src.level }),
           ...(own?.note ? { note: own.note } : {}),
           // Dictionary pinyin, printed: the vocabulary list shows the word, not this text's tone changes.
           ...(word.py ? { py: word.pyDict ?? word.py } : {}),

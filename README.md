@@ -61,6 +61,7 @@ changes (`engine/pinyin.ts`). A second budget limits the new characters per text
 npm run content:check    # validate — no app code loaded, safe to run anytime
 npm run test:conjugation # golden tables from the reference pages, plus answer marking
 npm run test:chinese     # pinyin engine cases, and every Chinese rule failing on broken copies
+npm run content:hsk      # Chinese coverage of the official HSK 2025 word list (-- HSK1 lists what is missing)
 npm run content:build    # compile content/ -> content/build/
 npm run content:audio    # generate narration + word timings for anything missing
 npm run content:all      # build, generate audio, rebuild to attach timings

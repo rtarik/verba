@@ -63,7 +63,7 @@
     "gloss": "Beijing",
     "pos": "noun",
     "py": "Běi jīng",
-    "level": "HSK1",
+    "level": null,
     "note": "北 (north) + 京 (capital)."
   },
   "很": {
@@ -109,7 +109,7 @@
     "gloss": "but",
     "pos": "conjunction",
     "py": "dàn shì",
-    "level": "HSK1"
+    "level": "HSK2"
   },
   "漂亮": {
     "lemma": "漂亮",
@@ -167,14 +167,14 @@
     "gloss": "black",
     "pos": "adjective",
     "py": "hēi",
-    "level": "HSK1"
+    "level": "HSK2"
   },
   "白": {
     "lemma": "白",
     "gloss": "white",
     "pos": "adjective",
     "py": "bái",
-    "level": "HSK1"
+    "level": "HSK2"
   },
   "你": {
     "lemma": "你",
@@ -263,7 +263,7 @@
     "gloss": "American (person)",
     "pos": "noun",
     "py": "Měi guó rén",
-    "level": "HSK1",
+    "level": null,
     "note": "美国 (America, literally \"beautiful country\") + 人."
   },
   "也": {
@@ -279,7 +279,7 @@
     "gloss": "tall",
     "pos": "adjective",
     "py": "gāo",
-    "level": "HSK1"
+    "level": "HSK2"
   },
   "好": {
     "lemma": "好",
@@ -346,7 +346,7 @@
     "lemma": "学生",
     "gloss": "student",
     "pos": "noun",
-    "py": "xué sheng",
+    "py": "xué shēng",
     "level": "HSK1"
   },
   "我们": {
@@ -383,7 +383,8 @@
     "gloss": "person from Beijing",
     "pos": "noun",
     "py": "Běi jīng rén",
-    "note": "City + 人 works like country + 人: 北京人, a Beijinger."
+    "note": "City + 人 works like country + 人: 北京人, a Beijinger.",
+    "level": null
   },
   "他": {
     "lemma": "他",
@@ -404,7 +405,7 @@
     "gloss": "British (person)",
     "pos": "noun",
     "py": "Yīng guó rén",
-    "level": "HSK1",
+    "level": null,
     "note": "英国 (Britain) + 人."
   },
   "认识": {
@@ -730,7 +731,7 @@
     "gloss": "birthday",
     "pos": "noun",
     "py": "shēng rì",
-    "level": "HSK1"
+    "level": "HSK2"
   },
   "今年": {
     "lemma": "今年",
@@ -744,7 +745,7 @@
     "gloss": "happy",
     "pos": "adjective",
     "py": "kuài lè",
-    "level": "HSK1"
+    "level": "HSK2"
   },
   "说": {
     "lemma": "说",
@@ -782,21 +783,21 @@
     "gloss": "class (group of students)",
     "pos": "noun",
     "py": "bān",
-    "level": "HSK1"
+    "level": "HSK2"
   },
   "男生": {
     "lemma": "男生",
     "gloss": "boy (student)",
     "pos": "noun",
     "py": "nán shēng",
-    "level": "HSK1"
+    "level": "HSK3"
   },
   "女生": {
     "lemma": "女生",
     "gloss": "girl (student)",
     "pos": "noun",
     "py": "nǚ shēng",
-    "level": "HSK1"
+    "level": "HSK3"
   },
   "你们": {
     "lemma": "你们",
@@ -874,7 +875,7 @@
     "gloss": "bed",
     "pos": "noun",
     "py": "chuáng",
-    "level": "HSK1"
+    "level": "HSK2"
   },
   "上": {
     "lemma": "上",
@@ -904,14 +905,14 @@
     "gloss": "ah! oh!",
     "pos": "interjection",
     "py": "a",
-    "level": "HSK1"
+    "level": "HSK2"
   },
   "书包": {
     "lemma": "书包",
     "gloss": "school bag",
     "pos": "noun",
     "py": "shū bāo",
-    "level": "HSK1",
+    "level": "HSK2",
     "note": "书 (book) + 包 (bag)."
   },
   "里": {
@@ -934,7 +935,7 @@
     "gloss": "(measure word for flat things: beds, tables, paper)",
     "pos": "measure word",
     "py": "zhāng",
-    "level": "HSK1"
+    "level": "HSK3"
   },
   "本": {
     "lemma": "本",
@@ -1001,7 +1002,7 @@
     "gloss": "English (the language)",
     "pos": "noun",
     "py": "Yīng wén",
-    "level": "HSK1"
+    "level": null
   },
   "还": {
     "lemma": "还",
@@ -1038,7 +1039,7 @@
     "gloss": "behind; the back",
     "pos": "localizer",
     "py": "hòu miàn",
-    "level": "HSK1",
+    "level": "HSK2",
     "note": "学校后面, behind the school."
   },
   "近": {
@@ -1046,14 +1047,14 @@
     "gloss": "near, close",
     "pos": "adjective",
     "py": "jìn",
-    "level": "HSK1"
+    "level": "HSK2"
   },
   "前面": {
     "lemma": "前面",
     "gloss": "in front; the front",
     "pos": "localizer",
     "py": "qián miàn",
-    "level": "HSK1"
+    "level": "HSK2"
   },
   "商店": {
     "lemma": "商店",
@@ -1067,7 +1068,7 @@
     "gloss": "next to, beside",
     "pos": "localizer",
     "py": "páng biān",
-    "level": "HSK1",
+    "level": "HSK2",
     "note": "商店旁边, next to the shop."
   },
   "口": {
@@ -1090,7 +1091,7 @@
     "gloss": "America, the USA",
     "pos": "noun",
     "py": "Měi guó",
-    "level": "HSK1"
+    "level": null
   },
   "医生": {
     "lemma": "医生",
@@ -1125,21 +1126,21 @@
     "gloss": "classroom",
     "pos": "noun",
     "py": "jiào shì",
-    "level": "HSK1"
+    "level": "HSK2"
   },
   "把": {
     "lemma": "把",
     "gloss": "(measure word for chairs and things with a handle)",
     "pos": "measure word",
     "py": "bǎ",
-    "level": "HSK1"
+    "level": "HSK3"
   },
   "台": {
     "lemma": "台",
     "gloss": "(measure word for machines)",
     "pos": "measure word",
     "py": "tái",
-    "level": "HSK1"
+    "level": "HSK4"
   },
   "电脑": {
     "lemma": "电脑",
@@ -1214,7 +1215,7 @@
     "gloss": "apple",
     "pos": "noun",
     "py": "píng guǒ",
-    "level": "HSK2"
+    "level": "HSK1"
   },
   "问": {
     "lemma": "问",
@@ -1385,7 +1386,7 @@
     "gloss": "to make (a phone call); to hit, to play",
     "pos": "verb",
     "py": "dǎ",
-    "level": "HSK1"
+    "level": "HSK2"
   },
   "电话": {
     "lemma": "电话",
@@ -1413,7 +1414,7 @@
     "gloss": "(measure word for lessons)",
     "pos": "measure word",
     "py": "jié",
-    "level": "HSK1"
+    "level": "HSK3"
   },
   "课": {
     "lemma": "课",
@@ -1427,6 +1428,6 @@
     "gloss": "to go out",
     "pos": "verb",
     "py": "chū qù",
-    "level": "HSK1"
+    "level": "HSK2"
   }
 }

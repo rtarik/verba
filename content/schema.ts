@@ -205,7 +205,12 @@ export const zLexiconEntry = z.object({
   lemma: z.string().min(1),
   gloss: z.string().min(1),
   pos: z.string().min(1),
-  level: zLevel.optional(),
+  /**
+   * The word's level. Left out, it takes the level of the text that first
+   * uses it. null: deliberately outside the level system, as for the proper
+   * nouns the HSK lists do not grade (北京, 美国人).
+   */
+  level: zLevel.nullable().optional(),
   note: z.string().optional(),
   /**
    * Pinyin courses: dictionary pinyin, one syllable per character separated by
