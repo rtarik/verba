@@ -595,5 +595,6 @@ function attachPinyin(
     const shown = joinSyllables(sylls.map((s) => printed.get(s) ?? s.py))
     token.py = shown
     if (shown !== dict) token.pyDict = dict
+    token.syl = sylls.map((s) => ({ c: s.chars, py: s.py }))
   }
 }

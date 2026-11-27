@@ -7,20 +7,24 @@ import { useAudioSync } from '@/lib/useAudioSync'
 import { coverage, useVocab, useVocabStore } from '@/lib/vocab'
 import { useProgress, useProgressStore } from '@/lib/progress'
 import { TextBody } from '@/components/TextBody'
+import { PINYIN_MODES, usePinyinMode } from '@/lib/pinyin'
 import { Player } from '@/components/Player'
 
-const SIZES = [17, 19, 21, 24]
+/** Characters need more size than Latin letters to stay legible. */
+const SIZES = { latin: [17, 19, 21, 24], han: [20, 22, 25, 28] }
 
 export default function Reader() {
   const { id = '' } = useParams()
-  const { loadText, neighbours, grammarById } = useCourse()
   const to = useCoursePath()
   const vocab = useVocabStore()
   const progress = useProgressStore()
   const [text, setText] = useState<Text | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [showTranslation, setShowTranslation] = useState(false)
-  const [fontSize, setFontSize] = useState(19)
+  const { lang, meta, loadText, neighbours, grammarById } = useCourse()
+  const sizes = meta.features.pinyin ? SIZES.han : SIZES.latin
+  const [fontSize, setFontSize] = useState(sizes[1])
+  const [pinyin, setPinyin] = usePinyinMode(lang)
 
   const vocabState = useVocab()
   const readState = useProgress()
@@ -68,7 +72,7 @@ export default function Reader() {
       <Link to={to('/')} className="text-xs" style={{ color: 'var(--ink-soft)' }}>← Library</Link>
 
       <header className="mt-3">
-        <h1 className="text-2xl font-semibold" style={{ fontFamily: 'var(--font-reading)' }}>{text.title}</h1>
+        <h1 lang={meta.locale} className="text-2xl font-semibold" style={{ fontFamily: 'var(--font-reading)' }}>{text.title}</h1>
         <p className="mt-1 text-sm" style={{ color: 'var(--ink-soft)' }}>{text.titleEn}</p>
         <p className="mt-3 max-w-xl text-sm leading-relaxed" style={{ color: 'var(--ink-soft)' }}>{text.blurbEn}</p>
       </header>
@@ -89,8 +93,26 @@ export default function Reader() {
             </Link>
           ) : null
         })}
+        {meta.features.pinyin && (
+          <span className="flex items-center gap-1" role="group" aria-label="Pinyin">
+            <span className="mr-0.5" style={{ color: 'var(--ink-soft)' }}>Pinyin</span>
+            {PINYIN_MODES.map(([m, label]) => (
+              <button
+                key={m}
+                onClick={() => setPinyin(m)}
+                aria-pressed={pinyin === m}
+                className="rounded px-2 py-1"
+                style={pinyin === m
+                  ? { background: 'var(--accent)', color: 'var(--paper)' }
+                  : { background: 'var(--accent-soft)', color: 'var(--ink-soft)' }}
+              >
+                {label}
+              </button>
+            ))}
+          </span>
+        )}
         <span className="ml-auto flex items-center gap-1">
-          {SIZES.map((s) => (
+          {sizes.map((s) => (
             <button
               key={s}
               onClick={() => setFontSize(s)}
@@ -111,6 +133,7 @@ export default function Reader() {
           current={audio.current}
           playing={audio.playing}
           fontSize={fontSize}
+          pinyin={pinyin}
         />
       </div>
 

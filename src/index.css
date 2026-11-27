@@ -8,7 +8,12 @@
 @theme {
   --font-reading: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --font-ui: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  /* System CJK fonts only: a Chinese webfont is several megabytes. */
+  --font-cjk: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
 }
+
+/* A course written in characters reads in a CJK face everywhere the reading font is used. */
+[data-script="han"] { --font-reading: var(--font-cjk); }
 
 :root {
   --paper: #fbf8f3;
@@ -101,6 +106,30 @@ body {
 
 /* The whole phrase lights up when you hover any word inside it. */
 .w-inphrase { background: var(--accent-soft); }
+
+/*
+  Chinese runs words together, so a hair of space between words keeps each
+  word's tint (and its pinyin) visibly its own.
+*/
+[data-script="han"] .w { margin: 0 0.04em; padding: 0 0.06em; }
+
+/* Pinyin above the characters. A sans face, since serif tone marks are cramped. */
+.w rt {
+  font-family: var(--font-ui);
+  font-size: 0.54em;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--ink-soft);
+  ruby-position: over;
+}
+/*
+  A learned word keeps its pinyin's room but hides the text. Removing the <rt>
+  outright would narrow the word and reflow the line under the cursor at the
+  moment it is learned.
+*/
+.w.py-hidden rt { visibility: hidden; }
+/* Under wider pinyin, keep a word's characters together rather than spread apart. */
+.w ruby { ruby-align: center; }
 
 .prose-grammar h2 { font-size: 1.15rem; font-weight: 600; margin: 1.75rem 0 .6rem; }
 .prose-grammar h3 { font-size: 1rem; font-weight: 600; margin: 1.25rem 0 .4rem; }

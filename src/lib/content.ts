@@ -10,7 +10,7 @@
  * shows. Components reach the current course through useCourse() in
  * course.tsx rather than calling this directly.
  */
-import type { Text, Unit, LexiconEntry, Language } from '@content/schema'
+import type { Text, Unit, LexiconEntry, Language, HanziEntry } from '@content/schema'
 import languagesJson from '@content/build/languages.json'
 
 export type { Text, Unit, Language } from '@content/schema'
@@ -25,6 +25,8 @@ export interface LibraryEntry {
   blurbEn: string
   grammarRefs: string[]
   wordCount: number
+  /** Pinyin courses only: length in characters. */
+  charCount?: number
   hasAudio: boolean
   /** Distinct trackable lemmas, used for the known-coverage figure. */
   lemmas: string[]
@@ -59,6 +61,7 @@ type IndexJson = { units: Unit[]; texts: LibraryEntry[] }
 
 const indexModules = import.meta.glob<IndexJson>('/content/build/*/index.json', { eager: true, import: 'default' })
 const lexiconModules = import.meta.glob<CatalogLexicon>('/content/build/*/lexicon.json', { eager: true, import: 'default' })
+const hanziModules = import.meta.glob<Record<string, HanziEntry>>('/content/build/*/hanzi.json', { eager: true, import: 'default' })
 const textModules = import.meta.glob<{ default: Text }>('/content/build/*/texts/*.json')
 const grammarModules = import.meta.glob<string>('/content/*/grammar/**/*.md', { query: '?raw', import: 'default', eager: true })
 
@@ -92,6 +95,8 @@ export interface Course {
   units: Unit[]
   library: LibraryEntry[]
   lexicon: CatalogLexicon
+  /** Pinyin courses: readings and meanings of every character the texts use. Empty otherwise. */
+  hanzi: Record<string, HanziEntry>
   /** Reading order across the whole curriculum. */
   readingOrder: LibraryEntry[]
   neighbours: (id: string) => { prev: LibraryEntry | null; next: LibraryEntry | null }
@@ -146,6 +151,7 @@ function buildCourse(meta: Language): Course {
     units,
     library,
     lexicon,
+    hanzi: hanziModules[`/content/build/${lang}/hanzi.json`] ?? {},
     readingOrder,
     neighbours: (id) => {
       const i = readingOrder.findIndex((t) => t.id === id)

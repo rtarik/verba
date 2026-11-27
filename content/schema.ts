@@ -25,6 +25,8 @@ export const zLanguage = z.object({
   id: z.string().regex(/^[a-z]{2,3}$/),
   name: z.string().min(1),
   nativeName: z.string().min(1),
+  /** BCP 47 tag for text in this language, so browsers pick the right glyphs: "zh-Hans", not "zh". */
+  locale: z.string().min(2),
   status: z.enum(['live', 'draft', 'planned']),
   /** In course order, with the name shown beside each in the library filter. */
   levels: z.array(z.object({ id: z.string().min(1), name: z.string().min(1) })).min(1),
@@ -93,6 +95,12 @@ export const zWordToken = z.object({
   py: z.string().optional(),
   /** Dictionary pinyin, present only when a tone change made `py` differ from it. */
   pyDict: z.string().optional(),
+  /**
+   * The word split into syllables, each with the character(s) it covers and its
+   * dictionary pinyin: 中国人 -> 中 zhōng, 国 guó, 人 rén; 一点儿 -> 一 yī, 点儿 diǎnr.
+   * The hover card's character breakdown reads this.
+   */
+  syl: z.array(z.object({ c: z.string().min(1), py: z.string().min(1) })).optional(),
   /**
    * Verbs only, added by the build from the conjugation engine: every
    * reading of the form (hable → present subjunctive, yo or él). A form of

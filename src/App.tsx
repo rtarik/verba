@@ -54,6 +54,12 @@ function Shell() {
   const to = useCoursePath()
   const conjugation = course.meta.features.conjugation
 
+  // The static <title> in index.html names Spanish, for links shared before a
+  // second course existed. Each course retitles the page once it opens.
+  useEffect(() => {
+    document.title = `Verba — Learn ${course.meta.name} by Reading`
+  }, [course.meta.name])
+
   const tabs = [
     { to: to('/'), label: 'Read', end: true },
     { to: to('/grammar'), label: 'Grammar', end: false },
@@ -62,7 +68,7 @@ function Shell() {
   ]
 
   return (
-    <div className="min-h-full">
+    <div className="min-h-full" data-script={course.meta.features.pinyin ? 'han' : undefined}>
       <header className="sticky top-0 z-40 backdrop-blur" style={{ background: 'color-mix(in srgb, var(--paper) 88%, transparent)', borderBottom: '1px solid var(--edge)' }}>
         {/* Phone spacing is tight on purpose: at 375px the wordmark, four tabs,
             the course switch and the theme toggle fit with only a few px spare. */}

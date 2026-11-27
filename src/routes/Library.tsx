@@ -254,7 +254,8 @@ export default function Library() {
                                   {t.title}
                                 </span>
                                 <span className="shrink-0 text-xs" style={{ color: 'var(--ink-soft)' }}>
-                                  {t.wordCount} words{t.hasAudio ? ' · audio' : ''}
+                                  {t.charCount !== undefined ? `${t.charCount} characters` : `${t.wordCount} words`}
+                                  {t.hasAudio ? ' · audio' : ''}
                                 </span>
                               </div>
                               <div className="mt-0.5 text-sm" style={{ color: 'var(--ink-soft)' }}>{t.titleEn}</div>

@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Phrase, Text, WordToken } from '@content/schema'
 import { useVocab, useVocabStore } from '@/lib/vocab'
+import { useCourse } from '@/lib/course'
+import type { PinyinMode } from '@/lib/pinyin'
 import { HoverCard, type HoverTarget } from './HoverCard'
 
 /** How long the cursor must rest on a word before it counts as looked up. */
@@ -18,12 +20,17 @@ export function TextBody({
   current,
   playing,
   fontSize,
+  pinyin = 'never',
 }: {
   text: Text
   current: number
   playing: boolean
   fontSize: number
+  /** Pinyin courses only. */
+  pinyin?: PinyinMode
 }) {
+  const { meta } = useCourse()
+  const showPinyin = meta.features.pinyin && pinyin !== 'never'
   const state = useVocab()
   const vocab = useVocabStore()
   const phrases = useMemo(() => phraseIndex(text.phrases), [text])
@@ -80,7 +87,10 @@ export function TextBody({
     <>
       <div
         ref={container}
-        style={{ fontFamily: 'var(--font-reading)', fontSize, lineHeight: 1.95 }}
+        lang={meta.locale}
+        // Pinyin sits in the gap between lines, so the lines open up to hold it
+        // and a word gaining or losing its pinyin never shifts the line height.
+        style={{ fontFamily: 'var(--font-reading)', fontSize, lineHeight: showPinyin ? 2.6 : meta.features.pinyin ? 2.1 : 1.95 }}
         onMouseLeave={leave}
       >
         {text.tokens.map((t, k) => {
@@ -92,6 +102,8 @@ export function TextBody({
           // while keeping them hoverable for the gloss.
           const status = t.pos === 'name' ? 'known' : state[t.lemma]?.status ?? 'unknown'
           const inPhrase = hoveredPhrase && t.i >= hoveredPhrase.from && t.i <= hoveredPhrase.to
+          // Names are never "learned", so in 'unknown' mode their pinyin stays.
+          const hidePinyin = pinyin === 'unknown' && status === 'known' && t.pos !== 'name'
 
           return (
             <span
@@ -102,12 +114,13 @@ export function TextBody({
                 `w-${status}`,
                 inPhrase ? 'w-inphrase' : '',
                 playing && t.i === current ? 'w-playing' : '',
+                showPinyin && hidePinyin ? 'py-hidden' : '',
               ].join(' ')}
               onMouseEnter={(e) => enter(t, e.currentTarget)}
               onMouseLeave={leave}
               onClick={() => t.pos !== 'name' && vocab.toggle(t.lemma)}
             >
-              {t.s}
+              {showPinyin && t.py ? <ruby>{t.s}<rt>{t.py}</rt></ruby> : t.s}
             </span>
           )
         })}

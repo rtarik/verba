@@ -3,6 +3,7 @@ import type { Phrase, WordToken } from '@content/schema'
 import { TENSES, isCommand, type Person, type TenseId } from '@engine/conjugate'
 import { personLabel } from '@engine/check'
 import { useStatus } from '@/lib/vocab'
+import { useCourse } from '@/lib/course'
 import { conj } from '@/lib/practice'
 
 export interface HoverTarget { word: WordToken; phrase: Phrase | null; rect: DOMRect }
@@ -17,7 +18,9 @@ export interface HoverTarget { word: WordToken; phrase: Phrase | null; rect: DOM
  */
 export function HoverCard({ target }: { target: HoverTarget }) {
   const { word, phrase, rect } = target
+  const { meta, lexicon } = useCourse()
   const status = useStatus(word.lemma)
+  const level = meta.features.pinyin && word.pos !== 'name' ? lexicon[word.lemma]?.level : undefined
   const card = useRef<HTMLDivElement>(null)
   const [pos, setPos] = useState<{ left: number; top: number } | null>(null)
 
@@ -57,17 +60,23 @@ export function HoverCard({ target }: { target: HoverTarget }) {
       {phrase && (
         <div className="mb-3 pb-3" style={{ borderBottom: '1px solid var(--edge)' }}>
           <div className="mb-1 text-[11px] uppercase tracking-wide" style={{ color: 'var(--accent)' }}>Phrase</div>
-          <div className="font-medium" style={{ fontFamily: 'var(--font-reading)' }}>{phrase.s}</div>
+          <div lang={meta.locale} className="font-medium" style={{ fontFamily: 'var(--font-reading)' }}>{phrase.s}</div>
           <div style={{ color: 'var(--ink-soft)' }}>{phrase.gloss}</div>
           {phrase.note && <p className="mt-1.5 text-[13px] leading-relaxed" style={{ color: 'var(--ink-soft)' }}>{phrase.note}</p>}
         </div>
       )}
 
       <div className="flex items-baseline justify-between gap-2">
-        <span className="text-lg font-medium" style={{ fontFamily: 'var(--font-reading)' }}>{word.s}</span>
-        {word.pos && <span className="text-[11px]" style={{ color: 'var(--ink-soft)' }}>{word.pos}</span>}
+        <span lang={meta.locale} className={meta.features.pinyin ? 'text-2xl font-medium' : 'text-lg font-medium'} style={{ fontFamily: 'var(--font-reading)' }}>{word.s}</span>
+        <span className="text-[11px]" style={{ color: 'var(--ink-soft)' }}>
+          {[word.pos, level?.replace(/^HSK/, 'HSK ')].filter(Boolean).join(' · ')}
+        </span>
       </div>
+      {word.py && <div className="text-[15px]" style={{ color: 'var(--accent)' }}>{word.py}</div>}
       <div className="mt-0.5" style={{ color: 'var(--ink-soft)' }}>{word.gloss}</div>
+      {word.pyDict && <ToneChange word={word} />}
+
+      {word.syl && word.s.length > 1 && <Characters word={word} />}
 
       {word.lemma.toLowerCase() !== word.s.toLowerCase() && (
         <div className="mt-1 text-[12px]" style={{ color: 'var(--ink-soft)' }}>
@@ -143,6 +152,38 @@ function VerbForm({ word }: { word: WordToken }) {
           {participle && <span> + {participle}</span>}
         </div>
       )}
+    </div>
+  )
+}
+
+/** Why the pinyin above the word differs from the dictionary: 一 and 不 change tone. */
+function ToneChange({ word }: { word: WordToken }) {
+  const changed = word.syl?.find((s) => s.c === '一' || s.c === '不')?.c ?? '一'
+  return (
+    <p className="mt-1.5 text-[12px] leading-relaxed" style={{ color: 'var(--ink-soft)' }}>
+      Said <span style={{ color: 'var(--ink)' }}>{word.py}</span> here; dictionary{' '}
+      <span style={{ color: 'var(--ink)' }}>{word.pyDict}</span>. {changed} changes tone with the word after it.
+    </p>
+  )
+}
+
+/** A word taken apart: each character with its reading in this word and its meaning. */
+function Characters({ word }: { word: WordToken }) {
+  const { meta, hanzi } = useCourse()
+  return (
+    <div className="mt-2.5 pt-2.5" style={{ borderTop: '1px solid var(--edge)' }}>
+      <div className="mb-1 text-[11px] uppercase tracking-wide" style={{ color: 'var(--accent)' }}>Characters</div>
+      {word.syl!.map((s, k) => {
+        // An 儿 suffix rides on the syllable before it: 点儿 is glossed as 点.
+        const base = [...s.c][0]
+        return (
+          <div key={k} className="flex items-baseline gap-2 text-[13px] leading-snug">
+            <span lang={meta.locale} className="w-7 shrink-0 text-base" style={{ fontFamily: 'var(--font-reading)' }}>{s.c}</span>
+            <span className="w-14 shrink-0" style={{ color: 'var(--accent)' }}>{s.py.toLowerCase()}</span>
+            <span style={{ color: 'var(--ink-soft)' }}>{hanzi[base]?.gloss ?? ''}{s.c.length > 1 ? ' (+ 儿)' : ''}</span>
+          </div>
+        )
+      })}
     </div>
   )
 }

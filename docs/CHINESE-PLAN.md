@@ -229,9 +229,19 @@ Each step is one commit and leaves the site working.
   On the dev server, playing the text and sampling the highlight 14 times showed the word whose
   time span contained the audio clock every time. The page itself is still the Spanish reader
   (Latin reading font, no pinyin), which is step 5.
-- [ ] **5. Chinese reader.** Font, pinyin above characters with the three modes, hover card with
+- [x] **5. Chinese reader.** Font, pinyin above characters with the three modes, hover card with
   character breakdown, library, grammar and stats per course, Practice hidden for Chinese. Exit:
   the sample text reads end to end on desktop and phone, in light and dark.
+  *Done:* system CJK fonts only (no webfont). Pinyin is ruby above each word, in the UI sans at
+  0.54em; the mode (new words / all / off) is kept per course under `verba.zh.pinyin.v1`. A
+  learned word hides its pinyin but keeps its width, so learning a word never reflows the line;
+  names always show theirs. The hover card shows pinyin, HSK level, the 一/不 tone change when
+  one applies, and each character with its meaning. Stats shows characters known, words known
+  per HSK level, and a vocabulary list searchable by toneless pinyin. Backups now carry their
+  course, and one course's backup is refused by another. Checked at 375px (no sideways scroll)
+  and on desktop, light and dark; the Spanish reader is unchanged. The grammar page is empty
+  until step 6. The static `index.html` meta still names Spanish; the page title is set per
+  course at runtime.
 
 **Vertical slice**
 

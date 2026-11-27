@@ -53,6 +53,10 @@ for (const { lang, texts, lexicon, curriculum, verbs, hanzi } of corpora) {
           title: t.title, titleEn: t.titleEn, blurbEn: t.blurbEn,
           grammarRefs: t.grammarRefs,
           wordCount: t.tokens.filter((x) => x.k === 'w').length,
+          // Pinyin courses count length in characters, as Chinese readers do.
+          ...(lang.features.pinyin
+            ? { charCount: t.tokens.reduce((n, x) => n + (x.k === 'w' ? [...x.s].length : 0), 0) }
+            : {}),
           hasAudio: Boolean(t.audio),
           lemmas: [...new Set(t.tokens.flatMap((x) => (x.k === 'w' && x.pos !== 'name' ? [x.lemma] : [])))],
         })),

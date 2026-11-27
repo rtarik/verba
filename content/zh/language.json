@@ -2,6 +2,7 @@
   "id": "zh",
   "name": "Chinese",
   "nativeName": "中文",
+  "locale": "zh-Hans",
   "status": "draft",
   "levels": [
     {

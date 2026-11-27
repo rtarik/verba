@@ -29,6 +29,38 @@ export default function Stats() {
   const masteryState = useMastery()
   const corpusLemmas = useMemo(() => Object.keys(lexicon), [lexicon])
   const counts = tally(state, corpusLemmas)
+  const pinyin = meta.features.pinyin
+
+  /**
+   * Pinyin courses: characters you can read, counted from words you know. A
+   * character is known once any known word contains it, and the total is every
+   * character in the course's words. Names are left out, as they are from the
+   * word count.
+   */
+  const chars = useMemo(() => {
+    if (!pinyin) return null
+    const all = new Set<string>()
+    const known = new Set<string>()
+    for (const [lemma, entry] of Object.entries(lexicon)) {
+      if (entry.pos === 'name') continue
+      for (const c of lemma) {
+        all.add(c)
+        if (state[lemma]?.status === 'known') known.add(c)
+      }
+    }
+    return { known: known.size, total: all.size }
+  }, [pinyin, lexicon, state])
+
+  /** Pinyin courses: known words per HSK level, in course order. */
+  const byLevel = useMemo(() => {
+    if (!pinyin) return []
+    return meta.levels
+      .map((l) => {
+        const lemmas = Object.entries(lexicon).filter(([, e]) => e.level === l.id && e.pos !== 'name').map(([k]) => k)
+        return { id: l.id, known: lemmas.filter((k) => state[k]?.status === 'known').length, total: lemmas.length }
+      })
+      .filter((l) => l.total > 0)
+  }, [pinyin, meta, lexicon, state])
   const fileInput = useRef<HTMLInputElement>(null)
   const [filter, setFilter] = useState<Status | 'all'>('unknown')
   const [query, setQuery] = useState('')
@@ -43,7 +75,9 @@ export default function Stats() {
         const status: Status = rec?.status ?? 'unknown'
         if (filter !== 'all' && status !== filter) return false
         if (!q) return true
-        return lemma.toLowerCase().includes(q) || entry.gloss.toLowerCase().includes(q)
+        return lemma.toLowerCase().includes(q) || entry.gloss.toLowerCase().includes(q) ||
+          // Pinyin search ignores tone marks: "zhongguo" finds 中国人.
+          Boolean(entry.py && entry.py.normalize('NFD').replace(/\p{M}/gu, '').replace(/[\s']/g, '').toLowerCase().includes(q.replace(/\s/g, '')))
       })
       .sort((a, b) => (b.rec?.seenCount ?? 0) - (a.rec?.seenCount ?? 0) || a.lemma.localeCompare(b.lemma))
   }, [lexicon, state, filter, query])
@@ -92,7 +126,9 @@ export default function Stats() {
       <div className="mt-6 grid grid-cols-3 gap-3">
         {[
           { label: 'Words known', value: counts.known },
-          { label: 'Unknown', value: counts.unknown },
+          chars
+            ? { label: 'Characters known', value: `${chars.known}/${chars.total}` }
+            : { label: 'Unknown', value: counts.unknown },
           { label: 'Texts read', value: `${Object.keys(readState).length}/${readingOrder.length}` },
         ].map((s) => (
           <div key={s.label} className="rounded-lg px-4 py-3" style={{ background: 'var(--surface)', border: '1px solid var(--edge)' }}>
@@ -113,6 +149,22 @@ export default function Stats() {
           {counts.seen > 0 && ` · ${counts.seen} met so far in texts you have opened`}
         </p>
       </div>
+
+      {byLevel.length > 0 && (
+        <ul className="mt-4 space-y-1.5">
+          {byLevel.map((l) => (
+            <li key={l.id} className="flex items-center gap-3 text-sm">
+              <span className="w-14 shrink-0" style={{ color: 'var(--ink-soft)' }}>{l.id.replace(/^HSK/, 'HSK ')}</span>
+              <div className="h-1.5 flex-1 overflow-hidden rounded" style={{ background: 'var(--edge)' }}>
+                <div className="h-full rounded" style={{ width: `${(l.known / l.total) * 100}%`, background: 'var(--accent)' }} />
+              </div>
+              <span className="w-20 shrink-0 text-right text-[11px] tabular-nums" style={{ color: 'var(--ink-soft)' }}>
+                {l.known} / {l.total} words
+              </span>
+            </li>
+          ))}
+        </ul>
+      )}
 
       <h2 className="mt-10 text-lg font-semibold" style={{ fontFamily: 'var(--font-reading)' }}>Readiness by text</h2>
       <p className="mt-1 text-sm" style={{ color: 'var(--ink-soft)' }}>
@@ -170,7 +222,10 @@ export default function Stats() {
               style={{ background: 'var(--surface)', borderTop: i ? '1px solid var(--edge)' : undefined }}
             >
               <span className="h-2 w-2 shrink-0 rounded-full" style={{ background: COLORS[rec?.status ?? 'unknown'] }} />
-              <span className="w-32 shrink-0 text-sm" style={{ fontFamily: 'var(--font-reading)' }}>{lemma}</span>
+              <span lang={meta.locale} className={`${pinyin ? 'w-44' : 'w-32'} shrink-0 text-sm`} style={{ fontFamily: 'var(--font-reading)' }}>
+                {lemma}
+                {entry.py && <span className="ml-2 text-xs" style={{ fontFamily: 'var(--font-ui)', color: 'var(--accent)' }}>{entry.py}</span>}
+              </span>
               <span className="flex-1 text-sm" style={{ color: 'var(--ink-soft)' }}>{entry.gloss}</span>
               <span className="shrink-0 text-[11px]" style={{ color: 'var(--ink-soft)' }}>{entry.pos}</span>
             </div>

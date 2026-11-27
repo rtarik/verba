@@ -2,6 +2,7 @@
   "id": "es",
   "name": "Spanish",
   "nativeName": "Español",
+  "locale": "es",
   "status": "live",
   "levels": [
     {
