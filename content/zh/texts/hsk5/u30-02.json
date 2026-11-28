@@ -1,0 +1,70 @@
+{
+  "id": "hsk5-u30-02-fen-xi-shu-ju",
+  "level": "HSK5",
+  "unit": 30,
+  "order": 2,
+  "title": "分析数据",
+  "titleEn": "Crunching the numbers",
+  "blurbEn": "Xiao Liu and I disagree about the survey data, until we put our ideas together. 从而, 因而, 总之.",
+  "grammarRefs": [
+    "kejian-conger"
+  ],
+  "body": "问卷 的 第二 部分 ， 问 的 是 交通 事故 。 小 刘 负责 帮 我 分析 数据 。 这 次 调研 的 对象 ， 大多 是 在 城市 里 开车 的 人 ， 总数 有 三千 多 。 其中 ， 将近 一千 人 说 ， 自己 在 过去 五 年 里 出 过 事故 。\n\n我们 先 看 了 事故 的 原因 。 数据 显示 ， 最 主要 的 因素 有 三 个 ： 开车 的 时候 看 手机 、 开 得 太 快 和 醉 酒 开车 。 其中 ， 看 手机 的 比例 最 高 ， 这 是 很 明显 的 。 很 多 人 都 知道 开车 的 时候 不 能 看 手机 ， 可是 还是 不 遵守 。 显然 ， 光 知道 规定 是 不 够 的 。\n\n然后 ， 我们 对比 了 不 一样 年龄 的 人 。 年轻 人 和 老人 之间 的 差别 很 大 。 二十 多 岁 的 人 ， 出 事故 的 比例 相对 高 一些 ， 因为 他们 开车 的 经验 比较 少 。 我们 还 发现 ， 事故 在 一 天 里 的 分布 也 很 有意思 ： 晚上 七 点 到 十 点 最 多 。 这 跟 人 下班 以后 很 累 是 相关 的 。\n\n在 写 结论 的 时候 ， 我 和 小 刘 有 了 矛盾 。 小 刘 觉得 ， 应该 多 写 技术 ， 比如 让 车 自己 发现 危险 ， 从而 减少 事故 。 我 觉得 应该 多 写 人 的 问题 ， 因为 技术 再 好 ， 人 不 注意 也 没有 用 。 我们 说 了 很 久 ， 意见 一直 不 统一 。 小 刘 有点儿 生气 ， 显得 很 累 。\n\n最后 ， 张 主任 来 了 。 她 听 了 我们 两 个 人 的 想法 ， 说 ： “ 你们 说 的 都 有 道理 。 为什么 不 把 两 个 想法 结合 起来 呢 ？ ” 我们 想 了 想 ， 觉得 这 是 最佳 的 办法 。 在 报告 里 ， 我们 先 写 人 的 因素 ， 再 写 技术 能 怎么 帮助 人 。 这样 ， 我们 的 意见 终于 一致 了 。\n\n报告 一共 写 了 整整 一 个 星期 ， 总共 有 四十 页 。 我们 在 最后 写 道 ： “ 总之 ， 城市 和 农村 之间 、 年轻 人 和 老人 之间 都 有 差距 ， 因而 不 能 用 一样 的 方法 。 我们 的 建议 范围 很 大 ， 有 技术 上 的 ， 也 有 教育 上 的 。 ” 写 完 的 那 天 晚上 ， 小 刘 请 我 吃 饭 ， 说 ： “ 对不起 ， 那 天 我 太 着急 了 。 ” 我 说 ： “ 没 关系 。 没有 你 的 想法 ， 报告 不 会 这么 好 。 ” ",
+  "translationEn": "The second part of the questionnaire was about road accidents. Xiao Liu was helping me analyse the data. The survey's respondents were mostly people who drive in cities, over three thousand in total. Of them, nearly a thousand said they'd had an accident in the past five years.\n\nFirst we looked at the causes. The data showed three main factors: looking at your phone while driving, driving too fast, and drink-driving. Phones accounted for the largest share; that was very clear. Lots of people know they shouldn't look at their phones while driving, but still don't obey the rule. Evidently, just knowing the rules isn't enough.\n\nThen we compared different age groups. The difference between young and old was big. People in their twenties had a relatively higher accident rate because they had less driving experience. We also found that the spread of accidents through the day was interesting: they peaked between seven and ten in the evening. That's linked to people being tired after work.\n\nWhen it came to writing the conclusion, Xiao Liu and I clashed. Xiao Liu thought we should write more about technology, such as having the car spot danger itself and thereby cutting accidents. I thought we should write more about the human side, because however good the technology, it's no use if people aren't paying attention. We argued for ages and couldn't agree. Xiao Liu got a bit cross and looked exhausted.\n\nIn the end Director Zhang came over. She heard both of us out and said: \"You both have a point. Why not combine the two ideas?\" We thought about it and agreed it was the best solution. In the report we'd write about the human factors first, then about how technology could help people. That way our views finally came together.\n\nWriting the report took a whole week, forty pages in all. At the end we wrote: \"In short, there are gaps between town and country and between young and old, so a single approach won't work. Our recommendations cover a broad range, from technology to education.\" The evening we finished, Xiao Liu took me to dinner and said: \"Sorry, I got too worked up that day.\" I said: \"Don't worry. Without your ideas the report wouldn't be this good.\" ",
+  "newLemmas": [
+    "对象",
+    "大多",
+    "总数",
+    "将近",
+    "因素",
+    "醉",
+    "遵守",
+    "显然",
+    "对比",
+    "差别",
+    "相对",
+    "分布",
+    "相关",
+    "矛盾",
+    "从而",
+    "统一",
+    "显得",
+    "结合",
+    "最佳",
+    "一致",
+    "整整",
+    "总共",
+    "总之",
+    "差距",
+    "因而",
+    "范围"
+  ],
+  "glosses": {
+    "报告": {
+      "lemma": "报告",
+      "gloss": "report",
+      "pos": "noun",
+      "py": "bào gào"
+    },
+    "页": {
+      "lemma": "页",
+      "gloss": "page",
+      "pos": "measure word",
+      "py": "yè"
+    }
+  },
+  "phrases": [
+    {
+      "s": "醉 酒 开车",
+      "gloss": "drink-driving"
+    },
+    {
+      "s": "有 道理",
+      "gloss": "have a point"
+    },
+    {
+      "s": "结合 起来",
+      "gloss": "combine"
+    }
+  ]
+}

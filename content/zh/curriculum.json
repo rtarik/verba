@@ -492,7 +492,14 @@
         "曾经 立刻 即将"
       ],
       "summaryEn": "Working life: plans and what could go wrong.",
-      "textIds": []
+      "textIds": [
+        "hsk5-u24-01-zhao-gong-zuo",
+        "hsk5-u24-02-mian-shi",
+        "hsk5-u24-03-chi-dao",
+        "hsk5-u24-04-chao-su",
+        "hsk5-u24-05-xin-dian-nao",
+        "hsk5-u24-06-xi-tong-sheng-ji"
+      ]
     },
     {
       "unit": 25,
@@ -505,33 +512,52 @@
         "再…也"
       ],
       "summaryEn": "Persisting against the odds.",
-      "textIds": []
+      "textIds": [
+        "hsk5-u25-01-ji-du-da-hui",
+        "hsk5-u25-02-gai-jin",
+        "hsk5-u25-03-zhe-kou",
+        "hsk5-u25-04-chu-chai-ji-hua",
+        "hsk5-u25-05-jie-dai",
+        "hsk5-u25-06-gao-bie"
+      ]
     },
     {
       "unit": 26,
       "level": "HSK5",
-      "title": "由此可见",
-      "titleEn": "Which shows",
+      "title": "哪怕再远",
+      "titleEn": "However far",
       "focus": [
-        "从而 因而 可见",
-        "以及 总之 便",
-        "从…来看"
+        "哪怕…也",
+        "得 + clause"
       ],
-      "summaryEn": "Reasoning in writing.",
-      "textIds": []
+      "summaryEn": "Hobbies and a trip to Grandma’s village: sport, martial arts, photography.",
+      "textIds": [
+        "hsk5-u26-01-er-shou-xiang-ji",
+        "hsk5-u26-02-lao-lao-jia",
+        "hsk5-u26-03-shan-qu-de-cun-zi",
+        "hsk5-u26-04-pai-qiu-jue-sai",
+        "hsk5-u26-05-yun-dong-hui",
+        "hsk5-u26-06-xue-wu-shu"
+      ]
     },
     {
       "unit": 27,
       "level": "HSK5",
-      "title": "简直不敢相信",
-      "titleEn": "Hard to believe",
+      "title": "高兴得不得了",
+      "titleEn": "Over the moon",
       "focus": [
-        "毕竟 居然 果然",
-        "反正 根本 简直 的确",
-        "似的 仿佛 似乎"
+        "据, 据说",
+        "得不得了"
       ],
-      "summaryEn": "Attitude: the adverbs that colour a sentence.",
-      "textIds": []
+      "summaryEn": "Health, a friend’s new online shop, and an evening of culture.",
+      "textIds": [
+        "hsk5-u27-01-kan-zhong-yi",
+        "hsk5-u27-02-liu-gan",
+        "hsk5-u27-03-xiao-wang-chuang-ye",
+        "hsk5-u27-04-wang-dian",
+        "hsk5-u27-05-shu-fa-zhan",
+        "hsk5-u27-06-kan-xi"
+      ]
     },
     {
       "unit": 28,
@@ -540,11 +566,17 @@
       "titleEn": "Since coming to Beijing",
       "focus": [
         "自从…以来",
-        "始终 早已 渐渐",
-        "时常 通常 老是"
+        "早已 渐渐 始终 依然 至今"
       ],
-      "summaryEn": "Time over the long run.",
-      "textIds": []
+      "summaryEn": "Old photos, hutongs, flat-hunting and getting lost: time over the long run.",
+      "textIds": [
+        "hsk5-u28-01-xiang-ce",
+        "hsk5-u28-02-hu-tong",
+        "hsk5-u28-03-zhao-fang-zi",
+        "hsk5-u28-04-bao-an",
+        "hsk5-u28-05-zou-zou-kan-kan",
+        "hsk5-u28-06-mi-lu"
+      ]
     },
     {
       "unit": 29,
@@ -553,63 +585,93 @@
       "titleEn": "Keep going",
       "focus": [
         "下来 下去 起来 过来: extended meanings",
-        "得 + clause",
-        "不得了"
+        "凭, 依据, 依靠"
       ],
-      "summaryEn": "Complements beyond direction.",
-      "textIds": []
+      "summaryEn": "Museums, earthquakes and storms, and a green picture book.",
+      "textIds": [
+        "hsk5-u29-01-bo-wu-guan",
+        "hsk5-u29-02-di-zhen",
+        "hsk5-u29-03-bao-yu",
+        "hsk5-u29-04-re-men-hua-ti",
+        "hsk5-u29-05-huan-bao-tu-hua-shu",
+        "hsk5-u29-06-sha-mo"
+      ]
     },
     {
       "unit": 30,
       "level": "HSK5",
-      "title": "走着走着",
-      "titleEn": "Walking along",
+      "title": "由此可见",
+      "titleEn": "Which shows",
       "focus": [
-        "A着A着 A来A去",
-        "没A没B 说A就A",
-        "多项状语"
+        "可见 从而 因而 总之",
+        "相当 极其 较 绝对, 必然 必要"
       ],
-      "summaryEn": "Four-character patterns in narrative.",
-      "textIds": []
+      "summaryEn": "Facts and figures at work, a reasoned talk, and David’s parents visit.",
+      "textIds": [
+        "hsk5-u30-01-qi-che-zhao-huo",
+        "hsk5-u30-02-fen-xi-shu-ju",
+        "hsk5-u30-03-hui-bao",
+        "hsk5-u30-04-jie-jie-de-ke",
+        "hsk5-u30-05-da-wei-de-jiang-zuo",
+        "hsk5-u30-06-da-wei-fu-mu"
+      ]
     },
     {
       "unit": 31,
       "level": "HSK5",
-      "title": "由三部分组成",
-      "titleEn": "Made of three parts",
+      "title": "简直不敢相信",
+      "titleEn": "Hard to believe",
       "focus": [
-        "由…组成",
-        "有着",
-        "把 with two objects",
-        "被…给"
+        "居然 果然 简直 的确 毕竟",
+        "似乎 仿佛 似的"
       ],
-      "summaryEn": "Describing structure and process.",
-      "textIds": []
+      "summaryEn": "Robots, a mysterious letter and a surprise party: the adverbs that colour a sentence.",
+      "textIds": [
+        "hsk5-u31-01-hui-lao-jia",
+        "hsk5-u31-02-ji-qi-ren",
+        "hsk5-u31-03-shi-yan-shi",
+        "hsk5-u31-04-ji-qi-ren-you-yi-shi-ma",
+        "hsk5-u31-05-shen-mi-de-xin",
+        "hsk5-u31-06-jing-xi"
+      ]
     },
     {
       "unit": 32,
       "level": "HSK5",
-      "title": "一群人",
-      "titleEn": "A crowd",
+      "title": "要不是你",
+      "titleEn": "If it weren’t for you",
       "focus": [
-        "measure words 群 批 束 颗 支 根",
-        "彼此 如此 本"
+        "要不 不然 要不是",
+        "以, 以及, 包括…在内"
       ],
-      "summaryEn": "Measure words that paint a picture.",
-      "textIds": []
+      "summaryEn": "Two couples: a wedding, meeting the parents, a proposal and New Year’s Eve.",
+      "textIds": [
+        "hsk5-u32-01-dong-wu-yuan",
+        "hsk5-u32-02-hun-li",
+        "hsk5-u32-03-jian-fu-mu",
+        "hsk5-u32-04-xi-zhuang",
+        "hsk5-u32-05-mei-gui",
+        "hsk5-u32-06-nian-ye-fan"
+      ]
     },
     {
       "unit": 33,
       "level": "HSK5",
-      "title": "看新闻",
-      "titleEn": "Reading the news",
+      "title": "新的开始",
+      "titleEn": "A new beginning",
       "focus": [
-        "news register",
-        "用不着",
-        "spoken patterns X什么X, 不X白不X"
+        "X什么X, 不X白不X, 用不着",
+        "measure words 群 批 束 副 颗 阵 届, 彼此 如此 本人"
       ],
-      "summaryEn": "News, and talk about it. Finishes HSK 5.",
-      "textIds": []
+      "summaryEn": "A new home, the village school on the news, and a wedding. Finishes HSK 5.",
+      "textIds": [
+        "hsk5-u33-01-ban-jia",
+        "hsk5-u33-02-zhuang-shi-xin-jia",
+        "hsk5-u33-03-hui-cun-li",
+        "hsk5-u33-04-xin-xue-xiao",
+        "hsk5-u33-05-kan-xin-wen",
+        "hsk5-u33-06-hun-li-zhu-chi"
+      ]
     },
     {
       "unit": 34,

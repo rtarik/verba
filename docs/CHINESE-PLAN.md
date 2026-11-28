@@ -418,7 +418,30 @@ Each step is one commit and leaves the site working.
   把…往…扔, 选我做, 首先…然后, 连…也…更, 不是…就是, …好让…, 不睡觉也要, and 三百来个.
   Two new pages cover the spoken patterns and the remaining connectors. Six pages gained
   sections.
-- [ ] 13. HSK 5 (10 units), then **audit**
+- [x] 13. HSK 5 (10 units), then **audit**
+  *Done.* Units 24–33 add 60 texts. The narrator starts work at a Beijing tech company. Xiao
+  Wang opens an online shop and marries. David meets Li Yue, meets her parents and proposes,
+  and the step ends with their wedding at the start of the year. Along the way there are trips
+  to Grandma's village, which gets a new school with books from the company. The grammar covers
+  万一/一旦/假如, 立即/即将, 再…也, 不但不…反而, 哪怕…也, 得 + clause, 据/据说, 得不得了,
+  自从…以来, the HSK 5 time, degree and attitude adverbs, extended 下来/下去/起来/过来, 凭/依据,
+  可见/从而/因而/总之, 似乎/仿佛/似的, 要不/不然/要不是, 以/以及, the spoken formats X什么X and
+  不X白不X, and the HSK 5 measure words with 彼此/如此/本人. There are 25 HSK 5 grammar pages
+  (orders 1000–1240). Every text is within the HSK 5 limits (32 words, 8 characters, 520–850
+  characters long). 430 new characters, 1,529 in all.
+  **Words:** HSK 5 is at **1579 of 1579**, and every word is used in a text. Off-list helpers
+  (喜, 桌, 盒, 用不着 and others) are glossed in the text that uses them. 白 and 可 got their
+  adverb meanings in the lexicon. Extra readings were needed for 划 huá, 尽 jìn, 角 jué,
+  同 tòng, 神 shén, 仔 zǎi and 与 yù.
+  **Units:** the old outline's unit titles and foci didn't match the texts as written, so
+  `curriculum.json` was updated for Units 26–33.
+  **Official grammar audit (70 HSK 5 points):** these structures were not used anywhere, so they
+  were added to existing texts: 没日没夜, 说走就走, 大的大小的小, 看来看去都是, 坐也不是站也不是,
+  打也打不得, 好是它坏也是它, 闲着也是闲着, 什么谢不谢的, 说什么就是什么, 真有你的,
+  不管怎么说, 碰不得, 写有, 把碗一放, 把奖金都买了书, 高我一头, 被…给, 为的是, 不看不知道,
+  不是光…还, and 白 meaning "for nothing". Five new pages cover the four-character patterns, the
+  spoken formats, the remaining connectors, the special sentence types, and the prepositions and
+  adverbs. The measure words 册, 行 (háng) and 集 appear only on the measure-word page.
 - [ ] 14. HSK 6 (10 units), then a **final audit**
 
 Each audit is the sweep the Spanish course needed four times: structures *used* in the texts but
