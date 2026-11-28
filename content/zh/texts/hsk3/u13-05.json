@@ -1,0 +1,52 @@
+{
+  "id": "hsk3-u13-05-fang-jia-le",
+  "level": "HSK3",
+  "unit": 13,
+  "order": 5,
+  "title": "放假了",
+  "titleEn": "The holidays",
+  "blurbEn": "Time off at last: only if…, and for the sake of….",
+  "grammarRefs": [
+    "zhiyao-zhiyou",
+    "weile"
+  ],
+  "body": "后天 就 放假 了 ！ 这 个 假期 有 七 天 ， 爸爸 妈妈 也 休假 。\n\n爸爸 平时 很 忙 。 工作日 他 每 天 都 很 晚 才 回 家 ， 只有 周末 才 有 时间 和 我们 在 一起 。 为了 这 次 旅游 ， 妈妈 前天 也 请假 了 。\n\n我们 打算 去 海 边 ， 住 在 一 个 宾馆 里 。 宾馆 旁边 有 一 个 球场 ， 可以 打 羽毛球 。 每 天 我们 或者 去 海 边 游泳 ， 或者 打 羽毛球 。 爸爸 说 ： “ 我 最近 胖 了 ， 这 个 假期 我 要 多 打 羽毛球 。 ” 妈妈 笑 着 说 ： “ 你 不 胖 ！ 我 太 瘦 了 ， 我 要 多 吃 好吃 的 。 ”\n\n我 问 ： “ 只有 七 天 吗 ？ 我 想 在 海 边 住 一 个 月 ！ ” 爸爸 说 ： “ 只有 你 好好 学习 ， 我们 才 能 再 去 ！ ” 我 说 ： “ 好 ， 我 一定 好好 学习 ！ ”",
+  "translationEn": "The holidays start the day after tomorrow! This break is seven days long, and Mum and Dad are taking time off too.\n\nDad is usually very busy. On working days he gets home late every evening; only at weekends does he have time to be with us. Mum asked for time off the day before yesterday too, for this trip.\n\nWe’re planning to go to the seaside and stay in a hotel. Next to the hotel there’s a court where you can play badminton. Every day we’ll either go swimming in the sea or play badminton. Dad says: \"I’ve put on weight lately; this holiday I’m going to play lots of badminton.\" Mum laughs: \"You’re not fat! I’m too thin; I’m going to eat lots of nice food.\"\n\nI ask: \"Only seven days? I want to stay at the seaside for a month!\" Dad says: \"Only if you study hard will we go again!\" I say: \"OK, I’ll study really hard!\"",
+  "newLemmas": [
+    "后天",
+    "放假",
+    "假期",
+    "休假",
+    "平时",
+    "工作日",
+    "只有",
+    "周末",
+    "为了",
+    "前天",
+    "请假",
+    "宾馆",
+    "羽毛球",
+    "胖",
+    "瘦",
+    "好好"
+  ],
+  "glosses": {
+    "好好": {
+      "lemma": "好好",
+      "gloss": "properly, well",
+      "pos": "adverb",
+      "py": "hǎo hǎo"
+    }
+  },
+  "phrases": [
+    {
+      "s": "只有 周末 才 有 时间",
+      "gloss": "only has time at weekends",
+      "note": "只有…才…: only then, and not otherwise."
+    },
+    {
+      "s": "为了 这 次 旅游",
+      "gloss": "for this trip"
+    }
+  ]
+}

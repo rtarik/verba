@@ -1,0 +1,48 @@
+{
+  "id": "hsk3-u11-01-shou-ji-diu-le",
+  "level": "HSK3",
+  "unit": 11,
+  "order": 1,
+  "title": "我的手机丢了",
+  "titleEn": "I’ve lost my phone",
+  "blurbEn": "A lost phone in a shopping centre: things that happen to you, with 被.",
+  "grammarRefs": [
+    "bei",
+    "you-you-yibian"
+  ],
+  "body": "昨天 下午 ， 我 在 商场 买 衣服 。 买 完 衣服 ， 我 突然 发现 我 的 手机 不见 了 ！\n\n我 非常 着急 ， 马上 回去 找 。 我 找 了 半天 ， 都 没 找 到 。 我 又 着急 又 害怕 。\n\n一 位 女士 问 我 ： “ 你 怎么 了 ？ ” 我 说 ： “ 我 的 手机 丢 了 ！ ” 她 说 ： “ 别 急 。 我 听说 最近 这里 很 多 人 的 东西 都 被 拿 走 了 ， 你 要 去 问 一下 。 ” 我 很 怕 ： 我 的 手机 也 被 别人 拿 走 了 吗 ？\n\n这 时候 ， 商场 的 一 个 女孩儿 跑 过来 ， 问 我 ： “ 这 是 你 的 手机 吗 ？ 它 被 放 在 洗手间 了 。 ” 真 的 是 我 的 手机 ！\n\n我 太 高兴 了 ， 说 ： “ 谢谢 你 ！ ” 以后 我 一定 要 把 手机 放 好 。",
+  "translationEn": "Yesterday afternoon I was buying clothes at the shopping centre. When I had finished, I suddenly noticed my phone had gone!\n\nI was really worried and went straight back to look. I searched for ages but couldn’t find it. I was worried and scared at the same time.\n\nA lady asked me: \"What’s the matter?\" I said: \"I’ve lost my phone!\" She said: \"Don’t panic. I hear lots of people’s things have been taken here lately; you should go and ask.\" I was scared: had my phone been taken by someone too?\n\nJust then a girl who works at the shopping centre came running over and asked: \"Is this your phone? It was left in the toilets.\" It really was my phone!\n\nI was so happy. I said: \"Thank you!\" From now on I’ll be sure to keep my phone safe.",
+  "newLemmas": [
+    "突然",
+    "发现",
+    "不见",
+    "着急",
+    "马上",
+    "半天",
+    "又",
+    "害怕",
+    "丢",
+    "急",
+    "听说",
+    "被",
+    "怕",
+    "别人"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "又 着急 又 害怕",
+      "gloss": "worried and scared at the same time",
+      "note": "又…又…: two qualities at once."
+    },
+    {
+      "s": "被 别人 拿 走 了",
+      "gloss": "been taken by someone",
+      "note": "被 + doer + verb: something happened to it."
+    },
+    {
+      "s": "被 放 在 洗手间 了",
+      "gloss": "was left in the toilets"
+    }
+  ]
+}

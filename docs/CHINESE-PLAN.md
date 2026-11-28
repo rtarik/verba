@@ -373,7 +373,28 @@ Each step is one commit and leaves the site working.
   separable verbs). Sections were added to four pages: 比…得 and A 有 B 那么 (comparisons), place
   + verb + 着 + thing (着), A一A, A了A, ABAB and AABB (doubled words), and 几 and 好多 (numbers).
   One wording mistake was caught on the way: 进去一个饭馆 is now 进了一个饭馆.
-- [ ] 11. HSK 3 (6 units), then **audit**
+- [x] 11. HSK 3 (6 units), then **audit**
+  *Done.* Units 10–15 add 36 texts: 把 and 被, more result complements, 先…再…然后, 又…又 and
+  一边; 听得懂/看不见, 极了/得很, 越来越; 如果…的话, 只要/只有, 为了; 不但…而且, 跟…一样,
+  比…更; 对…来说, question words meaning "any", separable verbs, and compass points. There are
+  20 HSK 3 grammar pages. Every text is within the HSK 3 limits (18 words, 8 characters, 170–320
+  characters long), and the course builds with no warnings. 278 new characters, about 660 in all.
+  **Words:** HSK 3 is at **489 of 491**. The two left are the suffixes 员 and 子, taught inside
+  服务员, 运动员, 桌子, 包子 and explained on a grammar page. Six HSK 3 words came early (把 公园
+  节 男生 女生 张). Province names (山东 河北 河南) and 黄河 are names, so they don't use up the
+  word budget.
+  **Official grammar audit (96 HSK 3 points):** 23 structures were not used anywhere, so they
+  were added to existing texts: 谁…谁, 好像在哪儿见过, 个个, the verb measures 口/遍/声,
+  一件一件地, 不大不小, 不一会儿, 看起来/看上去, 在…看来, 一般来说, 不怎么样, 从…起,
+  X什么啊, 想出, 哭了起来, 坚持下去, 不是…吗, 比别人早到一个小时, 不比, place + 开过来了一辆
+  / 飞走了三只, 是很简单的, 踢足球踢了一个下午, 或者…或者, 一会儿…一会儿, 七八个, 老王, and 得
+  děi. Many more were used but explained nowhere. Three new pages cover them: *HSK 3 adverbs* (才
+  vs 就, 刚, 一直, 总, 好像, 其实, 挺…的, 必须/应该/得/愿意, 或者 vs 还是, 咱们, 向/关于/根据),
+  *direction words with new meanings* (出, 起来, 下去, 看起来, and sentences where something
+  appears or goes), and *more HSK 3 patterns* (the rest, plus the suffixes -家 -员 -子 and
+  stacked descriptions). Five pages gained sections: 谁…谁 and "somewhere" (question words),
+  不比 and 早到一个小时 (comparisons), 把…给, 一会儿…一会儿, and 打不开/完成不了 (potential
+  complements). 不必 is HSK 4 in the word list, so 不用 stands in for it.
 - [ ] 12. HSK 4 (8 units), then **audit**
 - [ ] 13. HSK 5 (10 units), then **audit**
 - [ ] 14. HSK 6 (10 units), then a **final audit**

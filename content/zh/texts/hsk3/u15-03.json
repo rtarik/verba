@@ -1,0 +1,68 @@
+{
+  "id": "hsk3-u15-03-ba-ba-de-gong-zuo",
+  "level": "HSK3",
+  "unit": 15,
+  "order": 3,
+  "title": "爸爸的工作",
+  "titleEn": "Dad’s work",
+  "blurbEn": "Meetings, colleagues and a problem solved: a day at the office.",
+  "grammarRefs": [
+    "dui-laishuo",
+    "potential-complements",
+    "more-patterns-hsk3"
+  ],
+  "body": "我 爸爸 在 一 个 公司 工作 ， 他 是 经理 。 他 的 办公室 在 十八 层 ， 旁边 是 会议 室 。 同事 都 叫 他 “ 老 王 ” 。\n\n爸爸 每 天 都 要 开会 。 今天 上午 有 一 个 很 重要 的 会议 ， 很 多 同事 都 参加 了 。 会议 上 ， 大家 说 ： 公司 发展 得 很 快 ， 但是 服务 还 要 提高 。 公司 的 名单 上 又 加 了 三 个 新 同事 。\n\n下午 ， 公司 发生 了 一 件 事 ： 电脑 坏 了 ， 打 不 开 ， 很 多 工作 都 完成 不 了 。 爸爸 和 同事 一起 想 办法 ， 最后 想 出 了 一 个 好 办法 ， 解决 了 这 个 问题 。 爸爸 说 ： “ 这 个 问题 其实 是 很 简单 的 。 ”\n\n一般 来 说 ， 爸爸 六 点 就 下班 了 。 今天 晚上 八 点 ， 工作 终于 结束 了 。 爸爸 回 到 家 的 时候 有些 累 ， 他 说 ： “ 今天 太 累 了 ！ ” 对 爸爸 来 说 ， 最 好 的 时候 是 回 家 吃 晚饭 的 时候 。",
+  "translationEn": "My dad works at a company; he’s a manager. His office is on the eighteenth floor, next to the meeting room. His colleagues all call him \"Old Wang\".\n\nDad has meetings every day. This morning there was a very important one, and lots of colleagues took part. At the meeting everyone said the company was growing fast, but its service still needed to improve. Three new colleagues were added to the company’s list.\n\nIn the afternoon something happened: the computers broke down and wouldn’t start, and lots of work couldn’t be finished. Dad and his colleagues put their heads together, and in the end they came up with a good idea and solved the problem. Dad said: \"Actually, the problem was really simple.\"\n\nGenerally speaking, Dad finishes work at six. Today, at eight in the evening, work was finally over. When Dad got home he was a bit tired, and said: \"What a tiring day!\" For Dad, the best time of day is when he comes home for dinner.",
+  "newLemmas": [
+    "经理",
+    "办公室",
+    "会议",
+    "室",
+    "同事",
+    "开会",
+    "参加",
+    "发展",
+    "服务",
+    "名单",
+    "加",
+    "发生",
+    "完成",
+    "解决",
+    "结束"
+  ],
+  "glosses": {
+    "老": {
+      "lemma": "老",
+      "gloss": "(before a surname) old …: a friendly name for a colleague",
+      "pos": "prefix",
+      "py": "lǎo"
+    }
+  },
+  "phrases": [
+    {
+      "s": "对 爸爸 来 说",
+      "gloss": "for Dad",
+      "note": "对…来说: from someone’s point of view."
+    },
+    {
+      "s": "会议 室",
+      "gloss": "meeting room"
+    },
+    {
+      "s": "打 不 开",
+      "gloss": "won’t open, won’t start"
+    },
+    {
+      "s": "想 出 了",
+      "gloss": "came up with"
+    },
+    {
+      "s": "是 很 简单 的",
+      "gloss": "is really simple"
+    },
+    {
+      "s": "一般 来 说",
+      "gloss": "generally speaking"
+    }
+  ]
+}

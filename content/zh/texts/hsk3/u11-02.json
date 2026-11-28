@@ -1,0 +1,46 @@
+{
+  "id": "hsk3-u11-02-zai-yin-hang",
+  "level": "HSK3",
+  "unit": 11,
+  "order": 2,
+  "title": "在银行",
+  "titleEn": "At the bank",
+  "blurbEn": "A new bank card, a phone number and a website: getting things done.",
+  "grammarRefs": [
+    "bei",
+    "ba"
+  ],
+  "body": "手机 找 到 了 ， 但是 我 的 银行卡 还是 不见 了 。 怎么办 呢 ？\n\n星期一 ， 我 去 银行 办 一 张 新 卡 。 银行 里 人 很 多 ， 我 等 了 一 个 小时 。 一 位 先生 问 我 ： “ 您 要 办 什么 ？ ” 我 说 ： “ 我 的 银行卡 丢 了 ， 怎么办 ？ ” 他 说 ： “ 别 着急 ， 有 办法 。 请 写 一下 您 的 姓名 和 手机 号码 。 ”\n\n他 又 问 ： “ 您 有 信用卡 吗 ？ ” 我 说 ： “ 没有 。 ” 他 说 ： “ 现在 很 多 人 都 用 信用卡 ， 您 也 可以 在 我们 的 网站 上 办 。 您 关注 一下 我们 的 网站 吧 ， 卡 的 事 在 网上 就 能 办 。 ”\n\n半 个 小时 以后 ， 我 拿 到 了 新 的 卡 。 这 次 我 把 卡 放 在 书包 里 ， 不 会 再 被 我 丢 了 ！",
+  "translationEn": "My phone had been found, but my bank card was still missing. What could I do?\n\nOn Monday I went to the bank to get a new card. It was crowded, and I waited an hour. A man asked me: \"What can I do for you?\" I said: \"I’ve lost my bank card. What should I do?\" He said: \"Don’t worry, there’s a way. Please write down your name and mobile number.\"\n\nThen he asked: \"Do you have a credit card?\" I said: \"No.\" He said: \"Lots of people use credit cards now, and you can get one on our website. Follow our website: you can sort out anything to do with cards online.\"\n\nHalf an hour later I had my new card. This time I put it in my school bag. It won’t get lost again!",
+  "newLemmas": [
+    "银行卡",
+    "怎么办",
+    "银行",
+    "办",
+    "卡",
+    "办法",
+    "号码",
+    "信用卡",
+    "网站",
+    "关注",
+    "事"
+  ],
+  "glosses": {
+    "还是": {
+      "lemma": "还是",
+      "gloss": "still",
+      "pos": "adverb",
+      "py": "hái shi"
+    }
+  },
+  "phrases": [
+    {
+      "s": "拿 到 了",
+      "gloss": "got (received)"
+    },
+    {
+      "s": "不 会 再 被 我 丢 了",
+      "gloss": "won’t get lost again"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "hsk3-u10-06-jiu-dong-xi",
+  "level": "HSK3",
+  "unit": 10,
+  "order": 6,
+  "title": "我的旧东西",
+  "titleEn": "My old things",
+  "blurbEn": "Sorting out before the move. Unit 10 put together.",
+  "grammarRefs": [
+    "ba",
+    "result-complements-2"
+  ],
+  "body": "搬家 以前 ， 妈妈 说 ： “ 不 要 的 旧 东西 ， 别 带 到 新 家 。 ”\n\n我 把 屋子 里 的 东西 都 拿 出来 看 了 看 。 我 找 到 了 很 多 好久 没 看见 的 东西 ： 小时候 的 本子 、 旧 手表 、 一 个 小 球 … … 本子 上 写 着 ： “ 我 以后 想 去 很 多 国家 旅游 。 ” 我 笑 了 ： 这个 我 一定 要 记 住 ！\n\n我 的 旧 手机 也 在 箱子 里 。 它 已经 坏 了 ， 我 想 换 一 个 新 的 。\n\n但是 我 的 旧 足球 呢 ？ 我 到处 找 ， 找 了 很 久 ， 都 没 找 到 。 不久 ， 爸爸 在 楼 下 找 到 了 它 ： “ 放心 吧 ， 你 的 球 在 这儿 ！ 别 忘记 带 走 。 ”\n\n最后 ， 我 的 旧 东西 只能 放 进 两 个 箱子 里 。",
+  "translationEn": "Before the move Mum said: \"Don’t bring old things you don’t want to the new flat.\"\n\nI took everything out of my room and had a look. I found lots of things I hadn’t seen for ages: notebooks from when I was little, an old watch, a little ball… In one notebook I had written: \"When I grow up I want to travel to lots of countries.\" I laughed: I must remember that!\n\nMy old phone was in the box too. It’s broken, so I want to get a new one.\n\nBut where was my old football? I looked everywhere, for ages, and couldn’t find it. Soon after, Dad found it downstairs: \"Don’t worry, your ball’s here! Don’t forget to take it.\"\n\nIn the end, my old things fitted into just two boxes.",
+  "newLemmas": [
+    "旧",
+    "带",
+    "屋子",
+    "好久",
+    "国家",
+    "一定",
+    "记",
+    "换",
+    "到处",
+    "久",
+    "不久",
+    "放心",
+    "忘记"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "带 到 新 家",
+      "gloss": "bring to the new flat",
+      "note": "Verb + 到 + place: where the thing ends up."
+    },
+    {
+      "s": "记 住",
+      "gloss": "remember (for good)"
+    },
+    {
+      "s": "带 走",
+      "gloss": "take away"
+    }
+  ]
+}

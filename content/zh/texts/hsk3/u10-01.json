@@ -1,0 +1,53 @@
+{
+  "id": "hsk3-u10-01-ba-fang-jian-da-sao-gan-jing",
+  "level": "HSK3",
+  "unit": 10,
+  "order": 1,
+  "title": "把房间打扫干净",
+  "titleEn": "Tidy your room",
+  "blurbEn": "A dirty room and a Saturday morning: doing things to things with 把.",
+  "grammarRefs": [
+    "ba",
+    "xian-zai-ranhou"
+  ],
+  "body": "我们 家 的 房子 不 大 ， 我 的 房间 最 小 。\n\n星期六 早上 ， 妈妈 说 ： “ 你 的 房间 太 脏 了 ！ 今天 你 要 把 房间 打扫 干净 。 ” 我 说 ： “ 我 还 有 很 多 作业 ， 下午 再 干 吧 。 ” 妈妈 说 ： “ 不 可以 ！ 先 打扫 ， 再 写 作业 。 ”\n\n我 先 把 衣服 收 好 ， 放 在 床 上 。 然后 把 书 放 回 书包 里 。 我 的 东西 太 多 了 ， 都 没有 地方 放 ！ 然后 我 把 地 扫 了 一下 。\n\n十二 点 ， 房间 干净 了 。 妈妈 进来 看 了 看 ， 高兴 地 说 ： “ 这么 干净 ！ 这 是 你 的 房间 吗 ？ ”\n\n我 说 ： “ 妈妈 ， 现在 我 可以 去 玩 了 吧 ？ ” 妈妈 笑 了 ： “ 先 把 作业 写 完 ！ ”\n\n下午 ， 我 把 作业 写 完 了 ， 然后 和 朋友 去 踢 足球 了 。",
+  "translationEn": "Our flat isn’t big, and my room is the smallest.\n\nOn Saturday morning Mum said: \"Your room is filthy! Today you’re going to clean it up.\" I said: \"I’ve still got loads of homework. I’ll do it this afternoon.\" Mum said: \"No! Tidy first, then homework.\"\n\nFirst I put my clothes away and laid them on the bed. Then I put my books back in my school bag. I have far too many things; there’s nowhere to put them! After that I gave the floor a sweep.\n\nAt twelve the room was clean. Mum came in and had a look, and said happily: \"So clean! Is this really your room?\"\n\nI said: \"Mum, can I go and play now?\" Mum laughed: \"Finish your homework first!\"\n\nIn the afternoon I finished my homework, and then went to play football with my friends.",
+  "newLemmas": [
+    "房子",
+    "脏",
+    "打扫",
+    "干净",
+    "作业",
+    "干",
+    "先",
+    "收",
+    "放",
+    "然后",
+    "地方",
+    "扫"
+  ],
+  "glosses": {
+    "地": {
+      "lemma": "地",
+      "gloss": "floor, ground",
+      "pos": "noun",
+      "py": "dì",
+      "note": "扫地, to sweep the floor."
+    }
+  },
+  "phrases": [
+    {
+      "s": "把 房间 打扫 干净",
+      "gloss": "clean the room (until it is clean)",
+      "note": "把 + thing + verb + result: what you do to it, and how it ends up."
+    },
+    {
+      "s": "先 打扫 ， 再 写 作业",
+      "gloss": "tidy first, then do homework"
+    },
+    {
+      "s": "收 好",
+      "gloss": "put away (properly)"
+    }
+  ]
+}

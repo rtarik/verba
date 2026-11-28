@@ -1,0 +1,47 @@
+{
+  "id": "hsk3-u10-05-hua-yuan",
+  "level": "HSK3",
+  "unit": 10,
+  "order": 5,
+  "title": "小区里的花园",
+  "titleEn": "The garden on our estate",
+  "blurbEn": "Trees, grass and flowers in the middle of the city.",
+  "grammarRefs": [
+    "zhe",
+    "ba"
+  ],
+  "body": "我们 小区 中间 有 一 个 小 花园 。 花园 里 有 很 多 树 ， 还 有 一 个 大 草地 。 草地 旁边 写 着 ： “ 请 不要 在 草 上 走 。 ”\n\n这里 的 环境 很 好 ， 也 很 安静 。 早上 ， 很 多 爷爷 奶奶 在 这里 跑步 、 跳舞 。 下午 ， 小朋友 放学 以后 都 来 这里 玩 。\n\n四 月 ， 花园 里 的 树 都 开花 了 ， 红色 的 、 白色 的 ， 非常 漂亮 。\n\n我 奶奶 很 喜爱 花 。 她 在 家 里 养 了 很 多 花 ， 每 天 都 看看 它们 。 她 一直 说 ： “ 有 一 个 自己 的 花园 ， 多 好 啊 ！ ”\n\n我 想 ： 小区 的 花园 就 是 奶奶 的 花园 ！ 晚上 ， 花园 里 很 安静 ， 我 喜欢 和 爸爸 一起 在 这里 走走 。",
+  "translationEn": "In the middle of our estate there’s a little garden. It has lots of trees and a big lawn. A sign beside the lawn says: \"Please keep off the grass.\"\n\nThe surroundings are lovely, and very quiet. In the mornings lots of grandpas and grandmas run and dance here. In the afternoons the children all come to play after school.\n\nIn April the trees in the garden all blossom, red and white, really beautiful.\n\nMy grandma loves flowers. She keeps lots of them at home and looks at them every day. She always says: \"How nice it would be to have a garden of your own!\"\n\nI think: the estate’s garden is Grandma’s garden! In the evening it’s very quiet, and I like to go for a walk there with Dad.",
+  "newLemmas": [
+    "中间",
+    "花园",
+    "树",
+    "草地",
+    "草",
+    "环境",
+    "安静",
+    "放学",
+    "开花",
+    "喜爱",
+    "养",
+    "一直"
+  ],
+  "glosses": {
+    "花": {
+      "lemma": "花",
+      "gloss": "flower",
+      "pos": "noun",
+      "py": "huā"
+    }
+  },
+  "phrases": [
+    {
+      "s": "写 着",
+      "gloss": "says (is written)"
+    },
+    {
+      "s": "多 好 啊",
+      "gloss": "how nice it would be"
+    }
+  ]
+}

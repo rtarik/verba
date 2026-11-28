@@ -1,0 +1,63 @@
+{
+  "id": "hsk3-u15-02-jian-mian",
+  "level": "HSK3",
+  "unit": 15,
+  "order": 2,
+  "title": "他们是怎么见面的？",
+  "titleEn": "How did they meet?",
+  "blurbEn": "My uncle’s wedding: verbs that split in two, like 见面 and 结婚.",
+  "grammarRefs": [
+    "separable-verbs",
+    "shi-de",
+    "more-patterns-hsk3"
+  ],
+  "body": "我 叔叔 今年 三十 岁 ， 他 去年 结婚 了 。 他 的 爱人 很 年轻 ， 我 叫 她 阿姨 。 阿姨 有 三 个 姐妹 ， 她 是 最 小 的 。\n\n他们 是 怎么 认识 的 ？ 叔叔 说 ： “ 我们 是 在 一 个 朋友 家 见 的 面 。 第一 次 见面 ， 我 觉得 好像 在 哪儿 见 过 她 ， 就 很 喜欢 她 。 ” 从 那 天 起 ， 他们 常常 见面 。 见 了 三 次 面 以后 ， 就 开始 一起 去 看 电影 、 吃 饭 了 。\n\n他们 结婚 那 天 ， 来 了 很 多 人 ： 有 老人 ， 也 有 小孩儿 ； 有 男人 ， 也 有 女人 。 那 天 我 比 别人 早 到 了 一 个 小时 。 我 用 爸爸 的 相机 照相 ， 照 了 一百 多 张 照片 。\n\n现在 他们 是 一 对 很 好 的 夫妻 。 他们 打算 后年 要 一 个 孩子 。 奶奶 说 ： “ 你们 不 是 说 后年 要 孩子 吗 ？ 我 老 了 ， 想 早 一点儿 看见 你们 的 孩子 。 ” 叔叔 笑 着 说 ： “ 孩子 还 没 出生 呢 ！ ”",
+  "translationEn": "My uncle is thirty this year, and he got married last year. His wife is very young; I call her Auntie. She has three sisters, and she’s the youngest.\n\nHow did they get to know each other? My uncle says: \"We met at a friend’s place. The first time we met, I felt I’d seen her somewhere before, and I liked her straight away.\" From that day on they saw each other often. After meeting three times, they started going to films and out to dinner together.\n\nOn their wedding day lots of people came: old people and children, men and women. That day I got there an hour earlier than everyone else. I took photos with Dad’s camera, over a hundred of them.\n\nNow they’re a very happy couple. They’re planning to have a child the year after next. Grandma says: \"Didn’t you say you’d have a child the year after next? I’m getting old; I want to see your child soon.\" My uncle laughs: \"The baby isn’t even born yet!\"",
+  "newLemmas": [
+    "叔叔",
+    "结婚",
+    "爱人",
+    "年轻",
+    "阿姨",
+    "姐妹",
+    "面",
+    "见面",
+    "老人",
+    "男人",
+    "女人",
+    "相机",
+    "照相",
+    "照片",
+    "夫妻",
+    "后年",
+    "老",
+    "出生"
+  ],
+  "glosses": {
+    "对": {
+      "lemma": "对",
+      "gloss": "pair, couple",
+      "pos": "measure word",
+      "py": "duì"
+    }
+  },
+  "phrases": [
+    {
+      "s": "见 的 面",
+      "gloss": "met",
+      "note": "见面 is a separable verb: 的 goes between the two halves."
+    },
+    {
+      "s": "见 了 三 次 面",
+      "gloss": "met three times"
+    },
+    {
+      "s": "从 那 天 起",
+      "gloss": "from that day on"
+    },
+    {
+      "s": "不 是 说 后年 要 孩子 吗",
+      "gloss": "didn’t you say you’d have a child the year after next?"
+    }
+  ]
+}

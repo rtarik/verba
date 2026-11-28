@@ -1,0 +1,52 @@
+{
+  "id": "hsk3-u12-01-ting-de-dong-ma",
+  "level": "HSK3",
+  "unit": 12,
+  "order": 1,
+  "title": "听得懂吗？",
+  "titleEn": "Can you understand?",
+  "blurbEn": "David in Chinese class: what you can and can’t manage, with 得 and 不.",
+  "grammarRefs": [
+    "potential-complements",
+    "de-complement"
+  ],
+  "body": "大卫 学 中文 一 年 多 了 。 他 觉得 中文 很 难 。\n\n上课 的 时候 ， 老师 讲 得 很 快 。 老师 问 ： “ 大卫 ， 你 听 得 懂 吗 ？ ” 大卫 说 ： “ 老师 ， 我 听 不 懂 。 您 能 讲 得 慢 一点儿 吗 ？ ” 老师 又 讲 了 一 次 ， 这 次 讲 得 很 慢 ， 也 很 清楚 。 大卫 说 ： “ 现在 我 明白 了 ！ ”\n\n课文 里 有 一 个 句子 ， 大卫 看 不 懂 。 他 查 了 字典 ， 也 查 了 词典 ， 还是 不 明白 。 李月 给 他 讲 了 一下 ， 他 就 懂 了 。 李月 说 ： “ 这 个 句子 很 简单 ！ ”\n\n现在 大卫 认得 一千 多 个 汉字 。 他 说 ： “ 学 外语 不 简单 。 但是 现在 中文 的 对话 我 看 得 懂 了 ， 中国 朋友 说 的 话 ， 我 也 听 得 懂 一半 。 我 懂得 了 ： 学 语言 ， 要 每 天 说 ！ ”\n\n在 我们 班 的 同学 中 ， 大卫 的 中文 最 好 ， 但是 他 唱 中文 歌 很 难听 ！",
+  "translationEn": "David has been learning Chinese for over a year. He finds it hard.\n\nIn class the teacher talks fast. She asks: \"David, can you follow?\" David says: \"No, I can’t. Could you speak a bit more slowly?\" The teacher explains again, slowly and clearly this time. David says: \"Now I understand!\"\n\nThere’s a sentence in the text David can’t make out. He looks it up in a character dictionary and in a word dictionary, and still doesn’t get it. Li Yue explains it to him, and then he understands. Li Yue says: \"It’s a simple sentence!\"\n\nDavid now knows over a thousand characters. He says: \"Learning a foreign language isn’t easy. But now I can read Chinese dialogues, and I understand half of what my Chinese friends say. I’ve learned one thing: to learn a language, you have to speak it every day!\"\n\nOf all the students in our class, David’s Chinese is the best. But he sings Chinese songs terribly!",
+  "newLemmas": [
+    "难",
+    "讲",
+    "清楚",
+    "明白",
+    "课文",
+    "句子",
+    "字典",
+    "词典",
+    "简单",
+    "认得",
+    "外语",
+    "对话",
+    "话",
+    "懂得",
+    "语言",
+    "中",
+    "难听"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "听 得 懂",
+      "at": 24,
+      "gloss": "can understand (hearing it)",
+      "note": "Verb + 得 + result: you can manage it."
+    },
+    {
+      "s": "听 不 懂",
+      "gloss": "can’t understand",
+      "note": "Verb + 不 + result: you can’t."
+    },
+    {
+      "s": "看 不 懂",
+      "gloss": "can’t understand (reading)"
+    }
+  ]
+}

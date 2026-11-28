@@ -1,0 +1,51 @@
+{
+  "id": "hsk3-u13-02-qu-pa-shan",
+  "level": "HSK3",
+  "unit": 13,
+  "order": 2,
+  "title": "去爬山",
+  "titleEn": "Going hiking",
+  "blurbEn": "A map, a river, boats, and a friend from the seaside.",
+  "grammarRefs": [
+    "ruguo-dehua",
+    "potential-complements",
+    "direction-complements-2"
+  ],
+  "body": "北京 附近 有 很 多 山 。 这 个 星期天 ， 我们 打算 去 爬 山 。 我们 决定 去 一 个 不 太 远 的 山 ， 它 有 一千 多 米 高 。\n\n早上 七 点 ， 我 、 大卫 和 爸爸 从 家 里 出发 。 爸爸 带 着 地图 ， 他 说 ： “ 如果 不 看 地图 ， 我们 就 找 不 到 方向 了 。 ”\n\n我们 爬 了 三 个 小时 ， 才 到 了 山 上 。 山 上 漂亮 极 了 ！ 我们 看 得 到 一 条 大 河 ， 河 上 有 很 多 船 。 大卫 用 手机 照 了 很 久 。 大卫 高兴 地 叫 了 一 声 ， 树 上 就 飞 走 了 三 只 鸟 。\n\n大卫 说 ： “ 我 家 在 英国 的 海 边 ， 小时候 我 每 天 都 看 得 到 海 。 北京 没有 海 ， 但是 有 山 ， 也 很 好 ！ ”\n\n下 次 爬 山 的 地点 ， 我们 还 没有 决定 。 你 知道 北京 附近 有 什么 好 地方 吗 ？",
+  "translationEn": "There are lots of mountains near Beijing. This Sunday we plan to go hiking. We’ve decided on a mountain not too far away; it’s over a thousand metres high.\n\nAt seven in the morning David, Dad and I set off from home. Dad brought a map. He said: \"If we don’t look at the map, we won’t be able to find our way.\"\n\nIt took three hours of climbing to reach the top. It was gorgeous up there! We could see a big river with lots of boats on it. David took photos on his phone for ages. He gave a happy shout, and three birds flew off from a tree.\n\nDavid said: \"My home in Britain is by the sea; when I was little I could see the sea every day. Beijing has no sea, but it has mountains, and that’s good too!\"\n\nWe haven’t decided where to go next time. Do you know any good places near Beijing?",
+  "newLemmas": [
+    "山",
+    "打算",
+    "爬",
+    "决定",
+    "出发",
+    "地图",
+    "方向",
+    "河",
+    "船",
+    "照",
+    "海",
+    "边",
+    "地点"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "找 不 到 方向",
+      "gloss": "won’t be able to find our way"
+    },
+    {
+      "s": "看 得 到",
+      "at": 75,
+      "gloss": "could see"
+    },
+    {
+      "s": "海 边",
+      "gloss": "seaside"
+    },
+    {
+      "s": "飞 走 了 三 只 鸟",
+      "gloss": "three birds flew off"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "hsk3-u10-04-wan-fan",
+  "level": "HSK3",
+  "unit": 10,
+  "order": 4,
+  "title": "我做晚饭",
+  "titleEn": "I’m making dinner",
+  "blurbEn": "Plates, bowls, chopsticks: first, then, after that.",
+  "grammarRefs": [
+    "xian-zai-ranhou",
+    "ba"
+  ],
+  "body": "今天 我 做 晚饭 ！ 我 先 洗 菜 ， 再 做 饭 ， 然后 把 盘子 和 碗 都 放 在 桌子 上 。\n\n大卫 也 来 我们 家 吃 饭 。 他 不 会 用 筷子 ， 只能 用 勺子 吃 。 我 说 ： “ 我 教 你 ！ 先 这样 拿 ， 再 这样 动 。 ” 他 试 了 很 多 次 ， 最后 会 了 ！\n\n吃 完 饭 ， 大卫 帮 我 把 碗 和 盘子 洗 干净 了 。 我们 把 筷子 和 勺子 放 回去 ， 然后 把 桌子 打扫 了 一下 。\n\n九 点 ， 大卫 回 家 了 。 我 先 洗澡 ， 然后 刷 牙 。 我 的 牙刷 是 新 的 ， 是 妈妈 昨天 给 我 买 的 。\n\n睡觉 前 我 想 ： 做 饭 很 累 ， 但是 很 有意思 ！ 大卫 也 说 ： “ 你 做 的 菜 太 好吃 了 ！ 下 次 我 请 你 去 饭馆 。 ”",
+  "translationEn": "I’m making dinner today! First I wash the vegetables, then I cook, and after that I put the plates and bowls on the table.\n\nDavid comes to eat with us too. He can’t use chopsticks, so he has to eat with a spoon. I say: \"I’ll teach you! First hold them like this, then move them like this.\" He tries again and again, and in the end he can do it!\n\nAfter dinner David helps me wash the bowls and plates clean. We put the chopsticks and spoons back, and then wipe down the table.\n\nAt nine David goes home. First I have a shower, then I brush my teeth. My toothbrush is new: Mum bought it for me yesterday.\n\nBefore I sleep I think: cooking is tiring, but it’s fun! David said so too: \"Your cooking is delicious! Next time I’ll treat you to a restaurant.\"",
+  "newLemmas": [
+    "盘子",
+    "碗",
+    "用",
+    "筷子",
+    "勺子",
+    "试",
+    "最后",
+    "洗澡",
+    "刷",
+    "牙",
+    "牙刷"
+  ],
+  "glosses": {
+    "试": {
+      "lemma": "试",
+      "gloss": "to try",
+      "pos": "verb",
+      "py": "shì"
+    }
+  },
+  "phrases": [
+    {
+      "s": "先 洗 菜 ， 再 做 饭 ， 然后",
+      "gloss": "first wash the vegetables, then cook, and after that"
+    },
+    {
+      "s": "把 碗 和 盘子 洗 干净",
+      "gloss": "wash the bowls and plates clean"
+    }
+  ]
+}

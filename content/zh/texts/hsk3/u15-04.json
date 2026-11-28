@@ -1,0 +1,49 @@
+{
+  "id": "hsk3-u15-04-dui-wo-lai-shuo",
+  "level": "HSK3",
+  "unit": 15,
+  "order": 4,
+  "title": "对我来说",
+  "titleEn": "For me",
+  "blurbEn": "What matters most? Opinions, and what we got wrong.",
+  "grammarRefs": [
+    "dui-laishuo",
+    "question-words-any"
+  ],
+  "body": "学 中文 ， 什么 最 重要 ？ 大卫 认为 ， 最 重要 的 是 多 说 。 在 李月 看来 ， 多 写 更 重要 。 对 我 来 说 ， 最 重要 的 是 努力 。\n\n以前 我 以为 体育 不 重要 ， 后来 才 知道 我 错 了 。 现在 我 每 个 星期 都 去 学校 的 体育馆 打 羽毛球 。\n\n妈妈 很 关心 我 。 我 学习 到 很 晚 的 时候 ， 她 总 担心 我 的 身体 。 我 生病 的 时候 ， 她 照顾 我 。 妈妈 为 我 做 了 很 多 事 。 她 说 ： “ 你 成绩 怎样 都 没关系 ， 身体 健康 最 重要 。 ”\n\n我 有时 感到 很 奇怪 ： 别人 好像 比 我 自己 更 了解 我 。 看来 ， 我 还 要 多 了解 自己 。\n\n我 相信 ， 只要 努力 ， 什么 都 能 做 好 。 当然 ， 也 要 多 休息 ！",
+  "translationEn": "What matters most in learning Chinese? David thinks the most important thing is to speak a lot. In Li Yue’s view, writing a lot is more important. For me, what matters most is hard work.\n\nI used to think sport didn’t matter; later I realised I was wrong. Now I go to the school sports hall every week to play badminton.\n\nMum cares about me a lot. When I study late, she always worries about my health. When I’m ill, she looks after me. Mum does so much for me. She says: \"It doesn’t matter how your marks are; being healthy is what counts.\"\n\nSometimes I feel it’s strange: other people seem to understand me better than I do myself. It seems I need to get to know myself better.\n\nI believe that as long as you work hard, you can do anything well. Of course, you need plenty of rest too!",
+  "newLemmas": [
+    "认为",
+    "看来",
+    "努力",
+    "以为",
+    "体育",
+    "体育馆",
+    "关心",
+    "担心",
+    "照顾",
+    "为",
+    "怎样",
+    "感到",
+    "奇怪",
+    "了解",
+    "相信",
+    "当然"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "对 我 来 说",
+      "gloss": "for me"
+    },
+    {
+      "s": "什么 都 能 做 好",
+      "gloss": "can do anything well",
+      "note": "Question word + 都: any, every."
+    },
+    {
+      "s": "在 李月 看来",
+      "gloss": "in Li Yue’s view"
+    }
+  ]
+}

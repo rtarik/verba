@@ -1,0 +1,44 @@
+{
+  "id": "hsk3-u14-04-mai-yi-fu",
+  "level": "HSK3",
+  "unit": 14,
+  "order": 4,
+  "title": "买衣服",
+  "titleEn": "Buying clothes",
+  "blurbEn": "Too big, too small, too short: finding what fits.",
+  "grammarRefs": [
+    "gen-yiyang",
+    "budan-erqie",
+    "more-patterns-hsk3"
+  ],
+  "body": "冬天 快要 到 了 ， 我 和 姐姐 去 商场 买 衣服 。 我 想 买 一 件 大衣 ， 姐姐 想 买 一 条 裙子 。\n\n我 一 件 一 件 地 试 ， 试 了 三 件 大衣 。 第一 件 太 大 ， 第二 件 太 小 ， 最后 一 件 不 大 不 小 ， 很 合适 ， 颜色 也 好看 。\n\n姐姐 试 了 一 条 短 裙子 ， 她 说 ： “ 这 条 太 短 了 ， 很 难看 。 ” 她 又 试 了 一 条 长 的 。 这 条 裙子 不但 好看 ， 而且 跟 她 的 黑色 上衣 很 合适 。\n\n我们 还 给 爸爸 买 了 一 件 白 衬衫 。 弟弟 要 一 条 短裤 和 一 双 鞋 。 鞋 的 大小 不 太 合适 ， 有点儿 大 ， 但是 姐姐 说 ： “ 没关系 ， 他 明年 就 合适 了 。 ”\n\n回 到 家 ， 妈妈 看 了 看 ， 说 ： “ 都 很 好看 ！ 可是 我 的 呢 ？ ” 我们 都 笑 了 ： 我们 忘 了 给 妈妈 买 ！",
+  "translationEn": "Winter’s nearly here, so my sister and I went to the shopping centre to buy clothes. I wanted a coat, and she wanted a skirt.\n\nI tried coats on one by one: three of them. The first was too big, the second too small, and the last one neither too big nor too small, just right, in a nice colour too.\n\nMy sister tried on a short skirt and said: \"This one’s too short; it looks awful.\" Then she tried a long one. It looked lovely, and it went well with her black top too.\n\nWe also bought Dad a white shirt. My little brother wanted a pair of shorts and a pair of shoes. The shoes weren’t quite the right size, a bit big, but my sister said: \"Never mind, they’ll fit him next year.\"\n\nWhen we got home Mum had a look and said: \"They’re all lovely! But where’s mine?\" We all laughed: we’d forgotten to buy Mum anything!",
+  "newLemmas": [
+    "大衣",
+    "裙子",
+    "合适",
+    "短",
+    "难看",
+    "上衣",
+    "衬衫",
+    "短裤",
+    "双",
+    "鞋",
+    "大小"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "一 双 鞋",
+      "gloss": "a pair of shoes"
+    },
+    {
+      "s": "一 件 一 件 地",
+      "gloss": "one by one"
+    },
+    {
+      "s": "不 大 不 小",
+      "gloss": "neither too big nor too small"
+    }
+  ]
+}

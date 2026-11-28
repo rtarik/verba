@@ -1,0 +1,44 @@
+{
+  "id": "hsk3-u13-04-duan-lian-shen-ti",
+  "level": "HSK3",
+  "unit": 13,
+  "order": 4,
+  "title": "锻炼身体",
+  "titleEn": "Keeping fit",
+  "blurbEn": "A former athlete, a sports day and a race: as long as you keep at it.",
+  "grammarRefs": [
+    "zhiyao-zhiyou",
+    "de-complement"
+  ],
+  "body": "我 爸爸 以前 是 一 个 运动员 ， 他 打 网球 打 得 非常 好 。 现在 他 每 天 早上 都 锻炼 身体 。 他 说 ： “ 只要 每 天 坚持 锻炼 ， 身体 就 会 健康 。 ”\n\n我们 学校 下 个 月 有 运动会 。 我 想 在 运动会 上 跑步 。 爸爸 说 ： “ 只要 你 每 天 坚持 练 ， 就 一定 能 跑 得 很 快 。 ”\n\n每 天 下午 放学 以后 ， 我 都 去 球场 练 跑步 。 球场 上 还 有 很 多 人 ， 有 打 网球 的 ， 也 有 踢 足球 的 。 有 几 个 人 踢 足球 踢 了 一 个 下午 。 开始 的 时候 ， 我 跑 半 个 小时 就 累 了 。 后来 ， 我 越 跑 越 快 ， 也 越 跑 越 远 。\n\n运动会 那 天 ， 比赛 开始 了 。 我 跑 得 很 快 ， 是 第二 名 ！ 只是 第一 名 跑 得 比 我 快 一点儿 。 爸爸 说 ： “ 第二 名 也 很 好 ！ 你 是 一 个 好 运动员 ！ ”",
+  "translationEn": "My dad used to be an athlete; he was an excellent tennis player. Now he works out every morning. He says: \"As long as you keep exercising every day, you’ll stay healthy.\"\n\nOur school has a sports day next month. I want to run in it. Dad says: \"As long as you keep practising every day, you’re sure to run fast.\"\n\nEvery afternoon after school I go to the sports ground to practise running. There are lots of other people there, some playing tennis and some playing football. A few of them play football all afternoon. At first I was tired after half an hour. Later I ran faster and faster, and further and further.\n\nOn sports day the race began. I ran really fast and came second! It’s just that the winner was a little faster than me. Dad said: \"Second is great too! You’re a real athlete!\"",
+  "newLemmas": [
+    "运动员",
+    "网球",
+    "锻炼",
+    "只要",
+    "坚持",
+    "健康",
+    "运动会",
+    "球场",
+    "比赛",
+    "第二",
+    "只是"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "只要 每 天 坚持 锻炼 ， 身体 就 会 健康",
+      "gloss": "as long as you keep exercising every day, you’ll stay healthy",
+      "note": "只要…就…: as long as …, then …."
+    },
+    {
+      "s": "越 跑 越 快",
+      "gloss": "faster and faster"
+    },
+    {
+      "s": "踢 足球 踢 了 一 个 下午",
+      "gloss": "played football all afternoon"
+    }
+  ]
+}

@@ -2385,5 +2385,1682 @@
       "shì"
     ],
     "gloss": "matter, thing"
+  },
+  "扫": {
+    "py": [
+      "sǎo",
+      "sào"
+    ],
+    "gloss": "to sweep"
+  },
+  "干": {
+    "py": [
+      "gān",
+      "gàn"
+    ],
+    "gloss": "dry; to do"
+  },
+  "净": {
+    "py": [
+      "jìng"
+    ],
+    "gloss": "clean"
+  },
+  "脏": {
+    "py": [
+      "zāng",
+      "zàng"
+    ],
+    "gloss": "dirty"
+  },
+  "放": {
+    "py": [
+      "fàng"
+    ],
+    "gloss": "to put; to let go"
+  },
+  "方": {
+    "py": [
+      "fāng"
+    ],
+    "gloss": "square; direction; side"
+  },
+  "业": {
+    "py": [
+      "yè"
+    ],
+    "gloss": "work; trade"
+  },
+  "收": {
+    "py": [
+      "shōu"
+    ],
+    "gloss": "to receive; to put away"
+  },
+  "搬": {
+    "py": [
+      "bān"
+    ],
+    "gloss": "to move, to carry"
+  },
+  "层": {
+    "py": [
+      "céng"
+    ],
+    "gloss": "layer; floor"
+  },
+  "梯": {
+    "py": [
+      "tī"
+    ],
+    "gloss": "ladder, stairs"
+  },
+  "附": {
+    "py": [
+      "fù"
+    ],
+    "gloss": "to attach; near"
+  },
+  "区": {
+    "py": [
+      "qū"
+    ],
+    "gloss": "area, district"
+  },
+  "邻": {
+    "py": [
+      "lín"
+    ],
+    "gloss": "neighbour"
+  },
+  "居": {
+    "py": [
+      "jū"
+    ],
+    "gloss": "to live"
+  },
+  "冰": {
+    "py": [
+      "bīng"
+    ],
+    "gloss": "ice"
+  },
+  "箱": {
+    "py": [
+      "xiāng"
+    ],
+    "gloss": "box, chest"
+  },
+  "空": {
+    "py": [
+      "kōng",
+      "kòng"
+    ],
+    "gloss": "empty; air; free time"
+  },
+  "调": {
+    "py": [
+      "tiáo",
+      "diào"
+    ],
+    "gloss": "to adjust; tune"
+  },
+  "灯": {
+    "py": [
+      "dēng"
+    ],
+    "gloss": "lamp, light"
+  },
+  "沙": {
+    "py": [
+      "shā"
+    ],
+    "gloss": "sand"
+  },
+  "发": {
+    "py": [
+      "fā",
+      "fà"
+    ],
+    "gloss": "to send; hair (fà)"
+  },
+  "用": {
+    "py": [
+      "yòng"
+    ],
+    "gloss": "to use"
+  },
+  "盘": {
+    "py": [
+      "pán"
+    ],
+    "gloss": "plate, dish"
+  },
+  "碗": {
+    "py": [
+      "wǎn"
+    ],
+    "gloss": "bowl"
+  },
+  "筷": {
+    "py": [
+      "kuài"
+    ],
+    "gloss": "chopstick"
+  },
+  "勺": {
+    "py": [
+      "sháo"
+    ],
+    "gloss": "spoon, ladle"
+  },
+  "澡": {
+    "py": [
+      "zǎo"
+    ],
+    "gloss": "bath"
+  },
+  "刷": {
+    "py": [
+      "shuā"
+    ],
+    "gloss": "brush; to brush"
+  },
+  "牙": {
+    "py": [
+      "yá"
+    ],
+    "gloss": "tooth"
+  },
+  "草": {
+    "py": [
+      "cǎo"
+    ],
+    "gloss": "grass"
+  },
+  "树": {
+    "py": [
+      "shù"
+    ],
+    "gloss": "tree"
+  },
+  "安": {
+    "py": [
+      "ān"
+    ],
+    "gloss": "peaceful, safe"
+  },
+  "静": {
+    "py": [
+      "jìng"
+    ],
+    "gloss": "quiet, still"
+  },
+  "环": {
+    "py": [
+      "huán"
+    ],
+    "gloss": "ring; to surround"
+  },
+  "境": {
+    "py": [
+      "jìng"
+    ],
+    "gloss": "border; place"
+  },
+  "养": {
+    "py": [
+      "yǎng"
+    ],
+    "gloss": "to raise, to keep"
+  },
+  "直": {
+    "py": [
+      "zhí"
+    ],
+    "gloss": "straight"
+  },
+  "换": {
+    "py": [
+      "huàn"
+    ],
+    "gloss": "to change, to exchange"
+  },
+  "旧": {
+    "py": [
+      "jiù"
+    ],
+    "gloss": "old, used"
+  },
+  "带": {
+    "py": [
+      "dài"
+    ],
+    "gloss": "to bring, to take; belt"
+  },
+  "定": {
+    "py": [
+      "dìng"
+    ],
+    "gloss": "to fix, to settle"
+  },
+  "心": {
+    "py": [
+      "xīn"
+    ],
+    "gloss": "heart, mind"
+  },
+  "屋": {
+    "py": [
+      "wū"
+    ],
+    "gloss": "room, house"
+  },
+  "久": {
+    "py": [
+      "jiǔ"
+    ],
+    "gloss": "long (time)"
+  },
+  "处": {
+    "py": [
+      "chù",
+      "chǔ"
+    ],
+    "gloss": "place; to deal with"
+  },
+  "被": {
+    "py": [
+      "bèi"
+    ],
+    "gloss": "by (passive); quilt"
+  },
+  "丢": {
+    "py": [
+      "diū"
+    ],
+    "gloss": "to lose"
+  },
+  "急": {
+    "py": [
+      "jí"
+    ],
+    "gloss": "anxious; urgent"
+  },
+  "突": {
+    "py": [
+      "tū"
+    ],
+    "gloss": "sudden"
+  },
+  "又": {
+    "py": [
+      "yòu"
+    ],
+    "gloss": "again; also"
+  },
+  "马": {
+    "py": [
+      "mǎ"
+    ],
+    "gloss": "horse"
+  },
+  "害": {
+    "py": [
+      "hài"
+    ],
+    "gloss": "harm"
+  },
+  "怕": {
+    "py": [
+      "pà"
+    ],
+    "gloss": "to fear"
+  },
+  "银": {
+    "py": [
+      "yín"
+    ],
+    "gloss": "silver"
+  },
+  "行": {
+    "py": [
+      "xíng",
+      "háng"
+    ],
+    "gloss": "to go; to be OK; row, firm (háng)"
+  },
+  "卡": {
+    "py": [
+      "kǎ",
+      "qiǎ"
+    ],
+    "gloss": "card"
+  },
+  "信": {
+    "py": [
+      "xìn"
+    ],
+    "gloss": "letter; to believe"
+  },
+  "码": {
+    "py": [
+      "mǎ"
+    ],
+    "gloss": "number, code"
+  },
+  "办": {
+    "py": [
+      "bàn"
+    ],
+    "gloss": "to do, to handle"
+  },
+  "法": {
+    "py": [
+      "fǎ"
+    ],
+    "gloss": "method; law"
+  },
+  "注": {
+    "py": [
+      "zhù"
+    ],
+    "gloss": "to pour; to concentrate"
+  },
+  "街": {
+    "py": [
+      "jiē"
+    ],
+    "gloss": "street"
+  },
+  "骑": {
+    "py": [
+      "qí"
+    ],
+    "gloss": "to ride"
+  },
+  "辆": {
+    "py": [
+      "liàng"
+    ],
+    "gloss": "(measure word for vehicles)"
+  },
+  "汽": {
+    "py": [
+      "qì"
+    ],
+    "gloss": "steam, gas"
+  },
+  "全": {
+    "py": [
+      "quán"
+    ],
+    "gloss": "whole; complete"
+  },
+  "或": {
+    "py": [
+      "huò"
+    ],
+    "gloss": "or"
+  },
+  "者": {
+    "py": [
+      "zhě"
+    ],
+    "gloss": "one who; (suffix)"
+  },
+  "向": {
+    "py": [
+      "xiàng"
+    ],
+    "gloss": "towards"
+  },
+  "感": {
+    "py": [
+      "gǎn"
+    ],
+    "gloss": "to feel"
+  },
+  "冒": {
+    "py": [
+      "mào"
+    ],
+    "gloss": "to emit; to risk"
+  },
+  "烧": {
+    "py": [
+      "shāo"
+    ],
+    "gloss": "to burn; fever"
+  },
+  "检": {
+    "py": [
+      "jiǎn"
+    ],
+    "gloss": "to check"
+  },
+  "查": {
+    "py": [
+      "chá"
+    ],
+    "gloss": "to check, to look up"
+  },
+  "脸": {
+    "py": [
+      "liǎn"
+    ],
+    "gloss": "face"
+  },
+  "腿": {
+    "py": [
+      "tuǐ"
+    ],
+    "gloss": "leg"
+  },
+  "脚": {
+    "py": [
+      "jiǎo"
+    ],
+    "gloss": "foot"
+  },
+  "伞": {
+    "py": [
+      "sǎn"
+    ],
+    "gloss": "umbrella"
+  },
+  "刮": {
+    "py": [
+      "guā"
+    ],
+    "gloss": "to scrape; (of wind) to blow"
+  },
+  "风": {
+    "py": [
+      "fēng"
+    ],
+    "gloss": "wind"
+  },
+  "接": {
+    "py": [
+      "jiē"
+    ],
+    "gloss": "to receive; to meet, to pick up"
+  },
+  "护": {
+    "py": [
+      "hù"
+    ],
+    "gloss": "to protect"
+  },
+  "照": {
+    "py": [
+      "zhào"
+    ],
+    "gloss": "to shine; photo"
+  },
+  "聊": {
+    "py": [
+      "liáo"
+    ],
+    "gloss": "to chat"
+  },
+  "哭": {
+    "py": [
+      "kū"
+    ],
+    "gloss": "to cry"
+  },
+  "难": {
+    "py": [
+      "nán",
+      "nàn"
+    ],
+    "gloss": "difficult"
+  },
+  "助": {
+    "py": [
+      "zhù"
+    ],
+    "gloss": "to help"
+  },
+  "迎": {
+    "py": [
+      "yíng"
+    ],
+    "gloss": "to welcome"
+  },
+  "遇": {
+    "py": [
+      "yù"
+    ],
+    "gloss": "to meet, to encounter"
+  },
+  "像": {
+    "py": [
+      "xiàng"
+    ],
+    "gloss": "to resemble; image"
+  },
+  "刚": {
+    "py": [
+      "gāng"
+    ],
+    "gloss": "just"
+  },
+  "才": {
+    "py": [
+      "cái"
+    ],
+    "gloss": "only then; talent"
+  },
+  "句": {
+    "py": [
+      "jù"
+    ],
+    "gloss": "sentence"
+  },
+  "典": {
+    "py": [
+      "diǎn"
+    ],
+    "gloss": "standard work; dictionary"
+  },
+  "讲": {
+    "py": [
+      "jiǎng"
+    ],
+    "gloss": "to explain, to speak"
+  },
+  "清": {
+    "py": [
+      "qīng"
+    ],
+    "gloss": "clear"
+  },
+  "楚": {
+    "py": [
+      "chǔ"
+    ],
+    "gloss": "clear; pain"
+  },
+  "简": {
+    "py": [
+      "jiǎn"
+    ],
+    "gloss": "simple"
+  },
+  "单": {
+    "py": [
+      "dān"
+    ],
+    "gloss": "single; list"
+  },
+  "言": {
+    "py": [
+      "yán"
+    ],
+    "gloss": "speech, words"
+  },
+  "板": {
+    "py": [
+      "bǎn"
+    ],
+    "gloss": "board"
+  },
+  "铅": {
+    "py": [
+      "qiān"
+    ],
+    "gloss": "lead (metal)"
+  },
+  "复": {
+    "py": [
+      "fù"
+    ],
+    "gloss": "to repeat; again"
+  },
+  "练": {
+    "py": [
+      "liàn"
+    ],
+    "gloss": "to practise"
+  },
+  "答": {
+    "py": [
+      "dá",
+      "dā"
+    ],
+    "gloss": "to answer"
+  },
+  "级": {
+    "py": [
+      "jí"
+    ],
+    "gloss": "level, grade"
+  },
+  "容": {
+    "py": [
+      "róng"
+    ],
+    "gloss": "to hold; appearance"
+  },
+  "易": {
+    "py": [
+      "yì"
+    ],
+    "gloss": "easy; to change"
+  },
+  "成": {
+    "py": [
+      "chéng"
+    ],
+    "gloss": "to become; to succeed"
+  },
+  "绩": {
+    "py": [
+      "jì"
+    ],
+    "gloss": "achievement"
+  },
+  "数": {
+    "py": [
+      "shù",
+      "shǔ"
+    ],
+    "gloss": "number; to count (shǔ)"
+  },
+  "提": {
+    "py": [
+      "tí"
+    ],
+    "gloss": "to lift, to raise"
+  },
+  "平": {
+    "py": [
+      "píng"
+    ],
+    "gloss": "flat, level"
+  },
+  "越": {
+    "py": [
+      "yuè"
+    ],
+    "gloss": "to exceed; the more"
+  },
+  "极": {
+    "py": [
+      "jí"
+    ],
+    "gloss": "extreme"
+  },
+  "迟": {
+    "py": [
+      "chí"
+    ],
+    "gloss": "late"
+  },
+  "留": {
+    "py": [
+      "liú"
+    ],
+    "gloss": "to stay, to keep"
+  },
+  "惯": {
+    "py": [
+      "guàn"
+    ],
+    "gloss": "to be used to"
+  },
+  "化": {
+    "py": [
+      "huà"
+    ],
+    "gloss": "to change; -ise"
+  },
+  "世": {
+    "py": [
+      "shì"
+    ],
+    "gloss": "world; generation"
+  },
+  "界": {
+    "py": [
+      "jiè"
+    ],
+    "gloss": "boundary"
+  },
+  "活": {
+    "py": [
+      "huó"
+    ],
+    "gloss": "to live; alive"
+  },
+  "历": {
+    "py": [
+      "lì"
+    ],
+    "gloss": "to go through"
+  },
+  "史": {
+    "py": [
+      "shǐ"
+    ],
+    "gloss": "history"
+  },
+  "音": {
+    "py": [
+      "yīn"
+    ],
+    "gloss": "sound"
+  },
+  "声": {
+    "py": [
+      "shēng"
+    ],
+    "gloss": "sound, voice"
+  },
+  "耳": {
+    "py": [
+      "ěr"
+    ],
+    "gloss": "ear"
+  },
+  "趣": {
+    "py": [
+      "qù"
+    ],
+    "gloss": "interest"
+  },
+  "目": {
+    "py": [
+      "mù"
+    ],
+    "gloss": "eye; item"
+  },
+  "演": {
+    "py": [
+      "yǎn"
+    ],
+    "gloss": "to perform"
+  },
+  "朵": {
+    "py": [
+      "duǒ"
+    ],
+    "gloss": "(measure word for flowers)"
+  },
+  "图": {
+    "py": [
+      "tú"
+    ],
+    "gloss": "picture, map"
+  },
+  "报": {
+    "py": [
+      "bào"
+    ],
+    "gloss": "report; newspaper"
+  },
+  "纸": {
+    "py": [
+      "zhǐ"
+    ],
+    "gloss": "paper"
+  },
+  "闻": {
+    "py": [
+      "wén"
+    ],
+    "gloss": "to hear; news"
+  },
+  "故": {
+    "py": [
+      "gù"
+    ],
+    "gloss": "old; reason"
+  },
+  "页": {
+    "py": [
+      "yè"
+    ],
+    "gloss": "page"
+  },
+  "借": {
+    "py": [
+      "jiè"
+    ],
+    "gloss": "to borrow, to lend"
+  },
+  "段": {
+    "py": [
+      "duàn"
+    ],
+    "gloss": "section, passage"
+  },
+  "如": {
+    "py": [
+      "rú"
+    ],
+    "gloss": "as, like; if"
+  },
+  "春": {
+    "py": [
+      "chūn"
+    ],
+    "gloss": "spring"
+  },
+  "夏": {
+    "py": [
+      "xià"
+    ],
+    "gloss": "summer"
+  },
+  "秋": {
+    "py": [
+      "qiū"
+    ],
+    "gloss": "autumn"
+  },
+  "冬": {
+    "py": [
+      "dōng"
+    ],
+    "gloss": "winter"
+  },
+  "季": {
+    "py": [
+      "jì"
+    ],
+    "gloss": "season"
+  },
+  "阳": {
+    "py": [
+      "yáng"
+    ],
+    "gloss": "sun; yang"
+  },
+  "凉": {
+    "py": [
+      "liáng"
+    ],
+    "gloss": "cool"
+  },
+  "爬": {
+    "py": [
+      "pá"
+    ],
+    "gloss": "to climb, to crawl"
+  },
+  "山": {
+    "py": [
+      "shān"
+    ],
+    "gloss": "mountain"
+  },
+  "海": {
+    "py": [
+      "hǎi"
+    ],
+    "gloss": "sea"
+  },
+  "河": {
+    "py": [
+      "hé"
+    ],
+    "gloss": "river"
+  },
+  "船": {
+    "py": [
+      "chuán"
+    ],
+    "gloss": "boat"
+  },
+  "算": {
+    "py": [
+      "suàn"
+    ],
+    "gloss": "to calculate; to count as"
+  },
+  "决": {
+    "py": [
+      "jué"
+    ],
+    "gloss": "to decide"
+  },
+  "物": {
+    "py": [
+      "wù"
+    ],
+    "gloss": "thing"
+  },
+  "熊": {
+    "py": [
+      "xióng"
+    ],
+    "gloss": "bear"
+  },
+  "羊": {
+    "py": [
+      "yáng"
+    ],
+    "gloss": "sheep, goat"
+  },
+  "激": {
+    "py": [
+      "jī"
+    ],
+    "gloss": "to stir up"
+  },
+  "凌": {
+    "py": [
+      "líng"
+    ],
+    "gloss": "ice; to rise high"
+  },
+  "蓝": {
+    "py": [
+      "lán"
+    ],
+    "gloss": "blue"
+  },
+  "黄": {
+    "py": [
+      "huáng"
+    ],
+    "gloss": "yellow"
+  },
+  "嘴": {
+    "py": [
+      "zuǐ"
+    ],
+    "gloss": "mouth"
+  },
+  "锻": {
+    "py": [
+      "duàn"
+    ],
+    "gloss": "to forge"
+  },
+  "炼": {
+    "py": [
+      "liàn"
+    ],
+    "gloss": "to refine"
+  },
+  "健": {
+    "py": [
+      "jiàn"
+    ],
+    "gloss": "healthy, strong"
+  },
+  "康": {
+    "py": [
+      "kāng"
+    ],
+    "gloss": "healthy"
+  },
+  "员": {
+    "py": [
+      "yuán"
+    ],
+    "gloss": "member, person"
+  },
+  "赛": {
+    "py": [
+      "sài"
+    ],
+    "gloss": "contest"
+  },
+  "坚": {
+    "py": [
+      "jiān"
+    ],
+    "gloss": "firm"
+  },
+  "持": {
+    "py": [
+      "chí"
+    ],
+    "gloss": "to hold"
+  },
+  "假": {
+    "py": [
+      "jià",
+      "jiǎ"
+    ],
+    "gloss": "holiday (jià); false (jiǎ)"
+  },
+  "末": {
+    "py": [
+      "mò"
+    ],
+    "gloss": "end"
+  },
+  "宾": {
+    "py": [
+      "bīn"
+    ],
+    "gloss": "guest"
+  },
+  "胖": {
+    "py": [
+      "pàng"
+    ],
+    "gloss": "fat"
+  },
+  "瘦": {
+    "py": [
+      "shòu"
+    ],
+    "gloss": "thin"
+  },
+  "羽": {
+    "py": [
+      "yǔ"
+    ],
+    "gloss": "feather"
+  },
+  "毛": {
+    "py": [
+      "máo"
+    ],
+    "gloss": "hair, fur; 10 cents"
+  },
+  "需": {
+    "py": [
+      "xū"
+    ],
+    "gloss": "to need"
+  },
+  "应": {
+    "py": [
+      "yīng",
+      "yìng"
+    ],
+    "gloss": "should; to respond"
+  },
+  "该": {
+    "py": [
+      "gāi"
+    ],
+    "gloss": "should"
+  },
+  "必": {
+    "py": [
+      "bì"
+    ],
+    "gloss": "must"
+  },
+  "须": {
+    "py": [
+      "xū"
+    ],
+    "gloss": "must"
+  },
+  "愿": {
+    "py": [
+      "yuàn"
+    ],
+    "gloss": "to wish, to be willing"
+  },
+  "终": {
+    "py": [
+      "zhōng"
+    ],
+    "gloss": "end"
+  },
+  "于": {
+    "py": [
+      "yú"
+    ],
+    "gloss": "in, at"
+  },
+  "而": {
+    "py": [
+      "ér"
+    ],
+    "gloss": "and; but"
+  },
+  "且": {
+    "py": [
+      "qiě"
+    ],
+    "gloss": "moreover"
+  },
+  "饿": {
+    "py": [
+      "è"
+    ],
+    "gloss": "hungry"
+  },
+  "饱": {
+    "py": [
+      "bǎo"
+    ],
+    "gloss": "full (after eating)"
+  },
+  "渴": {
+    "py": [
+      "kě"
+    ],
+    "gloss": "thirsty"
+  },
+  "尝": {
+    "py": [
+      "cháng"
+    ],
+    "gloss": "to taste"
+  },
+  "鲜": {
+    "py": [
+      "xiān"
+    ],
+    "gloss": "fresh"
+  },
+  "甜": {
+    "py": [
+      "tián"
+    ],
+    "gloss": "sweet"
+  },
+  "香": {
+    "py": [
+      "xiāng"
+    ],
+    "gloss": "fragrant"
+  },
+  "蕉": {
+    "py": [
+      "jiāo"
+    ],
+    "gloss": "banana plant"
+  },
+  "瓜": {
+    "py": [
+      "guā"
+    ],
+    "gloss": "melon"
+  },
+  "斤": {
+    "py": [
+      "jīn"
+    ],
+    "gloss": "jin (half a kilo)"
+  },
+  "角": {
+    "py": [
+      "jiǎo"
+    ],
+    "gloss": "horn; corner; 10 cents"
+  },
+  "共": {
+    "py": [
+      "gòng"
+    ],
+    "gloss": "together; total"
+  },
+  "差": {
+    "py": [
+      "chà",
+      "chā"
+    ],
+    "gloss": "to be short of; poor"
+  },
+  "除": {
+    "py": [
+      "chú"
+    ],
+    "gloss": "to remove; except"
+  },
+  "饮": {
+    "py": [
+      "yǐn"
+    ],
+    "gloss": "to drink"
+  },
+  "料": {
+    "py": [
+      "liào"
+    ],
+    "gloss": "material"
+  },
+  "矿": {
+    "py": [
+      "kuàng"
+    ],
+    "gloss": "mine; mineral"
+  },
+  "泉": {
+    "py": [
+      "quán"
+    ],
+    "gloss": "spring (of water)"
+  },
+  "啤": {
+    "py": [
+      "pí"
+    ],
+    "gloss": "beer"
+  },
+  "糖": {
+    "py": [
+      "táng"
+    ],
+    "gloss": "sugar, sweets"
+  },
+  "糕": {
+    "py": [
+      "gāo"
+    ],
+    "gloss": "cake"
+  },
+  "瓶": {
+    "py": [
+      "píng"
+    ],
+    "gloss": "bottle"
+  },
+  "衬": {
+    "py": [
+      "chèn"
+    ],
+    "gloss": "lining"
+  },
+  "衫": {
+    "py": [
+      "shān"
+    ],
+    "gloss": "shirt"
+  },
+  "裙": {
+    "py": [
+      "qún"
+    ],
+    "gloss": "skirt"
+  },
+  "短": {
+    "py": [
+      "duǎn"
+    ],
+    "gloss": "short"
+  },
+  "鞋": {
+    "py": [
+      "xié"
+    ],
+    "gloss": "shoe"
+  },
+  "双": {
+    "py": [
+      "shuāng"
+    ],
+    "gloss": "pair; double"
+  },
+  "合": {
+    "py": [
+      "hé"
+    ],
+    "gloss": "to join; to fit"
+  },
+  "适": {
+    "py": [
+      "shì"
+    ],
+    "gloss": "to suit"
+  },
+  "更": {
+    "py": [
+      "gèng",
+      "gēng"
+    ],
+    "gloss": "even more"
+  },
+  "较": {
+    "py": [
+      "jiào"
+    ],
+    "gloss": "to compare; relatively"
+  },
+  "种": {
+    "py": [
+      "zhǒng",
+      "zhòng"
+    ],
+    "gloss": "kind, type; to plant (zhòng)"
+  },
+  "选": {
+    "py": [
+      "xuǎn"
+    ],
+    "gloss": "to choose"
+  },
+  "择": {
+    "py": [
+      "zé"
+    ],
+    "gloss": "to choose"
+  },
+  "满": {
+    "py": [
+      "mǎn"
+    ],
+    "gloss": "full"
+  },
+  "求": {
+    "py": [
+      "qiú"
+    ],
+    "gloss": "to ask for"
+  },
+  "其": {
+    "py": [
+      "qí"
+    ],
+    "gloss": "its, their; that"
+  },
+  "般": {
+    "py": [
+      "bān"
+    ],
+    "gloss": "kind, sort"
+  },
+  "特": {
+    "py": [
+      "tè"
+    ],
+    "gloss": "special"
+  },
+  "主": {
+    "py": [
+      "zhǔ"
+    ],
+    "gloss": "main; master"
+  },
+  "重": {
+    "py": [
+      "zhòng",
+      "chóng"
+    ],
+    "gloss": "heavy; important"
+  },
+  "实": {
+    "py": [
+      "shí"
+    ],
+    "gloss": "real, solid"
+  },
+  "挺": {
+    "py": [
+      "tǐng"
+    ],
+    "gloss": "quite; straight"
+  },
+  "总": {
+    "py": [
+      "zǒng"
+    ],
+    "gloss": "always; total"
+  },
+  "概": {
+    "py": [
+      "gài"
+    ],
+    "gloss": "general"
+  },
+  "南": {
+    "py": [
+      "nán"
+    ],
+    "gloss": "south"
+  },
+  "根": {
+    "py": [
+      "gēn"
+    ],
+    "gloss": "root"
+  },
+  "据": {
+    "py": [
+      "jù"
+    ],
+    "gloss": "according to"
+  },
+  "遍": {
+    "py": [
+      "biàn"
+    ],
+    "gloss": "all over; time (occurrence)"
+  },
+  "乎": {
+    "py": [
+      "hū"
+    ],
+    "gloss": "(particle)"
+  },
+  "结": {
+    "py": [
+      "jié",
+      "jiē"
+    ],
+    "gloss": "to tie; to end"
+  },
+  "婚": {
+    "py": [
+      "hūn"
+    ],
+    "gloss": "marriage"
+  },
+  "叔": {
+    "py": [
+      "shū"
+    ],
+    "gloss": "uncle"
+  },
+  "阿": {
+    "py": [
+      "ā"
+    ],
+    "gloss": "(prefix for names and kin)"
+  },
+  "姨": {
+    "py": [
+      "yí"
+    ],
+    "gloss": "aunt"
+  },
+  "轻": {
+    "py": [
+      "qīng"
+    ],
+    "gloss": "light"
+  },
+  "片": {
+    "py": [
+      "piàn"
+    ],
+    "gloss": "slice, flat piece"
+  },
+  "相": {
+    "py": [
+      "xiāng",
+      "xiàng"
+    ],
+    "gloss": "each other; appearance (xiàng)"
+  },
+  "理": {
+    "py": [
+      "lǐ"
+    ],
+    "gloss": "reason; to manage"
+  },
+  "议": {
+    "py": [
+      "yì"
+    ],
+    "gloss": "to discuss"
+  },
+  "务": {
+    "py": [
+      "wù"
+    ],
+    "gloss": "affair, task"
+  },
+  "束": {
+    "py": [
+      "shù"
+    ],
+    "gloss": "to bind; bundle"
+  },
+  "解": {
+    "py": [
+      "jiě"
+    ],
+    "gloss": "to untie, to explain"
+  },
+  "展": {
+    "py": [
+      "zhǎn"
+    ],
+    "gloss": "to unfold"
+  },
+  "参": {
+    "py": [
+      "cān"
+    ],
+    "gloss": "to take part"
+  },
+  "加": {
+    "py": [
+      "jiā"
+    ],
+    "gloss": "to add"
+  },
+  "当": {
+    "py": [
+      "dāng",
+      "dàng"
+    ],
+    "gloss": "should; to act as; just at"
+  },
+  "顾": {
+    "py": [
+      "gù"
+    ],
+    "gloss": "to look after"
+  },
+  "担": {
+    "py": [
+      "dān"
+    ],
+    "gloss": "to carry; to take on"
+  },
+  "奇": {
+    "py": [
+      "qí"
+    ],
+    "gloss": "strange"
+  },
+  "怪": {
+    "py": [
+      "guài"
+    ],
+    "gloss": "strange"
+  },
+  "育": {
+    "py": [
+      "yù"
+    ],
+    "gloss": "to raise; education"
+  },
+  "努": {
+    "py": [
+      "nǔ"
+    ],
+    "gloss": "to exert"
+  },
+  "力": {
+    "py": [
+      "lì"
+    ],
+    "gloss": "strength"
+  },
+  "礼": {
+    "py": [
+      "lǐ"
+    ],
+    "gloss": "ceremony; gift"
+  },
+  "邮": {
+    "py": [
+      "yóu"
+    ],
+    "gloss": "post"
+  },
+  "封": {
+    "py": [
+      "fēng"
+    ],
+    "gloss": "(measure word for letters); to seal"
+  },
+  "受": {
+    "py": [
+      "shòu"
+    ],
+    "gloss": "to receive; to bear"
+  },
+  "响": {
+    "py": [
+      "xiǎng"
+    ],
+    "gloss": "to sound"
+  },
+  "聪": {
+    "py": [
+      "cōng"
+    ],
+    "gloss": "clever"
+  },
+  "咱": {
+    "py": [
+      "zán"
+    ],
+    "gloss": "we (including you)"
+  },
+  "戏": {
+    "py": [
+      "xì"
+    ],
+    "gloss": "play, drama"
+  },
+  "拍": {
+    "py": [
+      "pāi"
+    ],
+    "gloss": "to pat; to take (a photo)"
+  },
+  "初": {
+    "py": [
+      "chū"
+    ],
+    "gloss": "beginning"
+  },
+  "刻": {
+    "py": [
+      "kè"
+    ],
+    "gloss": "quarter (of an hour); to carve"
+  },
+  "变": {
+    "py": [
+      "biàn"
+    ],
+    "gloss": "to change"
+  },
+  "矮": {
+    "py": [
+      "ǎi"
+    ],
+    "gloss": "short (not tall)"
   }
 }

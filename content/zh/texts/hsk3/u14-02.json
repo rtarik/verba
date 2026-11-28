@@ -1,0 +1,49 @@
+{
+  "id": "hsk3-u14-02-mai-shui-guo",
+  "level": "HSK3",
+  "unit": 14,
+  "order": 2,
+  "title": "买水果",
+  "titleEn": "Buying fruit",
+  "blurbEn": "Prices by the jin, kuai and mao: shopping at the fruit stall.",
+  "grammarRefs": [
+    "budan-erqie",
+    "prices"
+  ],
+  "body": "超市 旁边 有 一 个 水果 店 。 这里 的 水果 不但 新鲜 ， 而且 便宜 。 在 这 个 店 里 ， 谁 先 来 ， 谁 先 买 。\n\n我 问 ： “ 香蕉 多少 钱 一 斤 ？ ” 卖 水果 的 人 说 ： “ 三 块 五 毛 一 斤 。 ” 在 中国 ， 水果 都 是 一 斤 一 斤 卖 的 。 一 斤 是 半 公斤 。\n\n西瓜 呢 ？ 西瓜 两 块 钱 一 斤 。 我 买 了 一 个 大 西瓜 ， 差不多 有 十 斤 。\n\n除了 香蕉 和 西瓜 以外 ， 我 还 买 了 一些 苹果 。 这些 苹果 看 上去 个个 都 很 大 。 他 说 ： “ 一共 四十八 块 六 毛 。 ” 一 块 是 十 毛 ， 毛 也 叫 角 ， 所以 也 可以 说 四十八 块 六 角 。\n\n我 给 了 他 四十 块 ， 他 说 ： “ 还 差 八 块 六 。 ” 我 又 给 了 他 十 块 ， 他 给 了 我 一 块 四 。 这么 多 水果 ， 我 一 个 人 拿 不 动 ， 就 给 妈妈 打电话 ： “ 妈妈 ， 你 能 来 帮 我 吗 ？ ”",
+  "translationEn": "Next to the supermarket there’s a fruit shop. The fruit there is not only fresh, it’s cheap too. In this shop, whoever comes first gets served first.\n\nI asked: \"How much are bananas a jin?\" The man selling fruit said: \"Three fifty a jin.\" In China fruit is always sold by the jin. A jin is half a kilo.\n\nAnd watermelon? Two yuan a jin. I bought a big one, about ten jin.\n\nApart from bananas and watermelon, I bought some apples too. They look big, every one of them. He said: \"That’s 48.60 altogether.\" One kuai is ten mao, and mao is also called jiao, so you can also say forty-eight kuai six jiao.\n\nI gave him forty, and he said: \"You’re still 8.60 short.\" I gave him another ten, and he gave me 1.40 back. With so much fruit, I couldn’t carry it all on my own, so I phoned Mum: \"Mum, can you come and help me?\"",
+  "newLemmas": [
+    "香蕉",
+    "斤",
+    "毛",
+    "公斤",
+    "西瓜",
+    "差不多",
+    "除了",
+    "以外",
+    "个个",
+    "一共",
+    "角",
+    "差"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "多少 钱 一 斤",
+      "gloss": "how much a jin"
+    },
+    {
+      "s": "除了 香蕉 和 西瓜 以外",
+      "gloss": "apart from bananas and watermelon"
+    },
+    {
+      "s": "拿 不 动",
+      "gloss": "can’t carry (it all)",
+      "note": "Verb + 不动: too heavy to move."
+    },
+    {
+      "s": "看 上去",
+      "gloss": "looks, seems (at a glance)"
+    }
+  ]
+}

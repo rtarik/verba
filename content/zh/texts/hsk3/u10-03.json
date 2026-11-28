@@ -1,0 +1,41 @@
+{
+  "id": "hsk3-u10-03-xin-jia",
+  "level": "HSK3",
+  "unit": 10,
+  "order": 3,
+  "title": "新家里的东西",
+  "titleEn": "Things for the new flat",
+  "blurbEn": "A fridge, a sofa, and lights out: 把 with 进, 上 and 了.",
+  "grammarRefs": [
+    "ba",
+    "result-complements-2"
+  ],
+  "body": "新 家 里 的 东西 不 多 ， 我们 买 了 很 多 新 东西 。\n\n爸爸 买 了 一 个 大 冰箱 。 我们 把 水果 、 鸡蛋 和 牛奶 都 放 进 冰箱 里 。 我 最 喜欢 喝 冰 水 ， 冰箱 里 有 很 多 冰 。\n\n北京 的 七 月 非常 热 ， 所以 妈妈 买 了 空调 。 卫生间 里 有 一 个 新 洗衣机 。 我们 还 买 了 一 个 大 沙发 ， 晚上 我们 一起 坐 在 沙发 上 看 电视 。\n\n很 多 箱子 还 没 打开 。 弟弟 问 ： “ 这些 箱子 里 有 什么 ？ ” 妈妈 说 ： “ 有 不 常用 的 东西 ， 也 有 很 有用 的 东西 。 ”\n\n睡觉 前 ， 爸爸 说 ： “ 把 灯 关 了 ， 也 把 空调 关 上 。 电 很 贵 ！ ” 我 说 ： “ 好 ， 我 也 把 手机 关机 。 ” 早上 我 一 开机 ， 就 看见 李月 给 我 打 了 三 次 电话 。",
+  "translationEn": "There isn’t much in the new flat yet, so we’ve bought lots of new things.\n\nDad bought a big fridge. We put the fruit, the eggs and the milk into it. I love iced water best, and there’s lots of ice in the fridge.\n\nBeijing is very hot in July, so Mum bought air conditioning. In the bathroom there’s a new washing machine. We also bought a big sofa, and in the evenings we all sit on it and watch television.\n\nLots of boxes still haven’t been opened. My little brother asks: \"What’s in these boxes?\" Mum says: \"Things we don’t use much, and some very useful things too.\"\n\nBefore bed Dad says: \"Turn off the lights, and switch off the air conditioning too. Electricity is expensive!\" I say: \"OK, and I’ll switch off my phone.\" In the morning, as soon as I switch it on, I see Li Yue has called me three times.",
+  "newLemmas": [
+    "冰箱",
+    "冰",
+    "空调",
+    "卫生间",
+    "洗衣机",
+    "沙发",
+    "常用",
+    "有用",
+    "灯",
+    "关",
+    "电",
+    "关机",
+    "开机"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "放 进 冰箱 里",
+      "gloss": "put into the fridge"
+    },
+    {
+      "s": "把 空调 关 上",
+      "gloss": "switch off the air conditioning"
+    }
+  ]
+}

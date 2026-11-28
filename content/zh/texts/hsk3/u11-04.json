@@ -1,0 +1,42 @@
+{
+  "id": "hsk3-u11-04-gan-mao",
+  "level": "HSK3",
+  "unit": 11,
+  "order": 4,
+  "title": "我感冒了",
+  "titleEn": "I’ve caught a cold",
+  "blurbEn": "A temperature, a doctor and a check-up: the body and feeling unwell.",
+  "grammarRefs": [
+    "bei",
+    "result-complements-2"
+  ],
+  "body": "上 个 星期 ， 我 感冒 了 。 早上 起来 ， 我 头 疼 ， 脸 是 红色 的 ， 还 发烧 。 妈妈 说 ： “ 你 发烧 了 ， 我们 去 医院 吧 。 ” 我 就 被 妈妈 带 到 了 医院 。\n\n医院 里 病人 很 多 。 医生 给 我 检查 了 一下 ， 说 ： “ 是 感冒 ， 不用 住院 。 回 家 多 喝 水 ， 多 睡觉 。 ” 我 的 腿 和 脚 也 很 疼 ， 医生 说 这 是 因为 发烧 。\n\n在 医院 ， 我 看见 了 爷爷 的 一 个 朋友 。 他 上 个 月 住院 了 ， 今天 出院 。 他 的 头发 都 白 了 ， 但是 身体 还 很 好 。\n\n医生 还 查 了 我 的 身高 ： 一 米 七 。 妈妈 说 ： “ 你 比 去年 高 了 ！ ” 我 也 很 高兴 。\n\n回 家 以后 ， 我 睡 了 一 天 。 两 天 以后 ， 我 的 感冒 就 好 了 。",
+  "translationEn": "Last week I caught a cold. When I got up in the morning my head hurt, my face was red, and I had a temperature. Mum said: \"You’ve got a fever; let’s go to the hospital.\" So Mum took me to the hospital.\n\nThe hospital was full of patients. The doctor examined me and said: \"It’s a cold; you don’t need to stay in. Go home, drink plenty of water and sleep a lot.\" My legs and feet hurt too; the doctor said that was the fever.\n\nAt the hospital I saw a friend of Grandpa’s. He went into hospital last month and was leaving today. His hair is all white, but he’s still in good health.\n\nThe doctor also measured my height: 1.70 m. Mum said: \"You’re taller than last year!\" I was pleased too.\n\nWhen we got home I slept all day. Two days later my cold was gone.",
+  "newLemmas": [
+    "感冒",
+    "脸",
+    "发烧",
+    "病人",
+    "检查",
+    "不用",
+    "住院",
+    "腿",
+    "脚",
+    "出院",
+    "头发",
+    "查",
+    "身高",
+    "米"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "被 妈妈 带 到 了 医院",
+      "gloss": "was taken to the hospital by Mum"
+    },
+    {
+      "s": "一 米 七",
+      "gloss": "1.70 metres"
+    }
+  ]
+}

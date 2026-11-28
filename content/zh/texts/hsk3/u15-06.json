@@ -1,0 +1,62 @@
+{
+  "id": "hsk3-u15-06-wo-de-bian-hua",
+  "level": "HSK3",
+  "unit": 15,
+  "order": 6,
+  "title": "我的变化",
+  "titleEn": "How I’ve changed",
+  "blurbEn": "Looking back over three years. Unit 15, and HSK 3, put together.",
+  "grammarRefs": [
+    "question-words-any",
+    "separable-verbs",
+    "dui-laishuo"
+  ],
+  "body": "前年 ， 我 刚 上 初中 的 时候 ， 我 个子 很 矮 ， 中文 什么 都 不 会 说 ， 在 学校 谁 都 不 认识 。\n\n现在 我 变 了 很 多 。 我 不 矮 了 ， 我 的 中文 成绩 也 变 得 越来越 好 。 朋友 很 多 ， 身边 一直 有 人 。 爸爸 说 ： “ 你 变成 了 一 个 大人 ！ ”\n\n小时候 ， 我 想 做 一 个 画家 。 现在 ， 我 更 喜欢 拍照 ， 什么 地方 都 想 去 ， 什么 东西 都 想 照 。 上 个 星期六 ， 下午 三 点 一 刻 ， 我 在 一 张 大 画 面前 站 了 很 久 ， 照 了 很 多 照片 。 以前 我 照 的 照片 不 怎么样 ， 现在 好 多 了 。\n\n大卫 学 中文 的 方法 也 很 好 。 他 每 天 都 写 新 词 ， 每 个 词 写 三 遍 ， 直到 晚上 十 点 ， 他 还 在 写 。 他 说 ： “ 学 语言 没有 别的 方法 ， 只有 每 天 学 ， 坚持 下去 。 ”\n\n三 年 的 变化 真 大 啊 ！ 对 我 来 说 ， 这 三 年 是 最 好 的 三 年 。",
+  "translationEn": "The year before last, when I had just started lower secondary school, I was short, I couldn’t say anything in Chinese, and I didn’t know anybody at school.\n\nI’ve changed a lot since then. I’m not short any more, and my Chinese marks keep getting better. I have lots of friends, and there’s always someone around. Dad says: \"You’ve become a grown-up!\"\n\nAs a child I wanted to be a painter. Now I prefer taking photos: I want to go everywhere and photograph everything. Last Saturday, at a quarter past three, I stood in front of a big painting for ages and took lots of photos. The photos I used to take weren’t much good; now they’re much better.\n\nDavid’s way of learning Chinese is good too. He writes new words every day, each one three times; at ten at night he’s still writing. He says: \"There’s no other way to learn a language: you just study every day, and keep going.\"\n\nWhat a change in three years! For me, these have been the best three years.",
+  "newLemmas": [
+    "前年",
+    "初中",
+    "矮",
+    "变",
+    "身边",
+    "变成",
+    "大人",
+    "画家",
+    "拍照",
+    "刻",
+    "面前",
+    "方法",
+    "直到",
+    "变化"
+  ],
+  "glosses": {
+    "画": {
+      "lemma": "画",
+      "gloss": "painting, picture",
+      "pos": "noun",
+      "py": "huà"
+    }
+  },
+  "phrases": [
+    {
+      "s": "什么 都 不 会 说",
+      "gloss": "couldn’t say anything"
+    },
+    {
+      "s": "谁 都 不 认识",
+      "gloss": "didn’t know anybody"
+    },
+    {
+      "s": "三 点 一 刻",
+      "gloss": "a quarter past three"
+    },
+    {
+      "s": "坚持 下去",
+      "gloss": "keep going"
+    },
+    {
+      "s": "不 怎么样",
+      "gloss": "not much good"
+    }
+  ]
+}

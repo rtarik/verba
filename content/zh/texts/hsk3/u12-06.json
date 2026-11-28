@@ -1,0 +1,53 @@
+{
+  "id": "hsk3-u12-06-tu-shu-guan",
+  "level": "HSK3",
+  "unit": 12,
+  "order": 6,
+  "title": "学校的图书馆",
+  "titleEn": "The school library",
+  "blurbEn": "Paper books or e-books? Unit 12 put together.",
+  "grammarRefs": [
+    "potential-complements",
+    "yue-lai-yue"
+  ],
+  "body": "我们 的 校园 里 有 一 个 很 大 的 图书馆 。 图书馆 里 书 很 多 ， 也 有 很 多 报纸 。 我 常 去 那儿 借 书 。\n\n今天 ， 我 借 了 一 本 名人 的 故事 。 这 本 书 有 三百 多 页 ， 我 一 个 星期 看 得 完 吗 ？ 我 觉得 看 得 完 。 书 里 有 一 段 话 ， 我 非常 喜欢 ， 我 把 它 写 在 了 笔记本 上 。\n\n我们 的 校长 也 常 来 图书馆 。 他 每 天 早上 都 在 这里 看 报纸 ， 看 新闻 。\n\n现在 ， 看 纸 书 的 同学 越来越 少 了 ， 很 多 人 用 手机 看 电子书 。 但是 校长 说 ： “ 我 还是 喜欢 纸 书 。 手机 上 的 字 太 小 ， 我 看 不 清楚 ！ ”\n\n我 觉得 电子书 也 很 好 ， 很 方便 。 但是 我 最 喜欢 在 安静 的 图书馆 里 看 书 。",
+  "translationEn": "There’s a big library in our school grounds. It has lots of books, and lots of newspapers too. I often go there to borrow books.\n\nToday I borrowed a book of stories about famous people. It has over three hundred pages: can I finish it in a week? I think I can. There’s a passage in it I really like, and I copied it into my notebook.\n\nOur headteacher often comes to the library too. Every morning he reads the newspapers here and catches up on the news.\n\nThese days fewer and fewer students read paper books; lots of people read e-books on their phones. But the headteacher says: \"I still like paper books. The characters on a phone are too small: I can’t see them clearly!\"\n\nI think e-books are good too, and very convenient. But what I like best is reading in the quiet of the library.",
+  "newLemmas": [
+    "校园",
+    "图书馆",
+    "报纸",
+    "常",
+    "借",
+    "名人",
+    "故事",
+    "页",
+    "段",
+    "校长",
+    "新闻",
+    "纸",
+    "电子书"
+  ],
+  "glosses": {
+    "还是": {
+      "lemma": "还是",
+      "gloss": "still",
+      "pos": "adverb",
+      "py": "hái shi"
+    }
+  },
+  "phrases": [
+    {
+      "s": "看 得 完",
+      "at": 47,
+      "gloss": "can finish reading"
+    },
+    {
+      "s": "越来越 少",
+      "gloss": "fewer and fewer"
+    },
+    {
+      "s": "看 不 清楚",
+      "gloss": "can’t see clearly"
+    }
+  ]
+}

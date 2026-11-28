@@ -205,20 +205,34 @@
         "先…再…然后"
       ],
       "summaryEn": "Doing things to things: the 把 sentence.",
-      "textIds": []
+      "textIds": [
+        "hsk3-u10-01-ba-fang-jian-da-sao-gan-jing",
+        "hsk3-u10-02-ban-jia",
+        "hsk3-u10-03-xin-jia",
+        "hsk3-u10-04-wan-fan",
+        "hsk3-u10-05-hua-yuan",
+        "hsk3-u10-06-jiu-dong-xi"
+      ]
     },
     {
       "unit": 11,
       "level": "HSK3",
-      "title": "我的手机被偷了",
-      "titleEn": "My phone was stolen",
+      "title": "我的手机丢了",
+      "titleEn": "I’ve lost my phone",
       "focus": [
         "被 passive",
         "又…又",
         "一边…一边"
       ],
       "summaryEn": "Things that happen to you.",
-      "textIds": []
+      "textIds": [
+        "hsk3-u11-01-shou-ji-diu-le",
+        "hsk3-u11-02-zai-yin-hang",
+        "hsk3-u11-03-qi-zi-xing-che",
+        "hsk3-u11-04-gan-mao",
+        "hsk3-u11-05-fei-ji-wan-dian",
+        "hsk3-u11-06-nan-guo-de-yi-tian"
+      ]
     },
     {
       "unit": 12,
@@ -231,7 +245,14 @@
         "越来越 and 越…越"
       ],
       "summaryEn": "What you can and cannot manage.",
-      "textIds": []
+      "textIds": [
+        "hsk3-u12-01-ting-de-dong-ma",
+        "hsk3-u12-02-zhong-wen-ke",
+        "hsk3-u12-03-cheng-ji",
+        "hsk3-u12-04-liu-xue-sheng",
+        "hsk3-u12-05-yin-yue-wan-hui",
+        "hsk3-u12-06-tu-shu-guan"
+      ]
     },
     {
       "unit": 13,
@@ -245,7 +266,14 @@
         "为了"
       ],
       "summaryEn": "Conditions and purposes.",
-      "textIds": []
+      "textIds": [
+        "hsk3-u13-01-ru-guo-ming-tian-xia-yu",
+        "hsk3-u13-02-qu-pa-shan",
+        "hsk3-u13-03-dong-wu-yuan",
+        "hsk3-u13-04-duan-lian-shen-ti",
+        "hsk3-u13-05-fang-jia-le",
+        "hsk3-u13-06-ma-ma-de-hua"
+      ]
     },
     {
       "unit": 14,
@@ -259,7 +287,14 @@
         "一点儿也不"
       ],
       "summaryEn": "Adding, excepting and comparing.",
-      "textIds": []
+      "textIds": [
+        "hsk3-u14-01-bu-dan-hao-chi",
+        "hsk3-u14-02-mai-shui-guo",
+        "hsk3-u14-03-he-shen-me",
+        "hsk3-u14-04-mai-yi-fu",
+        "hsk3-u14-05-na-ge-geng-hao",
+        "hsk3-u14-06-zhong-guo-cai"
+      ]
     },
     {
       "unit": 15,
@@ -273,7 +308,14 @@
         "reading Chinese place names: 东 南 西 北"
       ],
       "summaryEn": "Opinions and plans. Finishes HSK 3.",
-      "textIds": []
+      "textIds": [
+        "hsk3-u15-01-dong-nan-xi-bei",
+        "hsk3-u15-02-jian-mian",
+        "hsk3-u15-03-ba-ba-de-gong-zuo",
+        "hsk3-u15-04-dui-wo-lai-shuo",
+        "hsk3-u15-05-li-wu",
+        "hsk3-u15-06-wo-de-bian-hua"
+      ]
     },
     {
       "unit": 16,

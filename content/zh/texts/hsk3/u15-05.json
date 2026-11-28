@@ -1,0 +1,52 @@
+{
+  "id": "hsk3-u15-05-li-wu",
+  "level": "HSK3",
+  "unit": 15,
+  "order": 5,
+  "title": "送给大卫的礼物",
+  "titleEn": "A present for David",
+  "blurbEn": "David is going home: a gift, a letter, and an email address.",
+  "grammarRefs": [
+    "question-words-any",
+    "dui-laishuo"
+  ],
+  "body": "下 个 月 ， 大卫 得 回 英国 了 。 我们 要 分开 了 ， 我 很 难过 。\n\n李月 说 ： “ 咱们 给 大卫 买 一 个 礼物 吧 ！ ” 我们 想 了 很 久 ： 买 什么 呢 ？ 李月 说 了 七 八 个 礼物 ， 我 都 觉得 不 好 。 大卫 很 聪明 ， 也 喜欢 玩 游戏 ， 什么 游戏 都 玩 。 最后 ， 我们 决定 送 他 一 本 有关 中国 历史 的 书 ， 还 给 他 写 了 一 封 信 。\n\n大卫 收到 礼物 ， 高兴 极 了 。 他 说 ： “ 来 中国 以后 ， 我 受到 了 很 多 帮助 ， 也 得到 了 很 多 好 朋友 。 我 受 你们 的 影响 很 大 。 对 我 来 说 ， 你们 就 是 我 的 家人 。 ”\n\n他 还 说 ： “ 回 英国 以后 ， 我 每 个 星期 都 会 给 你们 发 邮件 。 这 是 我 的 邮箱 ， 别 忘 了 ！ ” 我 说 ： “ 你 什么 时候 来 中国 ， 都 要 告诉 我们 ！ ”",
+  "translationEn": "Next month David has to go back to Britain. We’ll be apart, and I’m sad.\n\nLi Yue said: \"Let’s buy David a present!\" We thought for ages: what should we buy? Li Yue suggested seven or eight presents, but I didn’t think any of them were good. David is clever and loves games; he’ll play any game at all. In the end we decided to give him a book about Chinese history, and we wrote him a letter too.\n\nDavid was thrilled with the present. He said: \"Since coming to China I’ve had so much help, and made so many good friends. You’ve had a big influence on me. For me, you’re family.\"\n\nHe also said: \"When I’m back in Britain I’ll email you every week. Here’s my email address: don’t forget it!\" I said: \"Whenever you come to China, you have to tell us!\"",
+  "newLemmas": [
+    "分开",
+    "咱们",
+    "礼物",
+    "聪明",
+    "游戏",
+    "有关",
+    "封",
+    "信",
+    "收到",
+    "受到",
+    "得到",
+    "受",
+    "影响",
+    "发",
+    "邮件",
+    "邮箱"
+  ],
+  "glosses": {
+    "得": {
+      "lemma": "得",
+      "gloss": "must, have to",
+      "pos": "verb",
+      "py": "děi",
+      "note": "Read děi, 得 before a verb means \"have to\", as in 我得走了. It is spoken and informal."
+    }
+  },
+  "phrases": [
+    {
+      "s": "什么 游戏 都 玩",
+      "gloss": "plays any game at all"
+    },
+    {
+      "s": "什么 时候 来 中国 ， 都",
+      "gloss": "whenever you come to China"
+    }
+  ]
+}

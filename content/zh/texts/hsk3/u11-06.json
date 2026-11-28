@@ -1,0 +1,57 @@
+{
+  "id": "hsk3-u11-06-nan-guo-de-yi-tian",
+  "level": "HSK3",
+  "unit": 11,
+  "order": 6,
+  "title": "难过的一天",
+  "titleEn": "A bad day",
+  "blurbEn": "Everything goes wrong, then right again. Unit 11 put together.",
+  "grammarRefs": [
+    "bei",
+    "you-you-yibian",
+    "adverbs-hsk3",
+    "direction-complements-2"
+  ],
+  "body": "上 个 星期五 ， 我 遇到 了 很 多 不 好 的 事 。\n\n早上 ， 我 的 自行车 被 别人 骑 走 了 。 我 只能 走路 去 学校 ， 路上 又 下雨 了 ， 我 没 带 伞 。 我 刚 到 学校 ， 老师 就 说 ： “ 你 来 晚 了 ！ ” 我 又 难过 又 生气 。 下课 以后 ， 我 一 个 人 坐 在 教室 里 ， 哭 了 起来 。 我 一会儿 站 起来 ， 一会儿 又 坐 下 ， 心里 很 难过 。\n\n这 时候 ， 李月 走 进来 ， 说 ： “ 你 好像 不 太 开心 ， 怎么 了 ？ ” 我 把 事情 告诉 了 她 。 她 说 ： “ 别 难过 ， 我 帮助 你 ！ ” 李月 像 我 的 姐姐 。\n\n后来 ， 我们 在 学校 门口 遇见 了 大卫 。 他 说 ： “ 刚才 我 在 路边 看见 了 一 辆 自行车 ， 好像 是 你 的 ！ ” 我们 马上 跑 过去 ， 不 一会儿 就 到 了 。 真 的 是 我 的 ！ 它 刚刚 被 人 放 在 那儿 。\n\n回 到 家 ， 妈妈 说 ： “ 欢迎 回 家 ！ 今天 怎么样 ？ ” 我 笑 了 ： “ 很 好 ！ ”",
+  "translationEn": "Last Friday, lots of bad things happened to me.\n\nIn the morning someone rode off on my bike. I had to walk to school, and on the way it started raining again; I didn’t have an umbrella. As soon as I got to school the teacher said: \"You’re late!\" I was upset and angry. After class I sat alone in the classroom and started crying. I kept standing up and sitting down again, feeling miserable.\n\nJust then Li Yue came in and said: \"You don’t look very happy. What’s wrong?\" I told her what had happened. She said: \"Don’t be upset, I’ll help you!\" Li Yue is like a big sister to me.\n\nLater we ran into David at the school gate. He said: \"I saw a bike by the road a moment ago; I think it’s yours!\" We ran straight over and were there in no time. It really was mine! Someone had just left it there.\n\nWhen I got home Mum said: \"Welcome home! How was today?\" I smiled: \"Great!\"",
+  "newLemmas": [
+    "遇到",
+    "刚",
+    "难过",
+    "生气",
+    "哭",
+    "好像",
+    "开心",
+    "帮助",
+    "像",
+    "后来",
+    "遇见",
+    "刚才",
+    "刚刚",
+    "那儿",
+    "欢迎"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "被 别人 骑 走 了",
+      "gloss": "someone rode off on it"
+    },
+    {
+      "s": "又 难过 又 生气",
+      "gloss": "upset and angry"
+    },
+    {
+      "s": "刚 到 学校 ， 老师 就",
+      "gloss": "as soon as I got to school, the teacher"
+    },
+    {
+      "s": "哭 了 起来",
+      "gloss": "started crying"
+    },
+    {
+      "s": "不 一会儿",
+      "gloss": "before long, in no time"
+    }
+  ]
+}

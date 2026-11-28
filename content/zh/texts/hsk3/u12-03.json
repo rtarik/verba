@@ -1,0 +1,54 @@
+{
+  "id": "hsk3-u12-03-cheng-ji",
+  "level": "HSK3",
+  "unit": 12,
+  "order": 3,
+  "title": "我的成绩",
+  "titleEn": "My marks",
+  "blurbEn": "From under seventy to over ninety: 越来越, 越…越 and 极了.",
+  "grammarRefs": [
+    "yue-lai-yue",
+    "jile-dehen",
+    "more-patterns-hsk3"
+  ],
+  "body": "这 次 考试 ， 我 的 成绩 好 极 了 ！ 数学 考 了 九十五 分 ， 中文 也 在 九十 分 以上 。\n\n上 个 学期 ， 我 的 数学 不 好 ， 每 次 都 在 七十 分 以下 。 我 很 着急 ， 越 着急 ， 越 做 不 好 。 老师 说 ： “ 着急 什么 啊 ？ 别 急 。 每 天 做 一点儿 练习 ， 你 的 水平 会 越来越 高 。 ”\n\n我 就 每 天 都 做 数学 题 。 开始 的 时候 ， 很 多 题 我 都 做 不 出来 。 后来 ， 我 越 做 越 快 ， 现在 我 都 做 得 完 了 。\n\n考试 那 天 早上 ， 公交车 晚点 了 。 我 怕 迟到 ， 就 跑 到 了 学校 。 我 没 迟到 ！\n\n今天 老师 说 ： “ 你 的 成绩 提高 了 很 多 ！ 这 次 考试 ， 你 得分 最 高 。 ” 我 高兴 得 很 。 回 家 以后 ， 爸爸 妈妈 也 高兴 极 了 。",
+  "translationEn": "My marks in this exam were brilliant! I got 95 in maths, and over 90 in Chinese too.\n\nLast term my maths was bad: under seventy every time. I got anxious, and the more anxious I got, the worse I did. The teacher said: \"What are you worrying about? Don’t worry. Do a few exercises every day and your level will get higher and higher.\"\n\nSo I did maths problems every day. At first I couldn’t work out lots of them. Later I got faster and faster, and now I can finish them all.\n\nOn the morning of the exam the bus was late. I was afraid of being late, so I ran to school. I wasn’t late!\n\nToday the teacher said: \"Your marks have gone up a lot! In this exam, you scored the highest.\" I was thrilled. When I got home, Mum and Dad were delighted too.",
+  "newLemmas": [
+    "成绩",
+    "极",
+    "数学",
+    "以上",
+    "以下",
+    "越",
+    "水平",
+    "越来越",
+    "迟到",
+    "提高",
+    "得分"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "好 极 了",
+      "gloss": "brilliant",
+      "note": "Adjective + 极了: extremely."
+    },
+    {
+      "s": "越 着急 ， 越 做 不 好",
+      "gloss": "the more anxious, the worse I did"
+    },
+    {
+      "s": "越来越 高",
+      "gloss": "higher and higher"
+    },
+    {
+      "s": "高兴 得 很",
+      "gloss": "thrilled",
+      "note": "Adjective + 得很: very."
+    },
+    {
+      "s": "着急 什么 啊",
+      "gloss": "what are you worrying about?"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "hsk3-u14-03-he-shen-me",
+  "level": "HSK3",
+  "unit": 14,
+  "order": 3,
+  "title": "喝点儿什么？",
+  "titleEn": "What shall we drink?",
+  "blurbEn": "A birthday with takeaway, drinks and a very sweet cake.",
+  "grammarRefs": [
+    "budan-erqie",
+    "gen-yiyang"
+  ],
+  "body": "今天 是 我 的 生日 。 晚上 ， 李月 和 大卫 来 我 家 。 我们 不 想 做 饭 ， 就 叫 了 外卖 。\n\n大卫 说 ： “ 平时 我 一 个 人 在 家 的 时候 ， 常 吃 方便面 。 可是 今天 是 你 的 生日 ， 我们 要 吃 好 的 ！ ”\n\n喝 什么 呢 ？ 冰箱 里 有 很 多 饮料 。 大卫 想 喝 啤酒 ， 李月 说 ： “ 我们 还 不 能 喝 酒 ！ 喝 矿泉水 吧 。 ” 大卫 喝 了 一 口 矿泉水 ， 说 ： “ 好 吧 ， 矿泉水 也 很 好 。 ”\n\n李月 给 我 买 了 一 个 大 蛋糕 。 蛋糕 很 甜 ， 里面 有 很 多 糖 。 大卫 说 ： “ 太 甜 了 ， 我 不 能 再 吃 了 。 ” 可 他 吃 了 三 块 ！\n\n吃 完 以后 ， 桌子 上 都 是 瓶子 和 盘子 。 我们 一起 把 它们 收 好 ， 然后 一边 聊天儿 一边 看 电影 。 这 是 我 最 开心 的 一 个 生日 ！",
+  "translationEn": "Today is my birthday. In the evening Li Yue and David came over. We didn’t feel like cooking, so we ordered a takeaway.\n\nDavid said: \"When I’m home on my own I usually eat instant noodles. But today’s your birthday, so we’re eating properly!\"\n\nWhat to drink? The fridge was full of drinks. David wanted beer, but Li Yue said: \"We’re not old enough to drink! Let’s have mineral water.\" David took a sip of mineral water and said: \"All right, mineral water’s good too.\"\n\nLi Yue had bought me a big cake. It was very sweet, full of sugar. David said: \"Too sweet, I can’t eat any more.\" But he had three slices!\n\nAfterwards the table was covered in bottles and plates. We cleared them away together, then chatted and watched a film. It was my happiest birthday ever!",
+  "newLemmas": [
+    "外卖",
+    "方便面",
+    "可是",
+    "饮料",
+    "啤酒",
+    "酒",
+    "矿泉水",
+    "蛋糕",
+    "糖",
+    "可",
+    "瓶子"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "叫 了 外卖",
+      "gloss": "ordered a takeaway"
+    }
+  ]
+}

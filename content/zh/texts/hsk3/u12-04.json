@@ -1,0 +1,40 @@
+{
+  "id": "hsk3-u12-04-liu-xue-sheng",
+  "level": "HSK3",
+  "unit": 12,
+  "order": 4,
+  "title": "留学生大卫",
+  "titleEn": "David, the overseas student",
+  "blurbEn": "Getting used to life in another country.",
+  "grammarRefs": [
+    "yue-lai-yue",
+    "potential-complements"
+  ],
+  "body": "大卫 是 一 个 留学生 ， 他 来自 英国 ， 在 北京 学 中国 历史 。 我们 学校 有 很 多 留学生 ， 他们 来自 世界 上 不同 的 国家 。\n\n大卫 说 ： “ 刚 来 的 时候 ， 我 很 不 习惯 。 中国 的 生活 和 英国 很 不同 ， 吃 的 、 住 的 都 不同 。 中国 菜 我 吃 不 习惯 ， 晚上 也 睡 不 好 。 ”\n\n但是 现在 ， 他 越来越 习惯 了 。 他 说 ： “ 我 越 住 越 喜欢 北京 。 ” 他 喜欢 中国 文化 ， 也 喜欢 中国 的 历史 。 他 说 ： “ 来 中国 留学 ， 是 一 个 很 好 的 机会 。 ”\n\n李月 也 不 是 北京 人 ， 她 是 从 外地 来 的 。 她 和 大卫 的 关系 很 好 ， 他们 是 好 朋友 。\n\n以后 ， 我 也 想 去 外国 留学 ， 看看 外国 人 的 生活 。",
+  "translationEn": "David is an overseas student. He comes from Britain and studies Chinese history in Beijing. Our school has lots of overseas students, from different countries all over the world.\n\nDavid says: \"When I first came, I wasn’t used to things at all. Life in China is very different from Britain: the food and the housing are both different. I couldn’t get used to Chinese food, and I didn’t sleep well at night.\"\n\nBut now he is more and more used to it. He says: \"The longer I live here, the more I like Beijing.\" He likes Chinese culture and Chinese history. He says: \"Coming to China to study was a great opportunity.\"\n\nLi Yue isn’t from Beijing either; she came from another part of the country. She and David get on very well; they’re good friends.\n\nOne day I want to study abroad too, and see how people live in other countries.",
+  "newLemmas": [
+    "留学生",
+    "来自",
+    "历史",
+    "世界",
+    "不同",
+    "习惯",
+    "生活",
+    "文化",
+    "留学",
+    "机会",
+    "外地",
+    "关系"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "吃 不 习惯",
+      "gloss": "couldn’t get used to eating"
+    },
+    {
+      "s": "越 住 越 喜欢",
+      "gloss": "the longer I live here, the more I like it"
+    }
+  ]
+}

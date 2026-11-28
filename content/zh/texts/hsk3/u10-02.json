@@ -1,0 +1,45 @@
+{
+  "id": "hsk3-u10-02-ban-jia",
+  "level": "HSK3",
+  "unit": 10,
+  "order": 2,
+  "title": "我们搬家了",
+  "titleEn": "We’ve moved",
+  "blurbEn": "From the sixth floor with no lift to a new estate: moving house.",
+  "grammarRefs": [
+    "ba",
+    "result-complements-2"
+  ],
+  "body": "最近 我们 搬家 了 。\n\n以前 我们 住 在 一 个 很 小 的 楼 里 。 楼 里 没有 电梯 ， 我们 每 天 都 要 走 楼梯 ， 上 六 层 ， 非常 累 。\n\n现在 的 家 在 一 个 新 的 小区 里 。 我们 住 在 十二 层 ， 坐 电梯 上去 ， 很 方便 。 附近 有 超市 、 饭馆 和 公园 ， 还 有 地铁 。\n\n搬家 那 天 ， 爸爸 的 两 个 朋友 来 帮忙 。 大家 一块儿 把 箱子 搬 上 楼 。 桌子 太 大 了 ， 我们 只能 走 楼梯 把 它 搬 上去 。\n\n离开 以前 的 家 ， 我 很 想 以前 的 邻居 。 但是 新 的 邻居 也 很 好 。 昨天 晚上 ， 我们 请 他们 来 家 里 吃 饭 ， 家 里 有 很 多 客人 。 以后 我们 就 是 邻居 了 ！",
+  "translationEn": "We moved house recently.\n\nWe used to live in a small block with no lift. Every day we had to walk up six floors, which was exhausting.\n\nOur new home is on a new housing estate. We live on the twelfth floor and take the lift up: very convenient. Nearby there are supermarkets, restaurants and a park, and the metro too.\n\nOn moving day two of Dad’s friends came to help. Together we carried the boxes upstairs. The table was too big, so we had to carry it up the stairs.\n\nNow that we’ve left our old home, I miss the old neighbours. But the new ones are nice too. Last night we invited them over for dinner, and the flat was full of guests. From now on we’re neighbours!",
+  "newLemmas": [
+    "最近",
+    "搬家",
+    "以前",
+    "电梯",
+    "楼梯",
+    "层",
+    "小区",
+    "方便",
+    "附近",
+    "一块儿",
+    "箱子",
+    "搬",
+    "只能",
+    "离开",
+    "邻居",
+    "客人",
+    "以后"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "把 箱子 搬 上 楼",
+      "gloss": "carried the boxes upstairs"
+    },
+    {
+      "s": "把 它 搬 上去",
+      "gloss": "carry it up"
+    }
+  ]
+}

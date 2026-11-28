@@ -1,0 +1,44 @@
+{
+  "id": "hsk3-u13-06-ma-ma-de-hua",
+  "level": "HSK3",
+  "unit": 13,
+  "order": 6,
+  "title": "带什么？",
+  "titleEn": "What shall we take?",
+  "blurbEn": "Packing for the seaside. Unit 13 put together.",
+  "grammarRefs": [
+    "ruguo-dehua",
+    "zhiyao-zhiyou",
+    "weile"
+  ],
+  "body": "明天 就 要 去 海 边 了 。 晚上 ， 妈妈 问 ： “ 我们 需要 带 什么 ？ ”\n\n爸爸 说 ： “ 护照 不用 带 ， 但是 钱 和 手机 必须 带 。 ” 妈妈 说 ： “ 如果 下雨 的话 ， 我们 应该 带 伞 。 ”\n\n我 问 ： “ 我 可以 带 我 的 足球 吗 ？ ” 妈妈 说 ： “ 行 ！ 只要 你 自己 拿 。 ”\n\n弟弟 问 ： “ 我 可以 带 咪咪 吗 ？ ” 妈妈 说 ： “ 不行 ！ 宾馆 里 不 能 有 猫 。 ” 弟弟 不 愿意 ， 他 哭 了 。 最后 ， 我们 决定 把 咪咪 放 在 奶奶 家 ， 为了 让 弟弟 高兴 ， 奶奶 说 她 每 天 都 给 他 打电话 。 弟弟 终于 同意 了 。\n\n妈妈 说 ： “ 好 了 ， 该 睡觉 了 。 明天 早上 六 点 我们 就 要 起 了 ， 最好 早 一点儿 睡 。 ”",
+  "translationEn": "Tomorrow we’re off to the seaside. In the evening Mum asks: \"What do we need to take?\"\n\nDad says: \"We don’t need passports, but we must take money and phones.\" Mum says: \"If it rains, we should take umbrellas.\"\n\nI ask: \"Can I take my football?\" Mum says: \"OK! As long as you carry it yourself.\"\n\nMy little brother asks: \"Can I take Mimi?\" Mum says: \"No way! Cats aren’t allowed in the hotel.\" My brother isn’t happy about it, and he cries. In the end we decide to leave Mimi at Grandma’s. To cheer my brother up, Grandma says she’ll phone him every day. At last he agrees.\n\nMum says: \"Right, time for bed. We have to get up at six tomorrow; we’d better go to sleep early.\"",
+  "newLemmas": [
+    "需要",
+    "必须",
+    "应该",
+    "行",
+    "不行",
+    "愿意",
+    "终于",
+    "同意",
+    "该",
+    "起",
+    "最好"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "如果 下雨 的话",
+      "gloss": "if it rains"
+    },
+    {
+      "s": "只要 你 自己 拿",
+      "gloss": "as long as you carry it yourself"
+    },
+    {
+      "s": "该 睡觉 了",
+      "gloss": "time for bed"
+    }
+  ]
+}

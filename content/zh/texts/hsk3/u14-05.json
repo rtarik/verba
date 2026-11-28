@@ -1,0 +1,46 @@
+{
+  "id": "hsk3-u14-05-na-ge-geng-hao",
+  "level": "HSK3",
+  "unit": 14,
+  "order": 5,
+  "title": "哪个更好？",
+  "titleEn": "Which one is better?",
+  "blurbEn": "Choosing a phone: the same as, even more, not at all.",
+  "grammarRefs": [
+    "gen-yiyang",
+    "comparisons"
+  ],
+  "body": "我 想 买 一 个 新 手机 。 商店 里 有 很 多 种 手机 ， 我 不 知道 选 哪个 。 我 想 要 黑色 或 白色 的 。\n\n店 里 的 人 问 我 ： “ 您 对 手机 有 什么 要求 ？ ” 我 说 ： “ 我 的 要求 很 简单 ： 要 快 ， 也 不 能 太 贵 。 ”\n\n他 拿 出来 两 个 手机 ， 说 ： “ 您 比较 一下 这 两 种 。 它们 一样 大 ， 黑色 的 比较 便宜 ， 白色 的 更 快 。 其他 的 都 一样 。 ”\n\n我 想 了 很 久 ， 最后 选择 了 黑色 的 。 回 家 以后 ， 我 越 用 越 满意 ， 每 天 都 用 它 听 音乐 。\n\n哥哥 说 ： “ 你 为什么 不 买 别的 ？ 我 的 手机 比 你 的 更 好 ！ ” 我 说 ： “ 我 的 手机 不 比 你 的 慢 ！ 你 的 手机 跟 我 的 不 一样 ， 但是 我 一点儿 也 不 想 换 ！ ”",
+  "translationEn": "I want to buy a new phone. The shop has lots of kinds, and I don’t know which to choose. I’d like a black or a white one.\n\nThe man in the shop asks me: \"What are you looking for in a phone?\" I say: \"It’s simple: it has to be fast, and it can’t be too expensive.\"\n\nHe brings out two phones and says: \"Compare these two. They’re the same size; the black one is fairly cheap, and the white one is even faster. Everything else is the same.\"\n\nI think for a long time and in the end choose the black one. Once I’m home, the more I use it, the happier I am with it, and I listen to music on it every day.\n\nMy brother says: \"Why didn’t you buy something else? My phone is even better than yours!\" I say: \"My phone’s no slower than yours! Your phone’s not the same as mine, but I don’t want to swap at all!\"",
+  "newLemmas": [
+    "种",
+    "选",
+    "或",
+    "要求",
+    "比较",
+    "更",
+    "其他",
+    "选择",
+    "满意"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "一样 大",
+      "gloss": "the same size"
+    },
+    {
+      "s": "比 你 的 更 好",
+      "gloss": "even better than yours"
+    },
+    {
+      "s": "跟 我 的 不 一样",
+      "gloss": "not the same as mine"
+    },
+    {
+      "s": "一点儿 也 不 想 换",
+      "gloss": "don’t want to swap at all",
+      "note": "一点儿也不 + verb or adjective: not at all."
+    }
+  ]
+}

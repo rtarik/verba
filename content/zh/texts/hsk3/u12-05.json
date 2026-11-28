@@ -1,0 +1,51 @@
+{
+  "id": "hsk3-u12-05-yin-yue-wan-hui",
+  "level": "HSK3",
+  "unit": 12,
+  "order": 5,
+  "title": "音乐晚会",
+  "titleEn": "The music evening",
+  "blurbEn": "Songs, dances and a jump: the school show.",
+  "grammarRefs": [
+    "jile-dehen",
+    "de-complement"
+  ],
+  "body": "星期五 晚上 ， 我们 学校 有 一 个 音乐 晚会 。 晚会 上 有 好多 节目 ： 有 唱 歌 的 ， 有 跳舞 的 ， 还 有 别的 表演 。\n\n李月 对 音乐 很 感兴趣 。 她 唱 了 一 个 中文 歌 ， 她 的 声音 好听 极 了 ！ 大家 都 说 ： “ 再 唱 一 个 ！ ”\n\n大卫 也 表演 了 一 个 节目 。 他 一边 唱 一边 跳 ， 跳 得 很 高 。 他 唱 得 不 好 ， 但是 大家 都 笑 了 ， 到处 都 是 笑 声 。\n\n我 对 唱 歌 没有 兴趣 ， 我 喜欢 听 音乐 。 我 每 天 都 用 耳机 听 音乐 。 妈妈 说 ： “ 别 听 得 太 久 ， 对 耳朵 不 好 。 ”\n\n晚会 到 十 点 才 完 。 回 家 的 路 上 ， 我们 还 一边 走 一边 唱 。 那 天 晚上 ， 我们 开心 得 很 。",
+  "translationEn": "On Friday evening our school had a music evening. There were lots of acts: singing, dancing, and other performances.\n\nLi Yue is very interested in music. She sang a Chinese song, and her voice was wonderful! Everyone said: \"Sing another one!\"\n\nDavid did an act too. He sang and jumped at the same time, jumping very high. He didn’t sing well, but everyone laughed, and there was laughter everywhere.\n\nI’m not interested in singing; I like listening to music. I listen every day with headphones. Mum says: \"Don’t listen for too long; it’s bad for your ears.\"\n\nThe show didn’t finish until ten. On the way home we were still singing as we walked. We had a wonderful time that evening.",
+  "newLemmas": [
+    "音乐",
+    "晚会",
+    "好多",
+    "节目",
+    "表演",
+    "感兴趣",
+    "声音",
+    "跳",
+    "声",
+    "兴趣",
+    "耳机",
+    "耳朵"
+  ],
+  "glosses": {
+    "路": {
+      "lemma": "路",
+      "gloss": "road, way",
+      "pos": "noun",
+      "py": "lù"
+    }
+  },
+  "phrases": [
+    {
+      "s": "好听 极 了",
+      "gloss": "wonderful to hear"
+    },
+    {
+      "s": "对 音乐 很 感兴趣",
+      "gloss": "very interested in music"
+    },
+    {
+      "s": "开心 得 很",
+      "gloss": "had a wonderful time"
+    }
+  ]
+}

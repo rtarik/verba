@@ -1,0 +1,49 @@
+{
+  "id": "hsk3-u13-03-dong-wu-yuan",
+  "level": "HSK3",
+  "unit": 13,
+  "order": 3,
+  "title": "动物园",
+  "titleEn": "At the zoo",
+  "blurbEn": "Pandas, sheep and an ice cream with my little brother.",
+  "grammarRefs": [
+    "ruguo-dehua",
+    "you-you-yibian"
+  ],
+  "body": "上 个 星期天 ， 我 带 弟弟 去 了 动物园 。 北京 动物园 很 大 ， 里面 有 很 多 动物 。\n\n弟弟 最 想 看 大熊猫 。 大熊猫 是 黑色 和 白色 的 ， 可爱 极 了 ！ 它们 一边 吃 东西 ， 一边 睡觉 ， 一点儿 也 不 想 动 。\n\n我们 还 看 了 马 、 羊 和 牛 。 一 只 小 羊 的 嘴 一直 在 动 ， 它 吃 了 很 多 草 。 动物园 里 还 有 很 多 鸡 ， 弟弟 说 ： “ 这些 鸡 和 奶奶 家 的 一样 ！ ”\n\n那 天 很 热 ， 天 很 蓝 ， 一点儿 风 都 没有 。 我 给 弟弟 买 了 一 个 冰激凌 ， 他 要 了 黄色 的 ， 我 要 了 白色 的 。\n\n我们 在 园 里 走 了 五 个 小时 。 回 家 的 时候 ， 弟弟 说 ： “ 如果 下 个 星期 天气 好 的话 ， 我们 再 来 吧 ！ ”",
+  "translationEn": "Last Sunday I took my little brother to the zoo. Beijing Zoo is big, and has lots of animals.\n\nWhat my brother wanted most was to see the giant pandas. They are black and white, and terribly cute! They eat and sleep at the same time and don’t want to move at all.\n\nWe saw horses, sheep and cows too. One little sheep’s mouth never stopped moving: it ate loads of grass. There were lots of chickens as well, and my brother said: \"These chickens are just like Grandma’s!\"\n\nIt was a hot day, the sky was very blue, and there wasn’t a breath of wind. I bought my brother an ice cream: he had a yellow one and I had a white one.\n\nWe walked around the grounds for five hours. On the way home my brother said: \"If the weather’s nice next week, let’s come again!\"",
+  "newLemmas": [
+    "动物园",
+    "动物",
+    "大熊猫",
+    "可爱",
+    "马",
+    "羊",
+    "牛",
+    "嘴",
+    "鸡",
+    "一样",
+    "蓝",
+    "冰激凌",
+    "黄色",
+    "园"
+  ],
+  "glosses": {
+    "回": {
+      "lemma": "回",
+      "gloss": "to go back, to return",
+      "pos": "verb",
+      "py": "huí"
+    }
+  },
+  "phrases": [
+    {
+      "s": "一点儿 也 不 想 动",
+      "gloss": "don’t want to move at all"
+    },
+    {
+      "s": "和 奶奶 家 的 一样",
+      "gloss": "the same as Grandma’s"
+    }
+  ]
+}

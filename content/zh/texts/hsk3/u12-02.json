@@ -1,0 +1,52 @@
+{
+  "id": "hsk3-u12-02-zhong-wen-ke",
+  "level": "HSK3",
+  "unit": 12,
+  "order": 2,
+  "title": "我们的中文课",
+  "titleEn": "Our Chinese class",
+  "blurbEn": "Blackboard, textbook, notes and exercises: a school day.",
+  "grammarRefs": [
+    "potential-complements",
+    "xian-zai-ranhou"
+  ],
+  "body": "我 是 高中 二 年级 的 学生 。 我们 班级 有 三十 个 学生 。 这 个 学期 ， 我们 每 天 都 有 中文 课 。\n\n上课 的 时候 ， 老师 在 黑板 上 写 字 ， 我们 用 铅笔 在 笔记本 上 记 笔记 。 黑板 上 的 字 有点儿 小 ， 坐 在 后面 的 同学 看 不 清楚 。\n\n老师 让 我们 先 看 课本 ， 再 读 课文 。 然后 她 问 问题 ， 我们 回答 。 下课 以后 ， 我们 要 复习 ， 还 要 做 很 多 练习 。 老师 说 ： “ 汉字 要 多 写 多 练 ， 才 能 记 得 住 。 ”\n\n李月 学习 非常 认真 ， 每 天 都 复习 。 她 说 ： “ 汉字 不 容易 ， 但是 也 不 太 难 。 ” 考试 的 难题 ， 她 也 都 做 得 出来 。\n\n我 呢 ？ 我 写 得 很 慢 ， 有时 也 写 不 完 。 但是 我 每 天 都 写 一 个 小时 。",
+  "translationEn": "I’m in my second year of upper secondary school. There are thirty students in our class, and this term we have Chinese every day.\n\nIn class the teacher writes on the blackboard and we take notes in pencil in our notebooks. The characters on the board are a bit small, and the students at the back can’t see them clearly.\n\nThe teacher has us look at the textbook first, then read the text. After that she asks questions and we answer. After class we have to revise and do lots of exercises. The teacher says: \"With characters, write a lot and practise a lot; only then will you remember them.\"\n\nLi Yue works really hard and revises every day. She says: \"Characters aren’t easy, but they aren’t that hard either.\" She can even work out the hard exam questions.\n\nAnd me? I write slowly, and sometimes I can’t finish. But I write for an hour every day.",
+  "newLemmas": [
+    "年级",
+    "班级",
+    "学期",
+    "黑板",
+    "铅笔",
+    "笔记本",
+    "笔记",
+    "课本",
+    "回答",
+    "复习",
+    "练习",
+    "练",
+    "才",
+    "认真",
+    "容易",
+    "难题"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "看 不 清楚",
+      "gloss": "can’t see clearly"
+    },
+    {
+      "s": "记 得 住",
+      "gloss": "can remember"
+    },
+    {
+      "s": "做 得 出来",
+      "gloss": "can work out"
+    },
+    {
+      "s": "写 不 完",
+      "gloss": "can’t finish writing"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "hsk3-u11-03-qi-zi-xing-che",
+  "level": "HSK3",
+  "unit": 11,
+  "order": 3,
+  "title": "骑自行车上学",
+  "titleEn": "Cycling to school",
+  "blurbEn": "Busy roads, traffic lights and a close call.",
+  "grammarRefs": [
+    "you-you-yibian",
+    "bei",
+    "direction-complements-2"
+  ],
+  "body": "我 每 天 骑 自行车 上学 。 我 的 自行车 是 一 辆 旧 自行车 ， 是 哥哥 以前 骑 的 。\n\n从 我 家 到 学校 ， 要 经过 两 条 大 马路 。 马路 上 汽车 很 多 。 爸爸 一直 说 ： “ 骑 车 的 时候 一定 要 小心 ， 注意 安全 ！ ” 到 了 路口 ， 我 一边 骑 ， 一边 看 红绿灯 。\n\n昨天 ， 我 骑 到 一 个 路口 ， 前面 突然 开 过来 了 一 辆 汽车 。 我 马上 骑 到 路边 。 司机 下 车 问 我 ： “ 你 没事 吧 ？ ” 我 说 ： “ 没事 。 ” 但是 我 心里 非常 害怕 。\n\n现在 ， 下雨 的 时候 ， 我 就 坐 公交车 或者 地铁 去 学校 。 我们 学校 在 一 条 小 街 上 ， 下课 以后 ， 街 上 都 是 学生 的 自行车 。",
+  "translationEn": "I cycle to school every day. My bike is an old one; my brother used to ride it.\n\nFrom home to school I go along two big roads, and there are lots of cars on them. Dad always says: \"When you’re on your bike, be careful and watch out!\" At crossroads I keep an eye on the lights as I ride.\n\nYesterday I rode up to a crossroads, and suddenly a car came driving towards me. I rode to the side of the road at once. The driver got out and asked: \"Are you all right?\" I said: \"I’m fine.\" But inside I was really scared.\n\nNow, when it rains, I take the bus or the metro to school. Our school is on a little street, and after class the street is full of students’ bikes.",
+  "newLemmas": [
+    "骑",
+    "自行车",
+    "辆",
+    "经过",
+    "马路",
+    "汽车",
+    "小心",
+    "注意",
+    "安全",
+    "路口",
+    "一边",
+    "红绿灯",
+    "路边",
+    "司机",
+    "心里",
+    "或者",
+    "街"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "一边 骑 ， 一边 看 红绿灯",
+      "gloss": "keep an eye on the lights as I ride",
+      "note": "一边…一边…: two actions at the same time."
+    },
+    {
+      "s": "开 过来 了 一 辆 汽车",
+      "gloss": "a car came driving up"
+    }
+  ]
+}

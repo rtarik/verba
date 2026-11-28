@@ -1,0 +1,55 @@
+{
+  "id": "hsk3-u13-01-ru-guo-ming-tian-xia-yu",
+  "level": "HSK3",
+  "unit": 13,
+  "order": 1,
+  "title": "如果明天下雨",
+  "titleEn": "If it rains tomorrow",
+  "blurbEn": "The four seasons, and a class trip that depends on the weather.",
+  "grammarRefs": [
+    "ruguo-dehua",
+    "adverbs-hsk2"
+  ],
+  "body": "北京 一 年 有 四季 ： 春天 、 夏天 、 秋天 和 冬天 。 我 最 喜欢 秋天 ， 秋天 不 冷 也 不 热 ， 非常 凉快 。 夏天 太阳 很 大 ， 七 月 、 八 月 是 北京 的 雨 季 。 冬天 很 冷 ， 有时 还 下雪 。 你 最 喜欢 哪个 季节 ？\n\n这 个 星期六 ， 我们 班 想 去 公园 。 老师 说 ： “ 如果 明天 下雨 ， 我们 就 不 去 了 。 不 下雨 的话 ， 我们 早上 八 点 在 学校 门口 见 。 ”\n\n晚上 ， 天 上 有 一 个 很 大 的 月亮 。 妈妈 说 ： “ 月亮 这么 好 ， 明天 一定 是 好 天气 。 ”\n\n中国 有 很 多 节日 ， 新年 是 冬天 的 节日 。 过节 的 时候 ， 大家 都 回 家 ， 和 家人 一起 吃 饭 。 如果 我 在 外地 ， 我 也 一定 要 回 家 过 新年 。",
+  "translationEn": "Beijing has four seasons: spring, summer, autumn and winter. I like autumn best: it’s neither cold nor hot, just pleasantly cool. In summer the sun is fierce, and July and August are Beijing’s rainy season. Winter is cold, and sometimes it snows. Which season do you like best?\n\nThis Saturday our class wants to go to the park. The teacher says: \"If it rains tomorrow, we won’t go. If it doesn’t, we’ll meet at the school gate at eight.\"\n\nIn the evening there’s a big moon in the sky. Mum says: \"With a moon like that, tomorrow is sure to be fine.\"\n\nChina has lots of festivals; New Year is the winter one. At festivals everyone goes home and eats with their family. Even if I’m away somewhere, I’ll always come home for New Year.",
+  "newLemmas": [
+    "四季",
+    "春天",
+    "夏天",
+    "秋天",
+    "冬天",
+    "凉快",
+    "太阳",
+    "季",
+    "季节",
+    "如果",
+    "的话",
+    "月亮",
+    "节日",
+    "新年",
+    "过节"
+  ],
+  "glosses": {
+    "过": {
+      "lemma": "过",
+      "gloss": "to spend (a holiday), to celebrate",
+      "pos": "verb",
+      "py": "guò"
+    }
+  },
+  "phrases": [
+    {
+      "s": "如果 明天 下雨 ， 我们 就",
+      "gloss": "if it rains tomorrow, we will",
+      "note": "如果…就…: the condition, then the result."
+    },
+    {
+      "s": "不 下雨 的话",
+      "gloss": "if it doesn’t rain"
+    },
+    {
+      "s": "雨 季",
+      "gloss": "rainy season"
+    }
+  ]
+}

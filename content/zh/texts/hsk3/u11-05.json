@@ -1,0 +1,44 @@
+{
+  "id": "hsk3-u11-05-fei-ji-wan-dian",
+  "level": "HSK3",
+  "unit": 11,
+  "order": 5,
+  "title": "飞机晚点了",
+  "titleEn": "The flight is delayed",
+  "blurbEn": "Wind, rain and a three-hour wait: doing two things at once with 一边…一边.",
+  "grammarRefs": [
+    "you-you-yibian",
+    "adverbs-hsk2"
+  ],
+  "body": "今天 我 要 坐 飞机 去 英国 看 朋友 。 早上 ， 外面 又 刮 风 又 下雨 。 我 带 着 伞 ， 穿 着 雨衣 ， 拿 着 行李 去 了 机场 。\n\n在 机场 ， 我 先 把 护照 给 他们 看 ， 然后 检票 。 但是 因为 风 太 大 ， 飞机 晚点 了 ！ 三 个 小时 以后 ， 飞机 起飞 了 。 飞机 上 ， 我 一边 吃 东西 ， 一边 看 电影 ， 一点儿 也 不 累 。\n\n机场 里 有 很 多 游客 。 我 一边 等 ， 一边 跟 旁边 的 一 个 游客 聊天儿 。 他 也 是 去 英国 的 。 我们 聊 了 很 久 ， 时间 过 得 很 快 。\n\n到 了 英国 ， 我 的 朋友 来 机场 接 我 。 他 说 ： “ 下 次 你 来 ， 我们 坐 高铁 去 别的 城市 玩 ！ ”",
+  "translationEn": "Today I’m flying to Britain to see a friend. In the morning it was windy and raining. I set off for the airport with an umbrella, a raincoat and my luggage.\n\nAt the airport I showed my passport first, then had my ticket checked. But the wind was too strong, and the flight was delayed! Three hours later we took off. On the plane I ate and watched a film, and I wasn’t tired at all.\n\nThe airport was full of tourists. While I waited I chatted with the tourist next to me. He was going to Britain too. We talked for ages, and the time flew by.\n\nWhen I got to Britain, my friend came to the airport to meet me. He said: \"Next time you come, we’ll take the high-speed train to another city!\"",
+  "newLemmas": [
+    "刮",
+    "风",
+    "伞",
+    "雨衣",
+    "行李",
+    "护照",
+    "检票",
+    "晚点",
+    "起飞",
+    "游客",
+    "聊天儿",
+    "聊",
+    "接",
+    "高铁",
+    "别的",
+    "城市"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "又 刮 风 又 下雨",
+      "gloss": "windy and raining"
+    },
+    {
+      "s": "时间 过 得 很 快",
+      "gloss": "the time flew by"
+    }
+  ]
+}

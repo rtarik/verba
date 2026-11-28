@@ -1,0 +1,41 @@
+{
+  "id": "hsk3-u14-06-zhong-guo-cai",
+  "level": "HSK3",
+  "unit": 14,
+  "order": 6,
+  "title": "中国菜和英国菜",
+  "titleEn": "Chinese food and British food",
+  "blurbEn": "David compares two kitchens. Unit 14 put together.",
+  "grammarRefs": [
+    "gen-yiyang",
+    "budan-erqie",
+    "adverbs-hsk3"
+  ],
+  "body": "大卫 来 中国 已经 两 年 了 。 他 说 ： “ 中国 菜 跟 英国 菜 很 不 一样 。 ”\n\n在 英国 ， 他 的 早饭 一般 是 面包 、 牛奶 和 鸡蛋 。 在 中国 ， 早饭 常常 是 包子 和 面条儿 。 他 觉得 中国 菜 特别 好吃 ， 比如 饺子 和 鱼 。 饺子 在 中国 很 常见 ， 他 大概 每 个 星期 都 吃 一 次 。\n\n中国 很 大 ， 有的 地方 主要 吃 米饭 ， 有的 地方 主要 吃 面条儿 。 除了 米饭 和 面条儿 以外 ， 还 有 很 多 别的 。\n\n其实 ， 刚 来 的 时候 ， 他 总 吃 不 习惯 。 他 总是 说 ： “ 太 甜 了 ！ ” 或者 “ 太 多 了 ！ ” 现在 他 挺 喜欢 中国 菜 的 ， 他 说 ： “ 吃 什么 不 重要 ， 跟 谁 一起 吃 更 重要 。 ”",
+  "translationEn": "David has been in China for two years now. He says: \"Chinese food is very different from British food.\"\n\nIn Britain his breakfast is usually bread, milk and eggs. In China breakfast is often steamed buns and noodles. He finds Chinese food especially tasty, dumplings and fish for example. Dumplings are very common in China, and he probably has them once a week.\n\nChina is big: in some places people mainly eat rice, in others mainly noodles. And besides rice and noodles, there’s lots more.\n\nActually, when he first came, he could never get used to the food. He was always saying \"Too sweet!\" or \"Too much!\" Now he quite likes Chinese food. He says: \"What you eat isn’t important; who you eat with is more important.\"",
+  "newLemmas": [
+    "一般",
+    "常常",
+    "特别",
+    "比如",
+    "常见",
+    "大概",
+    "主要",
+    "其实",
+    "总",
+    "总是",
+    "挺",
+    "重要"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "跟 英国 菜 很 不 一样",
+      "gloss": "very different from British food"
+    },
+    {
+      "s": "挺 喜欢 中国 菜 的",
+      "gloss": "quite likes Chinese food"
+    }
+  ]
+}
