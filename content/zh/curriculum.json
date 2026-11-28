@@ -682,8 +682,15 @@
         "prefixes 超 反 无 准",
         "suffixes 化 性 式 型"
       ],
-      "summaryEn": "How new words are built.",
-      "textIds": []
+      "summaryEn": "A new overseas department, a trip south, and three days of hard bargaining. How new words are built.",
+      "textIds": [
+        "hsk6-u34-01-xin-gang-wei",
+        "hsk6-u34-02-di-yi-ge-xiang-mu",
+        "hsk6-u34-03-chu-guo",
+        "hsk6-u34-04-gang-kou",
+        "hsk6-u34-05-tan-pan",
+        "hsk6-u34-06-ren-gong-zhi-neng"
+      ]
     },
     {
       "unit": 35,
@@ -696,21 +703,35 @@
         "凡是…都",
         "就算…也"
       ],
-      "summaryEn": "Choices and conditions, stated firmly.",
-      "textIds": []
+      "summaryEn": "Xiao Wang's company booms, hits a crisis, and has to choose. Choices and conditions, stated firmly.",
+      "textIds": [
+        "hsk6-u35-01-xiao-wang-de-ji-hua",
+        "hsk6-u35-02-cang-ku",
+        "hsk6-u35-03-tou-zi",
+        "hsk6-u35-04-wei-ji",
+        "hsk6-u35-05-zi-jiu",
+        "hsk6-u35-06-yao-me-yao-me"
+      ]
     },
     {
       "unit": 36,
       "level": "HSK6",
-      "title": "所谓",
-      "titleEn": "So-called",
+      "title": "新书",
+      "titleEn": "The new book",
       "focus": [
         "所 + verb",
         "于 至于 因",
         "虽…但/却"
       ],
-      "summaryEn": "Written register in earnest.",
-      "textIds": []
+      "summaryEn": "Li Yue's novel, from the editor's red pen to an award shortlist. Written register in earnest.",
+      "textIds": [
+        "hsk6-u36-01-bian-ji",
+        "hsk6-u36-02-shu-dian",
+        "hsk6-u36-03-xin-shu",
+        "hsk6-u36-04-fang-tan",
+        "hsk6-u36-05-pai-dian-shi",
+        "hsk6-u36-06-ping-xuan"
+      ]
     },
     {
       "unit": 37,
@@ -722,8 +743,15 @@
         "恰好 未必",
         "嘛 啦"
       ],
-      "summaryEn": "The tone of a sentence.",
-      "textIds": []
+      "summaryEn": "How Xiao Ye and I met, and how David and Li Yue fell in love. The tone of a sentence.",
+      "textIds": [
+        "hsk6-u37-01-ren-shi-ta",
+        "hsk6-u37-02-di-yi-ci-yue-hui",
+        "hsk6-u37-03-shan-li-de-zhan",
+        "hsk6-u37-04-si-nian",
+        "hsk6-u37-05-diao-yu",
+        "hsk6-u37-06-gang-bi"
+      ]
     },
     {
       "unit": 38,
@@ -735,8 +763,15 @@
         "不禁 特地 偷偷",
         "一再 再三"
       ],
-      "summaryEn": "Habit, change and manner.",
-      "textIds": []
+      "summaryEn": "Grandma falls ill, and the family gathers round her. Habit, change and manner.",
+      "textIds": [
+        "hsk6-u38-01-nai-nai-bing-le",
+        "hsk6-u38-02-bing-fang",
+        "hsk6-u38-03-ti-jian",
+        "hsk6-u38-04-wei-kou",
+        "hsk6-u38-05-yang-lao-yuan",
+        "hsk6-u38-06-sheng-ri"
+      ]
     },
     {
       "unit": 39,
@@ -749,8 +784,15 @@
         "X归X，Y归Y",
         "看你X的"
       ],
-      "summaryEn": "Set phrases of everyday argument.",
-      "textIds": []
+      "summaryEn": "New Year with my family in the south, quarrels and all. Set phrases of everyday argument.",
+      "textIds": [
+        "hsk6-u39-01-hui-jia",
+        "hsk6-u39-02-nian-ye-fan-2",
+        "hsk6-u39-03-bai-nian",
+        "hsk6-u39-04-jiu-jiu-jia",
+        "hsk6-u39-05-chao-jia",
+        "hsk6-u39-06-zai-jian"
+      ]
     },
     {
       "unit": 40,
@@ -762,8 +804,15 @@
         "透了",
         "到…为止"
       ],
-      "summaryEn": "Strong effects, strongly said.",
-      "textIds": []
+      "summaryEn": "A disaster in the mountains, a rescue, and a new school in the valley. Strong effects, strongly said.",
+      "textIds": [
+        "hsk6-u40-01-bao-yu-zhi-ye",
+        "hsk6-u40-02-jin-shan",
+        "hsk6-u40-03-he-shui",
+        "hsk6-u40-04-huo",
+        "hsk6-u40-05-juan-kuan",
+        "hsk6-u40-06-chong-jian"
+      ]
     },
     {
       "unit": 41,
@@ -774,8 +823,15 @@
         "chengyu in running text",
         "classical traces 之 而 以"
       ],
-      "summaryEn": "Idioms and where they come from.",
-      "textIds": []
+      "summaryEn": "A trip to Xi'an, and the stories behind chengyu and characters. Idioms and classical traces.",
+      "textIds": [
+        "hsk6-u41-01-gu-du",
+        "hsk6-u41-02-shi-bing",
+        "hsk6-u41-03-shui-xie-zi",
+        "hsk6-u41-04-kao-gu",
+        "hsk6-u41-05-cheng-yu",
+        "hsk6-u41-06-han-zi"
+      ]
     },
     {
       "unit": 42,
@@ -785,22 +841,39 @@
       "focus": [
         "argument and commentary",
         "以便 不料",
-        "A这A那 左A右B"
+        "A这A那 左A右B",
+        "一律 一同 一口气 一一"
       ],
-      "summaryEn": "Making a case in writing.",
-      "textIds": []
+      "summaryEn": "A report, a pollution scare, a wetland and a scientific dispute, and a secret plan. Making a case in writing.",
+      "textIds": [
+        "hsk6-u42-01-zheng-ce",
+        "hsk6-u42-02-wu-jie",
+        "hsk6-u42-03-di-tan",
+        "hsk6-u42-04-feng-che",
+        "hsk6-u42-05-shi-di",
+        "hsk6-u42-06-zheng-yi"
+      ]
     },
     {
       "unit": 43,
       "level": "HSK6",
-      "title": "一个故事",
-      "titleEn": "A story",
+      "title": "山和你",
+      "titleEn": "The mountain and you",
       "focus": [
         "long-form narrative",
+        "人家 大都 一番",
+        "measure words 串 滴 枝 扇 卷",
         "review of HSK 6"
       ],
-      "summaryEn": "A longer story to finish. Finishes HSK 6.",
-      "textIds": []
+      "summaryEn": "A harvest, a proposal on the snowy mountain, a wedding by the lake and a new road. Finishes HSK 6.",
+      "textIds": [
+        "hsk6-u43-01-feng-shou",
+        "hsk6-u43-02-yuan-lin",
+        "hsk6-u43-03-hai-an",
+        "hsk6-u43-04-qiu-hun",
+        "hsk6-u43-05-hun-li-2",
+        "hsk6-u43-06-xing-xing"
+      ]
     }
   ]
 }

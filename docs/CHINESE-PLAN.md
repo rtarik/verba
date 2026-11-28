@@ -442,7 +442,31 @@ Each step is one commit and leaves the site working.
   不是光…还, and 白 meaning "for nothing". Five new pages cover the four-character patterns, the
   spoken formats, the remaining connectors, the special sentence types, and the prepositions and
   adverbs. The measure words 册, 行 (háng) and 集 appear only on the measure-word page.
-- [ ] 14. HSK 6 (10 units), then a **final audit**
+- [x] 14. HSK 6 (10 units), then a **final audit**
+  *Done.* Units 34–43 add 60 texts, which brings the course to 258. The narrator runs a new
+  overseas department. Xiao Wang's company gets through a crisis. Li Yue publishes a novel, and she
+  and David have a daughter. Grandma falls ill and recovers, and there is New Year with the
+  narrator's family. A flood hits the mountains, and Xiao Ye's warning saves two villages, then has
+  to be defended in front of officials and in Europe. There are trips to Xi'an and to the sea. The
+  story ends with a proposal under the snowy mountain where they met, a wedding by the lake, and a
+  night under the stars before Xiao Ye's next expedition.
+  **Grammar:** the HSK 6 prefixes and suffixes, 要么/除非/凡是/就算/以便/不料, 所/于/至于/因, the tone
+  adverbs (明明, 倒是, 干脆, 总算, 恰好, 未必, 嘛, 啦, 也好), the time and manner adverbs, the spoken
+  formats (算了, 得了, X归X, 放着X不Y, 看你X的, 好你个X and others), and 把 with a thing or a causer as
+  subject. Also 透了, 到…为止, 一时…一时, 东一A西一A, 之/而/以 with 除…外, 左A右B, A这A那, and the
+  一- adverbs. There are 10 HSK 6 grammar pages (orders 1300–1390). Every text is within the HSK 6
+  limits: at most 36 words and 8 characters, and 680–1000 characters long. 412 new characters,
+  1,941 in all.
+  **Words:** HSK 6 is at **1777 of 1777**, and every word is used in a text. Off-list helpers
+  (西安, 火山, 文人 and others) and names are glossed in the text that uses them. 禁 got its
+  reading jīn.
+  **Units:** `curriculum.json` titles and summaries were rewritten for Units 34–43 to match the
+  texts. Unit 36 is now 新书 and Unit 43 is 山和你.
+  **Official grammar audit (50 HSK 6 points):** every point appears in at least one text. The
+  last gaps had no page: 人家, 大都, 特, 一番 and the measure words 串, 滴, 枝, 扇, 卷. They are
+  now on one closing page, `renjia-liangci`. Three texts over the 8-character limit were rebalanced
+  by moving words to sibling texts. The segmentation test in `test-chinese.ts` no longer splits
+  漂亮, because 漂 is now an HSK 6 lemma; it splits 咪咪 instead.
 
 Each audit is the sweep the Spanish course needed four times: structures *used* in the texts but
 *explained* nowhere. The vocabulary check cannot see these. In Spanish, four audits found 21 gaps,

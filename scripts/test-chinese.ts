@@ -139,7 +139,7 @@ const body = (fn: (b: string) => string) => (_: string, edit: (f: string, fn: (j
 broken('digits in the text', /write numbers in characters/, body((b) => b.replace('我 有 一 只 猫', '我 有 1 只 猫')))
 broken('Latin letters in the text', /Latin letters/, body((b) => b.replace('你好 ！', '你好 OK ！')))
 broken('half-width punctuation', /half-width punctuation/, body((b) => b.replace('中国人 ，', '中国人 ,')))
-broken('a word missing from the lexicon (bad segmentation)', /no gloss:[^\n]*漂[\s\S]*check the spaces/, body((b) => b.replace('漂亮', '漂 亮')))
+broken('a word missing from the lexicon (bad segmentation)', /no gloss:[^\n]*咪[\s\S]*check the spaces/, body((b) => b.replace('咪咪', '咪 咪')))
 broken('a wrong tone', /"猫" in "猫" is read "mào"/, (_, edit) => edit('lexicon.json', (l) => { l['猫'].py = 'mào' }))
 broken('too few syllables', /3 characters but only 2 syllable/, (_, edit) => edit('lexicon.json', (l) => { l['中国人'].py = 'zhōng guó' }))
 broken('a character missing from hanzi.json', /"猫" \(in "猫"\) is not in hanzi.json/, (_, edit) => edit('hanzi.json', (h) => { delete h['猫'] }))
