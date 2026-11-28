@@ -1,0 +1,49 @@
+{
+  "id": "hsk4-u19-03-wu-hui",
+  "level": "HSK4",
+  "unit": 19,
+  "order": 3,
+  "title": "不是因为手机，而是因为态度",
+  "titleEn": "Not the phone, the attitude",
+  "blurbEn": "A missing phone, an apology and what real friendship is. 不是…而是.",
+  "grammarRefs": [
+    "bushi-ershi"
+  ],
+  "body": "小 李 和 我 是 好 朋友 ， 可是 我们 的 性格 很 不 一样 ： 我 爱 说话 ， 他 很 安静 。 我们 房间 的 四 个 人 相互 帮助 ， 对 别人 都 很 友好 。\n\n有 一 天 ， 我 的 手机 不见 了 。 我 以为 是 小 李 拿 了 ， 就 很 不 礼貌 地 问 他 ： “ 你 是 不 是 拿 了 我 的 手机 ？ ” 他 很 生气 ， 说 ： “ 我 不 是 那样 的 人 ！ ”\n\n后来 ， 我 在 书包 里 找 到 了 手机 。 这 是 一 个 误会 ！ 我 马上 去 跟 小 李 道歉 ： “ 真 抱歉 ， 是 我 不 好 。 请 你 原谅 我 。 ” 小 李 说 ： “ 我 生气 ， 不 是 因为 你 以为 我 拿 了 你 的 手机 ， 而 是 因为 你 说话 的 态度 。 朋友 应该 互相 尊重 。 ”\n\n我 觉得 他 说 得 对 。 真正 的 友谊 ， 不 是 两 个 人 从来 没有 问题 ， 而 是 有 了 问题 以后 ， 两 个 人 能 互相 理解 。 我们 要 多 交流 ， 多 了解 对方 。 小 李 话 不 多 ， 而 我 话 太 多 ， 所以 我 要 学 会 听 。\n\n现在 ， 我们 的 友情 比 以前 更 好 了 。 小 李 说 ： “ 你 不 是 话 多 ， 而 是 热情 。 ” 我 说 ： “ 你 不 是 话 少 ， 而 是 想 得 多 。 ” 我们 都 笑 了 。 后来 ， 我 每 次 说话 以前 ， 都 先 想 一下 ： 对方 会 怎么 想 ？",
+  "translationEn": "Xiao Li and I are good friends, but our personalities are very different: I love talking, and he's very quiet. The four of us in our room help each other out and are friendly to everyone.\n\nOne day my phone went missing. I thought Xiao Li had taken it, and asked him rudely: \"Did you take my phone?\" He was angry and said: \"I'm not that kind of person!\"\n\nLater I found the phone in my bag. It was a misunderstanding! I went straight to apologise to Xiao Li: \"I'm really sorry, it was my fault. Please forgive me.\" Xiao Li said: \"I'm not angry because you thought I took your phone, but because of the way you spoke. Friends should respect each other.\"\n\nI think he's right. Real friendship isn't two people never having problems; it's two people understanding each other once problems come up. We should talk more and get to know the other person better. Xiao Li doesn't say much, while I say too much, so I need to learn to listen.\n\nNow our friendship is better than before. Xiao Li says: \"You don't talk too much; you're warm.\" I say: \"You don't talk too little; you think a lot.\" We both laughed. Since then, before I say anything, I first think: how will the other person take it?",
+  "newLemmas": [
+    "性格",
+    "相互",
+    "友好",
+    "礼貌",
+    "误会",
+    "道歉",
+    "抱歉",
+    "原谅",
+    "而",
+    "态度",
+    "互相",
+    "尊重",
+    "真正",
+    "友谊",
+    "理解",
+    "交流",
+    "对方",
+    "友情"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "不 是 因为 你 以为 我 拿 了 你 的 手机 ， 而 是 因为 你 说话 的 态度",
+      "gloss": "not because you thought I took your phone, but because of the way you spoke"
+    },
+    {
+      "s": "而 我 话 太 多",
+      "gloss": "while I talk too much"
+    },
+    {
+      "s": "学 会",
+      "gloss": "learn (to)"
+    }
+  ]
+}

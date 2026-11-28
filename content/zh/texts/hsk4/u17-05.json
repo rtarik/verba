@@ -1,0 +1,57 @@
+{
+  "id": "hsk4-u17-05-gan-mao-le",
+  "level": "HSK4",
+  "unit": 17,
+  "order": 5,
+  "title": "我在英国感冒了",
+  "titleEn": "I caught a cold in Britain",
+  "blurbEn": "Two climates, a sudden cold snap and a visit to the doctor.",
+  "grammarRefs": [
+    "jiran-youyu"
+  ],
+  "body": "英国 的 气候 跟 北京 很 不 一样 。 北京 的 冬天 很 寒冷 ， 气温 常常 在 零下 十 度 ； 夏天 是 高温 ， 有 时候 高于 三十五 度 。 英国 的 冬天 不 太 冷 ， 很 少 有 低温 ， 气温 很 少 低于 零 度 ， 可是 常常 下雨 ， 风 也 很 大 。 大卫 说 ： “ 在 英国 ， 一 天 里 有 四季 。 ” 早上 天气 很 晴 ， 下午 就 下雨 了 。\n\n有 一 天 ， 突然 降温 了 ， 风 吹 得 很 大 。 我 穿 得 太 少 ， 第二 天 早上 就 开始 咳嗽 、 头痛 ， 感觉 非常 难受 。 我 一 咳 ， 头 就 痛 。 我 的 体温 是 三十八 度 五 ， 我 发烧 了 。\n\n大卫 说 ： “ 既然 你 发烧 了 ， 就 去 看 大夫 吧 。 ” 我们 去 了 医院 。 大夫 检查 了 一下 ， 说 ： “ 你 感冒 了 。 不 用 打针 ， 吃 药 就 好 。 ” 护士 给 了 我 一些 药 ， 说 ： “ 多 喝 水 ， 别 喝 凉 的 ， 要 喝 热 的 。 ”\n\n回 到 旅馆 ， 我 两 天 都 没 出门 。 房间 里 的 温度 是 二十 度 ， 很 暖和 。 大卫 每 天 都 来 看 我 ， 还 给 我 带 来 热 牛奶 。 我 有点儿 气 自己 ： 为什么 不 多 穿 一点儿 衣服 呢 ？ 两 天 以后 ， 我 的 体温 低 了 ， 也 不 咳嗽 了 。 大卫 说 ： “ 你 看 ， 既然 好 了 ， 我们 明天 去 打 球 吧 ！ ” ",
+  "translationEn": "Britain's climate is very different from Beijing's. Beijing winters are bitterly cold, often ten below zero; summers are hot, sometimes over thirty-five degrees. British winters aren't very cold. There are few really low temperatures and it rarely drops below zero, but it often rains and it's very windy. David says: \"In Britain you get all four seasons in one day.\" The morning is sunny, and by the afternoon it's raining.\n\nOne day the temperature suddenly dropped and a strong wind blew. I wasn't wearing enough, and the next morning I started coughing and had a headache; I felt awful. Every time I coughed, my head hurt. My temperature was 38.5: I had a fever.\n\nDavid said: \"Since you've got a fever, let's go and see a doctor.\" We went to the hospital. The doctor examined me and said: \"You've got a cold. No need for an injection; take some medicine and you'll be fine.\" The nurse gave me some medicine and said: \"Drink lots of water, nothing cold, only hot drinks.\"\n\nBack at the hotel I didn’t go out for two days. The room was twenty degrees, nice and warm. David came to see me every day and brought me hot milk. I was a bit annoyed with myself: why hadn't I worn more clothes? Two days later my temperature went down and I stopped coughing. David said: \"See? Now that you're better, let's go and play ball tomorrow!\"",
+  "newLemmas": [
+    "气候",
+    "寒冷",
+    "气温",
+    "零下",
+    "度",
+    "高温",
+    "高于",
+    "低温",
+    "低于",
+    "降温",
+    "吹",
+    "咳嗽",
+    "头痛",
+    "感觉",
+    "难受",
+    "咳",
+    "痛",
+    "体温",
+    "大夫",
+    "打针",
+    "护士",
+    "凉",
+    "温度",
+    "暖和",
+    "气",
+    "低"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "三十八 度 五",
+      "gloss": "38.5 degrees"
+    },
+    {
+      "s": "气 自己",
+      "gloss": "annoyed with myself"
+    },
+    {
+      "s": "既然 你 发烧 了 ， 就",
+      "gloss": "since you’ve got a fever,"
+    }
+  ]
+}

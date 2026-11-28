@@ -1,0 +1,54 @@
+{
+  "id": "hsk4-u18-01-pai-qiu",
+  "level": "HSK4",
+  "unit": 18,
+  "order": 1,
+  "title": "不仅打得好",
+  "titleEn": "Not just a good player",
+  "blurbEn": "The university volleyball team goes for the championship. 不仅 and 不光.",
+  "grammarRefs": [
+    "bujin-shenzhi"
+  ],
+  "body": "我们 学校 有 一 个 排球 队 ， 队员 都 是 女生 ， 李月 是 队长 。 她 不仅 排球 打 得 好 ， 学习 也 很 好 。 球队 的 教练 是 一 个 老 运动员 ， 他 常常 说 ： “ 打 排球 ， 不光 要 跑 得 快 、 跳 得 高 ， 还 要 会 跟 别人 一起 打 。 ”\n\n今年 ， 北京 有 一 个 大学生 排球 大赛 ， 我们 学校 也 参赛 了 。 一共 有 十六 个 球队 。 第一 场 比赛 ， 我们 赢 了 ； 第二 场 ， 也 赢 了 。 到 了 最后 一 场 ， 我们 遇到 了 去年 的 第一 名 。\n\n那 天 ， 来 了 很 多 球迷 。 不光 我 ， 我们 班 的 同学 都 去 了 。 大家 一直 说 ： “ 加油 ！ 加油 ！ ” 开始 的 时候 ， 我们 打 得 不 好 ， 输 了 很 多 分 。 后来 ， 李月 打 得 越来越 好 ， 我们 终于 打败 了 她们 ！\n\n大家 都 很 激动 ， 李月 兴奋 得 哭 了 。 我们 的 球队 不仅 赢得 了 比赛 ， 还 获奖 了 。 这 个 奖 是 大赛 的 第一 名 ， 奖金 有 一万 块 ！ 教练 说 ： “ 你们 太 棒 了 ！ 不光 是 李月 ， 每 个 队员 都 很 棒 。 ” 李月 说 ： “ 奖金 我们 不 要 ， 送 给 小学 的 学生 买 球 吧 。 ” 那 天 晚上 ， 我们 请 教练 吃 了 晚饭 ， 大家 都 很 开心 。 教练 说 ： “ 明年 我们 还 要 赢 ！ ” ",
+  "translationEn": "Our university has a volleyball team, all women, and Li Yue is the captain. She's not just a good player; she's a good student too. The team's coach is a former athlete, and he often says: \"In volleyball you don't just need to run fast and jump high; you also have to know how to play together.\"\n\nThis year Beijing held a university volleyball championship, and our university took part. There were sixteen teams in all. We won the first match, and the second. In the final we met last year's winners.\n\nLots of fans came that day. Not just me: everyone in our class went. Everybody kept shouting: \"Come on! Come on!\" At first we played badly and lost lots of points. Then Li Yue got better and better, and in the end we beat them!\n\nEveryone was thrilled, and Li Yue was so excited she cried. Our team didn't just win the match; we won a prize too. It was first place in the championship, with ten thousand yuan in prize money! The coach said: \"You were brilliant! Not only Li Yue: every one of you was brilliant.\" Li Yue said: \"We don't want the prize money. Let's give it to the primary school children to buy balls.\" That evening we took the coach out to dinner, and everyone had a great time. The coach said: \"Next year we're going to win again!\"",
+  "newLemmas": [
+    "排球",
+    "队",
+    "队员",
+    "队长",
+    "不仅",
+    "球队",
+    "教练",
+    "不光",
+    "大赛",
+    "参赛",
+    "场",
+    "赢",
+    "球迷",
+    "加油",
+    "输",
+    "打败",
+    "激动",
+    "兴奋",
+    "赢得",
+    "获奖",
+    "奖",
+    "奖金",
+    "棒"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "不仅 排球 打 得 好 ， 学习 也 很 好",
+      "gloss": "not just a good player but a good student too"
+    },
+    {
+      "s": "不光 要 跑 得 快",
+      "gloss": "you don’t just need to run fast"
+    },
+    {
+      "s": "兴奋 得 哭 了",
+      "gloss": "so excited she cried"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "hsk4-u20-03-huan-bao",
+  "level": "HSK4",
+  "unit": 20,
+  "order": 3,
+  "title": "保护地球",
+  "titleEn": "Protecting the earth",
+  "blurbEn": "Li Yue on rubbish, plastic bags and planting trees.",
+  "grammarRefs": [
+    "nandao-jingran"
+  ],
+  "body": "李月 很 关心 环保 。 她 说 ： “ 地球 是 我们 的 家 。 现在 ， 全球 的 空气 污染 越来越 严重 ， 很 多 地方 缺 水 。 我们 要 保护 自然 。 ”\n\n李月 买 东西 从来 不 用 塑料 袋子 ， 她 总是 带 着 自己 的 包 。 她 说 ： “ 一 个 塑料 袋子 ， 要 几 百 年 才 能 变成 土 。 ” 我 很 吃惊 ， 我 竟然 不 知道 这 件 事 ！ 现在 ， 我 也 不 用 塑料 袋子 了 。\n\n在 北京 ， 垃圾 分为 四 种 ， 每 种 都 有 自己 的 垃圾 桶 。 吃 完 的 食物 放 在 一 个 桶 里 ， 塑料 和 纸 放 在 别的 桶 里 。 开始 的 时候 ， 我 常常 放 错 。 李月 说 ： “ 很 多 人 缺少 环保 的 习惯 。 习惯 是 可以 养 的 。 ”\n\n她 还 说 ， 车 太 多 ， 会 产生 很 多 污染 ， 污染 会 引起 很 多 病 。 所以 她 每 天 骑 自行车 上学 。 买 食品 的 时候 ， 她 也 不 买 太 多 ， 因为 吃 不 完 就 是 浪费 。\n\n上 个 星期 ， 学校 有 一 个 活动 ， 叫作 “ 我 的 一 棵 树 ” 。 我们 在 学校 里 种 了 二十 棵 小 树 。 一 棵 小 树 需要 很 多 水 和 好 的 土 。 李月 说 ： “ 植物 能 让 空气 变 得 更 好 。 十 年 以后 ， 这些 树 就 会 很 高 了 。 ” 我 想 ： 保护 地球 ， 不 是 一 个 人 的 事 ， 而 是 每 个 人 的 事 。",
+  "translationEn": "Li Yue cares a lot about the environment. She says: \"The earth is our home. Air pollution around the world is getting worse and worse, and many places are short of water. We have to protect nature.\"\n\nLi Yue never uses plastic bags when she shops; she always takes her own bag. She says: \"A plastic bag takes hundreds of years to turn into soil.\" I was shocked; I hadn't known that at all! Now I don't use plastic bags either.\n\nIn Beijing rubbish is divided into four kinds, each with its own bin. Leftover food goes in one bin, plastic and paper in others. At first I often put things in the wrong one. Li Yue says: \"Lots of people lack green habits. But habits can be built.\"\n\nShe also says too many cars produce a lot of pollution, and pollution causes lots of illnesses. So she cycles to university every day. When she buys food she doesn't buy too much, because what you can't finish is wasted.\n\nLast week the university had an event called \"My Tree\". We planted twenty saplings around the campus. A young tree needs lots of water and good soil. Li Yue says: \"Plants make the air better. In ten years these trees will be tall.\" I think: protecting the earth isn't one person's job; it's everyone's.",
+  "newLemmas": [
+    "环保",
+    "地球",
+    "全球",
+    "空气",
+    "污染",
+    "缺",
+    "保护",
+    "自然",
+    "塑料",
+    "袋子",
+    "土",
+    "分为",
+    "食物",
+    "缺少",
+    "产生",
+    "引起",
+    "食品",
+    "活动",
+    "叫作",
+    "棵",
+    "植物"
+  ],
+  "glosses": {
+    "种": {
+      "lemma": "种",
+      "gloss": "to plant, to grow",
+      "pos": "verb",
+      "py": "zhòng"
+    },
+    "活动": {
+      "lemma": "活动",
+      "gloss": "event, activity",
+      "pos": "noun",
+      "py": "huó dòng"
+    }
+  },
+  "phrases": [
+    {
+      "s": "几 百 年",
+      "gloss": "hundreds of years"
+    },
+    {
+      "s": "竟然 不 知道",
+      "gloss": "hadn’t known at all (to my surprise)"
+    },
+    {
+      "s": "养 的",
+      "gloss": "be built (a habit)"
+    },
+    {
+      "s": "种 了",
+      "gloss": "planted"
+    }
+  ]
+}

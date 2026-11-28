@@ -1,0 +1,52 @@
+{
+  "id": "hsk4-u20-04-xiu-li",
+  "level": "HSK4",
+  "unit": 20,
+  "order": 4,
+  "title": "爸爸修窗户",
+  "titleEn": "Dad fixes the window",
+  "blurbEn": "Flat-pack furniture, an ignored manual and a broken window. 竟然 again.",
+  "grammarRefs": [
+    "nandao-jingran",
+    "chadianr-qianwan"
+  ],
+  "body": "周末 ， 我 回 家 。 爸爸 在 网上 买 了 一些 新 家具 ： 一 张 桌子 和 四 个 椅子 。 家具 送 来 的 时候 ， 在 一 个 很 大 的 盒子 里 ， 要 自己 装 。 盒子 里 有 一 本 说明书 。 爸爸 说 ： “ 装 家具 很 简单 ， 不 用 看 说明书 。 ”\n\n可是 两 个 小时 以后 ， 桌子 还是 没 装 好 。 妈妈 说 ： “ 你 看看 说明书 吧 。 ” 爸爸 不 说话 。 最后 ， 我 拿 来 说明书 ， 跟 爸爸 一起 一 个 一 个 地 看 ， 半 个 小时 就 装 好 了 。\n\n客厅 的 窗户 也 坏 了 ， 关 不 上 。 爸爸 说 ： “ 我 来 修 ！ ” 他 弄 了 很 久 ， 窗户 没 修 好 ， 他 的 手 却 破 了 。 我们 都 很 吃惊 ： 一 个 小 窗户 ， 竟然 这么 难 修 ！ 妈妈 说 ： “ 你 别 修 了 ， 我们 请 人 来 修理 吧 。 ” 爸爸 不 敢 说话 了 。\n\n第二 天 ， 修理 的 人 来 了 。 他 说明 了 一下 窗 的 问题 ， 十 分钟 就 修 好 了 。\n\n晚饭 是 妈妈 在 厨房 做 的 。 妈妈 以前 是 一 个 厨师 ， 她 用 刀 用 得 非常 好 ， 做 的 菜 也 非常 好吃 。 爸爸 笑 着 说 ： “ 我 修 不 好 窗户 ， 你 也 修 不 好 。 我 做 不 好 菜 ， 你 却 做 得 很 好 ！ ” 吃 完 饭 ， 我们 一 家 人 在 院子 里 坐 着 ， 喝 茶 ， 聊天儿 。 院子 里 的 花 都 开 了 ， 很 漂亮 。",
+  "translationEn": "At the weekend I went home. Dad had bought some new furniture online: a table and four chairs. When it was delivered it came in an enormous box, and you had to put it together yourself. There was a manual in the box. Dad said: \"Putting furniture together is easy. No need for the manual.\"\n\nBut two hours later the table still wasn't done. Mum said: \"Have a look at the manual.\" Dad said nothing. In the end I fetched the manual, went through it step by step with Dad, and in half an hour it was done.\n\nThe living-room window was broken too: it wouldn't shut. Dad said: \"I'll fix it!\" He fiddled with it for ages; the window didn't get fixed, but his hand got cut. We were all amazed: one little window, so hard to fix! Mum said: \"Stop it. Let's get someone in to repair it.\" Dad didn't dare say a word.\n\nThe next day the repairman came. He explained what was wrong with the window and fixed it in ten minutes.\n\nMum made dinner in the kitchen. She used to be a chef; she's brilliant with a knife, and her cooking is wonderful. Dad said with a laugh: \"I can't fix windows, and neither can you. But I can't cook, and you can!\" After dinner the family sat in the courtyard drinking tea and chatting. The flowers in the courtyard were all out, and lovely.",
+  "newLemmas": [
+    "家具",
+    "盒子",
+    "装",
+    "说明书",
+    "客厅",
+    "窗户",
+    "修",
+    "弄",
+    "修理",
+    "敢",
+    "说明",
+    "窗",
+    "厨房",
+    "厨师",
+    "刀",
+    "院子"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "一 个 一 个 地",
+      "gloss": "one by one"
+    },
+    {
+      "s": "弄 了 很 久",
+      "gloss": "fiddled with it for ages"
+    },
+    {
+      "s": "竟然 这么 难 修",
+      "gloss": "so hard to fix (to our surprise)"
+    },
+    {
+      "s": "不 敢 说话",
+      "gloss": "didn’t dare say a word"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "hsk4-u16-02-shang-ke",
+  "level": "HSK4",
+  "unit": 16,
+  "order": 2,
+  "title": "即使说错了也没关系",
+  "titleEn": "Even if you get it wrong",
+  "blurbEn": "Classes, a strict professor and a mid-term exam. 即使…也.",
+  "grammarRefs": [
+    "jishi-ye"
+  ],
+  "body": "大学 的 学习 跟 高中 很 不 一样 。 我 是 英文 专业 的 学生 ， 这 个 学期 有 六 个 课程 ： 阅读 、 口语 、 听力 、 语法 、 作文 ， 还 有 一 个 历史 课 。\n\n教 我们 阅读 的 是 王 教授 。 王 教授 已经 六十 多 岁 了 ， 教学 非常 认真 。 每 次 上课 ， 他 都 先 点名 。 即使 只 有 一 个 学生 没 来 ， 他 也 要 问 ： “ 他 去 哪儿 了 ？ ” 上课 以前 ， 他 要求 我们 预习 课文 ； 下课 以后 ， 我们 还 要 复习 。 晚上 ， 很 多 同学 都 在 图书馆 自习 。 即使 是 周末 ， 我们 的 功课 也 很 多 。\n\n口语 课 上 ， 老师 让 我们 多 说 。 她 说 ： “ 即使 说 错 了 ， 也 没关系 。 课堂 上 的 错误 是 学习 的 机会 。 ” 所以 现在 ， 即使 不 会 说 ， 我 也 会 试 一下 。\n\n期中 考试 有 笔试 ， 也 有 口语 考试 。 笔试 的 试题 不 难 ， 可是 很 多 。 有 一 个 题 是 关于 语法 的 ， 我 写 了 两 个 答案 ， 都 错 了 。 考试 以后 ， 我 去 问 老师 。 在 我们 学校 ， 师生 关系 很 好 ， 教师 都 很 热情 。 老师 说 ： “ 很 多 词语 和 语法 在 课堂 上 学 不 完 ， 你们 还 要 自学 。 ”\n\n期末 考试 以后 ， 我 打算 每 天 用 英文 写 作文 ， 即使 很 短 也 好 。",
+  "translationEn": "University studying is very different from high school. I'm an English major, and this term I have six courses: reading, speaking, listening, grammar, writing, and a history course.\n\nProfessor Wang teaches us reading. He's over sixty and takes his teaching very seriously. Every class, he takes the register first. Even if just one student is missing, he asks: \"Where's he gone?\" Before class he wants us to prepare the text; after class we have to revise. In the evenings lots of students study on their own in the library. Even at weekends we have lots of work.\n\nIn speaking class the teacher has us talk as much as possible. She says: \"Even if you get it wrong, it doesn't matter. Mistakes in class are a chance to learn.\" So now, even when I can't say something, I have a go.\n\nThe mid-term exam has a written paper and a speaking test. The written questions weren't hard, but there were lots of them. One was about grammar; I wrote two answers and both were wrong. After the exam I went to ask the teacher. At our university teachers and students get on well, and the teachers are all very friendly. She said: \"There are many words and a lot of grammar you can't finish in class. You need to study on your own as well.\"\n\nAfter the end-of-term exams I plan to write something in English every day, even if it's only a short one.",
+  "newLemmas": [
+    "课程",
+    "阅读",
+    "口语",
+    "听力",
+    "语法",
+    "作文",
+    "教授",
+    "教学",
+    "点名",
+    "即使",
+    "预习",
+    "自习",
+    "功课",
+    "课堂",
+    "错误",
+    "期中",
+    "笔试",
+    "试题",
+    "答案",
+    "师生",
+    "教师",
+    "词语",
+    "自学",
+    "期末"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "即使 只 有 一 个 学生 没 来 ， 他 也",
+      "gloss": "even if only one student is missing, he still"
+    },
+    {
+      "s": "即使 说 错 了 ， 也 没关系",
+      "gloss": "even if you get it wrong, it doesn’t matter"
+    },
+    {
+      "s": "即使 很 短 也 好",
+      "gloss": "even a short one will do"
+    }
+  ]
+}

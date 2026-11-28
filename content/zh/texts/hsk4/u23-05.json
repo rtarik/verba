@@ -1,0 +1,64 @@
+{
+  "id": "hsk4-u23-05-zai-jian-ying-guo",
+  "level": "HSK4",
+  "unit": 23,
+  "order": 5,
+  "title": "再见，英国",
+  "titleEn": "Goodbye, Britain",
+  "blurbEn": "David sees me off at the airport with chocolate and a surprise. 多么, 值得, 正好.",
+  "grammarRefs": [
+    "you-a-you-b"
+  ],
+  "body": "第二 天 早上 ， 我 要 离开 英国 了 。 大卫 正好 那 天 没有 课 ， 送 我 去 机场 。\n\n在 车 上 ， 我 一直 看 着 外面 。 一 个 月 ， 过 得 多么 快 啊 ！ 我 想 起 了 这里 的 一切 ： 老师 、 同学 、 动物园 的 老虎 … … 这 一 个 月 让 我 有 很 多 感受 。 英国 的 老 房子 很 有 历史 感 ， 夏天 那么 冷 ， 在 中国 是 很 少见 的 。\n\n这 一 个 月 ， 我 远离 了 家 ， 一 个 人 生活 ， 学 到 了 很 多 。 我 的 英文 大大 提高 了 。 我 现有 的 英文 水平 ， 已经 能 跟 英国 人 说 很 久 的 话 了 。 这 一 趟 花 了 很 多 钱 ， 可是 很 值 。\n\n我 稍微 有点儿 难过 。 大卫 说 ： “ 你 别 难过 ， 我们 有着 共同 的 爱好 ， 以后 一定 还 会 见面 的 。 说不定 明年 我 就 去 中国 了 。 ” 我 说 ： “ 嗯 。 ”\n\n大卫 又 说 ： “ 真 巧 ， 我 下 个 月 也 要 去 中国 ！ ” 我 说 ： “ 太 好 了 ！ 我 可以 带 你 去 很 多 值得 去 的 地方 。 ” 可惜 ， 他 只 能 在 中国 待 一 个 星期 。 我 说 ： “ 一 个 星期 也 好 ， 我们 可以 一起 去 我 的 老家 看看 。 ”\n\n到 了 机场 ， 我 先 给 妈妈 打 了 个 电话 ， 好 让 她 放心 。 大卫 给 了 我 一些 巧克力 ， 说 ： “ 路上 吃 。 ” 我 用 纸巾 擦 了 擦 眼睛 。 眼前 的 这 个 朋友 ， 我 认识 他 已经 三 年 了 。 我 多么 希望 能 再 待 一 个 月 啊 ！",
+  "translationEn": "The next morning I was leaving Britain. As it happened, David had no classes that day, so he saw me off at the airport.\n\nIn the car I kept looking out of the window. How fast that month went! I thought of everything here: the teacher, my classmates, the tiger at the zoo... This month gave me so many impressions. Britain's old houses have such a sense of history, and a summer that cold is rare in China.\n\nThis month I was far from home and living on my own, and I learnt a lot. My English improved enormously. At my current level I can already talk with British people for ages. The trip cost a lot of money, but it was worth it.\n\nI felt a little sad. David said: \"Don't be sad. We've got the same interests; we're sure to see each other again. Maybe I'll be in China next year.\" I said: \"Mm.\"\n\nThen David said: \"Funny thing: I'm going to China next month too!\" I said: \"Brilliant! I can take you to lots of places worth seeing.\" Sadly, he can only stay in China for a week. I said: \"A week is still good. We can go and see my home town together.\"\n\nAt the airport I rang Mum first, so she wouldn't worry. David gave me some chocolate. \"For the journey,\" he said. I wiped my eyes with a tissue. I've known this friend in front of me for three years now. How I wished I could stay another month!",
+  "newLemmas": [
+    "正好",
+    "多么",
+    "一切",
+    "感受",
+    "感",
+    "少见",
+    "远离",
+    "大大",
+    "现有",
+    "值",
+    "稍微",
+    "有着",
+    "共同",
+    "说不定",
+    "嗯",
+    "巧",
+    "值得",
+    "待",
+    "巧克力",
+    "擦",
+    "眼前"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "多么 快 啊",
+      "gloss": "how fast!"
+    },
+    {
+      "s": "历史 感",
+      "gloss": "a sense of history"
+    },
+    {
+      "s": "说 很 久 的 话",
+      "gloss": "talk for ages"
+    },
+    {
+      "s": "很 值",
+      "gloss": "well worth it"
+    },
+    {
+      "s": "真 巧",
+      "gloss": "funny thing, what a coincidence"
+    },
+    {
+      "s": "擦 了 擦 眼睛",
+      "gloss": "wiped my eyes"
+    }
+  ]
+}

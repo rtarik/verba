@@ -1,0 +1,78 @@
+{
+  "id": "hsk4-u22-05-xue-han-yu",
+  "level": "HSK4",
+  "unit": 22,
+  "order": 5,
+  "title": "学汉语，学英文",
+  "titleEn": "Learning Chinese, learning English",
+  "blurbEn": "David and I compare our two languages. 对于, 作为, 按照, 不如, 相比.",
+  "grammarRefs": [
+    "duiyu-zuowei",
+    "buru-xiangbi"
+  ],
+  "body": "大卫 学 汉语 已经 三 年 了 ， 他 的 普通话 说 得 很 流利 。 在 这么 多 外语 之中 ， 他 尤其 喜欢 汉语 。 他 以后 想 作为 翻译 去 中国 工作 。\n\n有 一 天 ， 我们 讨论 汉语 和 英文 的 特点 。 大卫 说 ： “ 对于 外国 人 来 说 ， 汉语 最 难 的 是 汉字 。 常 用 的 汉字 就 有 三千 个 ， 其中 很 多 都 很 像 ， 例如 ‘ 大 ’ 和 ‘ 太 ’ 。 ”\n\n我 说 ： “ 可是 汉语 也 有 好处 ， 语法 比较 简单 。 举 个 例子 ： 汉语 说 ‘ 我 去 ’ 、 ‘ 他 去 ’ ， ‘ 去 ’ 都 不 变 。 英文 就 不 一样 了 。 ” 大卫 说 ： “ 和 英文 相比 ， 汉语 的 词 更加 短 。 可是 我 写 汉字 不如 说 话 好 。 ”\n\n大卫 每 天 都 按照 老师 说 的 方法 ， 写 二十 个 汉字 。 按 这 个 速度 ， 一 年 他 就 能 写 七千 多 个 了 ！ 他 的 汉字 写 得 一 天 比 一 天 好 。\n\n我 对 他 说 ： “ 英文 也 不 容易 。 英文 有 很 多 词 跟 海洋 有关 ， 因为 英国 周围 都 是 海 。 中国 在 亚洲 ， 很 多 地方 离 海 很 远 ， 所以 汉语 不 是 这样 。 ” 大卫 说 ： “ 你 说 得 对 。 每 种 语言 都 有 自己 的 特点 。 汉语 是 汉语 ， 英文 是 英文 ， 不 能 一样 学 。 ”\n\n老师 上 课 的 时候 常常 举例 ， 她 说 ， 学 两 种 语言 有 好处 ， 也 有 坏处 ： 好处 是 你 会 更 了解 世界 ， 坏处 是 你 有时 会 说 错 话 。 说 到 这里 ， 大卫 举 起 手 ， 说 ： “ 我 同意 ！ 上 个 星期 我 跟 中国 朋友 说 ‘ 我 很 想 你 ’ ， 可是 我 想 说 的 是 ‘ 我 很 饿 ’ 。 ” 大家 都 笑 了 。",
+  "translationEn": "David has been learning Chinese for three years and speaks fluent Mandarin. Of all the foreign languages, Chinese is the one he likes best. He wants to work in China as a translator one day.\n\nOne day we were talking about what makes Chinese and English different. David said: \"For foreigners, the hardest thing about Chinese is the characters. There are three thousand in everyday use, and lots of them look alike, such as 大 and 太.\"\n\nI said: \"But Chinese has its advantages too: the grammar is fairly simple. For example, Chinese says 'I go' and 'he goes' with the same 去. English isn't like that.\" David said: \"Compared with English, Chinese words are even shorter. But my writing is still not as good as my speaking.\"\n\nEvery day David writes twenty characters, the way his teacher showed him. At that rate he'll be able to write over seven thousand in a year! His characters get better by the day.\n\nI said to him: \"English isn't easy either. It has lots of words to do with the sea, because Britain is surrounded by it. China is in Asia and many places are far from the sea, so Chinese isn't like that.\" David said: \"You're right. Every language has its own character. Chinese is Chinese and English is English; you can't learn them the same way.\"\n\nOur teacher often gives examples in class. She says learning two languages has advantages and disadvantages: the advantage is you understand the world better, the disadvantage is you sometimes say the wrong thing. At that point David put his hand up and said: \"Agreed! Last week I told a Chinese friend 'I miss you' when what I wanted to say was 'I'm hungry'.\" Everyone laughed.",
+  "newLemmas": [
+    "普通话",
+    "流利",
+    "之中",
+    "尤其",
+    "作为",
+    "翻译",
+    "特点",
+    "对于",
+    "其中",
+    "例如",
+    "好处",
+    "举",
+    "例子",
+    "相比",
+    "更加",
+    "不如",
+    "按照",
+    "按",
+    "海洋",
+    "亚洲",
+    "举例",
+    "坏处"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "对于 外国 人 来 说",
+      "gloss": "for foreigners"
+    },
+    {
+      "s": "作为 翻译",
+      "gloss": "as a translator"
+    },
+    {
+      "s": "举 个 例子",
+      "gloss": "for example, to give an example"
+    },
+    {
+      "s": "不如 说 话 好",
+      "gloss": "not as good as speaking"
+    },
+    {
+      "s": "按 这 个 速度",
+      "gloss": "at that rate"
+    },
+    {
+      "s": "举 起 手",
+      "gloss": "put a hand up"
+    },
+    {
+      "s": "说 错 话",
+      "gloss": "say the wrong thing"
+    },
+    {
+      "s": "一 天 比 一 天 好",
+      "gloss": "better by the day"
+    },
+    {
+      "s": "汉语 是 汉语 ， 英文 是 英文",
+      "gloss": "Chinese is Chinese and English is English"
+    }
+  ]
+}

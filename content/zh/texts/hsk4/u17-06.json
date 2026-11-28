@@ -1,0 +1,56 @@
+{
+  "id": "hsk4-u17-06-gan-fei-ji",
+  "level": "HSK4",
+  "unit": 17,
+  "order": 6,
+  "title": "要是错过了航班",
+  "titleEn": "If we miss the flight",
+  "blurbEn": "Table tennis, a traffic jam and a race to the gate. Unit 17 put together.",
+  "grammarRefs": [
+    "yaoshi-fouze",
+    "jiran-youyu"
+  ],
+  "body": "回 北京 的 那 天 ， 我 的 航班 是 下午 三 点 的 。 大卫 说 ： “ 时间 还 早 ， 我们 去 打 一会儿 乒乓球 吧 ！ ” 大卫 的 乒乓球 打 得 很 好 。 我们 打 了 一 个 多 小时 ， 都 忘 了 时间 。\n\n十二 点 了 ！ 大卫 说 ： “ 我们 要 赶紧 走 ， 否则 就 来不及 了 ！ ” 于是 ， 我们 赶快 回 旅馆 拿 行李 、 结账 ， 然后 打车 去 机场 。 路上 又 堵车 了 。 我 很 着急 ： “ 要是 错过 了 航班 ， 怎么办 ？ ” 大卫 说 ： “ 别 急 ， 来得及 。 坐 飞机 要 提前 两 个 小时 到 ， 我们 一 点 能 到 。 ”\n\n可是 车 开 得 很 慢 。 等到 我们 到 机场 ， 已经 一 点 半 了 。 要是 再 迟 一点儿 ， 我 就 赶 不 上 了 。 我 赶紧 跑 进去 安检 。 最后 ， 我 赶上 了 ！ 我 是 最后 一 个 登机 的 乘客 。 飞机 准时 起飞 了 。\n\n我 想 ： 要是 我们 没 去 打 乒乓球 ， 就 不 会 这么 着急 了 。 可是 ， 既然 已经 赶上 了 ， 就 别 想 了 。\n\n到 了 北京 ， 我 给 大卫 发 了 一 个 邮件 ： “ 我 按时 到 了 。 谢谢 你 ！ 这 次 旅行 既 有意思 ， 又 让 我 学 到 了 很 多 。 再说 ， 你 的 乒乓球 打 得 真 好 ！ ” 大卫 说 ： “ 下 次 我们 要 及时 走 ， 否则 我 又 要 担心 了 。 ” 我 只好 说 ： “ 都 是 我 的 手表 不 准 ！ ” ",
+  "translationEn": "On the day I went back to Beijing, my flight was at three in the afternoon. David said: \"There's still plenty of time; let's play some table tennis!\" David is very good at it. We played for over an hour and forgot the time.\n\nTwelve o'clock! David said: \"We need to go right now, or we'll be too late!\" So we rushed back to the hotel for my luggage, paid the bill and took a taxi to the airport. There was another traffic jam on the way. I was very worried: \"What if we miss the flight?\" David said: \"Don't worry, there's time. You need to be at the airport two hours early, and we'll be there by one.\"\n\nBut the car crawled along. By the time we reached the airport, it was half past one. Any later and I wouldn't have made it. I rushed in to security. In the end I made it! I was the last passenger to board. The plane took off on time.\n\nI thought: if we hadn't gone to play table tennis, we wouldn't have been in such a rush. But since I'd made it, there was no point thinking about it.\n\nIn Beijing I emailed David: \"I got here on time. Thank you! The trip was both fun and taught me a lot. And besides, you're really good at table tennis!\" David said: \"Next time let's leave in good time, or I'll be worrying again.\" All I could say was: \"It's my watch: it's never right!\"",
+  "newLemmas": [
+    "乒乓球",
+    "赶紧",
+    "否则",
+    "来不及",
+    "赶快",
+    "要是",
+    "错过",
+    "来得及",
+    "提前",
+    "等到",
+    "迟",
+    "赶",
+    "赶上",
+    "准时",
+    "按时",
+    "既",
+    "再说",
+    "及时",
+    "只好",
+    "准"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "否则 就 来不及 了",
+      "gloss": "otherwise we’ll be too late"
+    },
+    {
+      "s": "要是 再 迟 一点儿",
+      "gloss": "any later"
+    },
+    {
+      "s": "赶 不 上",
+      "gloss": "not make it in time"
+    },
+    {
+      "s": "既 有意思 ， 又",
+      "gloss": "both fun and"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "hsk4-u21-05-zu-fang-zi",
+  "level": "HSK4",
+  "unit": 21,
+  "order": 5,
+  "title": "姐姐租房子",
+  "titleEn": "My sister rents a flat",
+  "blurbEn": "A flat in the suburbs, a retired landlord and two keys. 把 with numbers.",
+  "grammarRefs": [
+    "ba-2"
+  ],
+  "body": "姐姐 现在 在 一 个 中学 当 老师 。 她 想 在 学校 附近 租 一 个 房子 。 可是 市区 的 房租 太 贵 了 ， 最后 她 在 郊区 找 到 了 一 个 出租 的 房子 。\n\n这 个 地方 以前 是 农村 的 一 个 小 村 ， 现在 已经 变成 城 了 。 周围 有 很 多 新 楼 ， 对面 有 一 个 公园 和 一 个 餐厅 ， 坐 地铁 到 首都 机场 只 要 四十 分钟 。\n\n房东 是 一 位 老人 ， 以前 是 医院 的 院长 ， 现在 已经 不 工作 了 。 他 一 个 人 住 ， 无 儿 无 女 。 姐姐 第一 次 去 看 房子 的 时候 ， 敲 了 半 天 门 ， 院长 才 来 开 门 。 他 笑 着 说 ： “ 对不起 ， 我 耳朵 不 太 好 。 ”\n\n房子 不 大 ， 可是 很 干净 。 厨房 和 厕所 的 卫生 都 很 好 。 院长 说 ： “ 以前 住 在 这里 的 人 留下 了 一些 东西 ， 你 不 要 的话 ， 我 帮 你 拿 走 。 ” 他 把 两 把 钥匙 给 了 姐姐 ， 一 把 是 楼 门 的 ， 一 把 是 房间 的 。\n\n搬 进去 那 天 ， 我 去 帮 她 。 姐姐 说 ： “ 我们 先 把 厨房 的 碗 洗 一 洗 。 ” 我们 把 二十 个 箱子 搬 上 了 楼 ， 还 剩 三 个 在 下面 。 我 问 姐姐 ： “ 这 个 区 的 地址 是 什么 ？ 我 要 告诉 妈妈 。 ” 姐姐 把 地址 写 给 了 我 。\n\n晚上 ， 院长 上门 来 看 我们 ， 还 带 来 了 一些 水果 。 他 说 ： “ 有 问题 就 给 我 打 电话 。 ” 姐姐 说 ， 这 是 她 第一 次 有 自己 的 家 ， 她 想 在 这里 留 很 长 时间 。",
+  "translationEn": "My sister teaches at a secondary school now. She wanted to rent somewhere near the school, but rents in the city were too high, and in the end she found a flat to let in the suburbs.\n\nThe area used to be a little village in the countryside; now it's part of the city. There are lots of new buildings around, a park and a restaurant across the road, and the underground gets you to the capital's airport in forty minutes.\n\nThe landlord is an old man who used to be the director of a hospital and has now retired. He lives alone, with no children. The first time my sister went to see the flat, she knocked for ages before he came to the door. He laughed: \"Sorry, my ears aren't very good.\"\n\nThe flat isn't big, but it's very clean, and the kitchen and toilet are spotless. The old director said: \"The people who lived here before left a few things. If you don't want them, I'll take them away for you.\" He gave my sister two keys: one for the front door, one for the flat.\n\nOn moving day I went to help her. \"Let's give the kitchen bowls a wash first,\" she said. We carried twenty boxes upstairs, with three still left downstairs. I asked her: \"What's the address here? I want to tell Mum.\" She wrote it down for me.\n\nThat evening the old director called round to see us and brought some fruit. \"If anything's wrong, just ring me,\" he said. My sister says it's the first time she's had a home of her own, and she wants to stay a long time.",
+  "newLemmas": [
+    "租",
+    "市区",
+    "房租",
+    "郊区",
+    "出租",
+    "农村",
+    "村",
+    "城",
+    "周围",
+    "对面",
+    "餐厅",
+    "首都",
+    "房东",
+    "院长",
+    "无",
+    "儿",
+    "敲",
+    "厕所",
+    "卫生",
+    "留下",
+    "钥匙",
+    "剩",
+    "区",
+    "地址",
+    "上门",
+    "留"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "敲 了 半 天 门",
+      "gloss": "knocked for ages"
+    },
+    {
+      "s": "留下 了 一些 东西",
+      "gloss": "left a few things behind"
+    },
+    {
+      "s": "把 两 把 钥匙 给 了 姐姐",
+      "gloss": "gave my sister two keys"
+    },
+    {
+      "s": "把 二十 个 箱子 搬 上 了 楼",
+      "gloss": "carried twenty boxes upstairs"
+    },
+    {
+      "s": "还 剩 三 个",
+      "gloss": "three still left"
+    },
+    {
+      "s": "无 儿 无 女",
+      "gloss": "with no children"
+    },
+    {
+      "s": "洗 一 洗",
+      "gloss": "give it a wash"
+    }
+  ]
+}

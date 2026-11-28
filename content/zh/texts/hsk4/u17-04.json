@@ -1,0 +1,49 @@
+{
+  "id": "hsk4-u17-04-jiao-tong",
+  "level": "HSK4",
+  "unit": 17,
+  "order": 4,
+  "title": "交通",
+  "titleEn": "Getting around",
+  "blurbEn": "Motorways, traffic police, and how Beijing gets about.",
+  "grammarRefs": [
+    "jiran-youyu"
+  ],
+  "body": "回 城市 的 时候 ， 大卫 开车 ， 我们 走 的 是 高速 公路 。 英国 的 道路 跟 中国 的 不 一样 ， 车 在 左边 走 。 大卫 开 得 很 慢 ， 车速 一直 在 一百 公里 以内 。 我 说 ： “ 你 可以 开 快 一点儿 。 ” 他 说 ： “ 高速 上 有 交警 ， 再 快 就 不 安全 了 。 ” 走 了 两 个 小时 ， 我们 在 一 个 加油站 停车 ， 休息 了 一会儿 。\n\n进 了 城市 ， 就 开始 堵车 了 ， 街道 上 都 是 车 。 到 了 一 个 十字路口 ， 红绿灯 坏 了 ， 一 个 交警 站 在 路 中间 。 我们 等 了 二十 分钟 才 过去 。 大卫 家 附近 的 停车场 很 小 ， 没有 车位 了 ， 我们 只 能 在 路边 停车 。\n\n大卫 说 ： “ 由于 英国 的 公交车 很 贵 ， 因此 很 多 人 都 开车 。 ” 我 告诉 他 ， 北京 也 常常 堵车 。 所以 很 多 人 不 开车 ， 乘坐 地铁 和 公交车 。 北京 的 地铁 很 方便 ， 换乘 也 很 快 。 距离 近 的 地方 ， 很 多 人 骑 电动车 去 。 去 机场 可以 乘 大巴 ， 每 个 乘客 只 要 二十 块 。\n\n去 别的 城市 ， 中国人 常常 坐 动车 。 动车 很 快 ， 也 很 舒服 。 从 北京 到 南方 的 一些 城市 ， 有 一千 多 公里 ， 坐 动车 只 要 五 个 多 小时 。 大卫 说 ： “ 既然 动车 这么 方便 ， 下 次 我 去 中国 ， 我们 就 坐 动车 去 旅游 吧 ！ ” ",
+  "translationEn": "On the way back to the city David drove, and we took the motorway. British roads are different from Chinese ones: cars drive on the left. David drove slowly, always under a hundred kilometres an hour. I said: \"You can go a bit faster.\" He said: \"There are traffic police on the motorway, and any faster wouldn't be safe.\" After two hours we stopped at a petrol station and had a rest.\n\nOnce we got into the city, the traffic jams started; the streets were full of cars. At one crossroads the lights were broken, and a traffic policeman was standing in the middle of the road. We waited twenty minutes to get across. The car park near David's home is small and there were no spaces left, so we had to park on the street.\n\nDavid said: \"Because buses are expensive in Britain, lots of people drive.\" I told him Beijing has lots of jams too, so many people don't drive but take the metro and buses. The Beijing metro is very convenient, and changing lines is quick. For short distances, lots of people ride electric scooters. To get to the airport you can take a coach, just twenty yuan a passenger.\n\nTo go to other cities, Chinese people often take the bullet train. It's fast and comfortable. From Beijing to some cities in the south is over a thousand kilometres, and the bullet train takes only five-odd hours. David said: \"Since the bullet train is so convenient, next time I come to China, let's travel by bullet train!\"",
+  "newLemmas": [
+    "高速",
+    "公路",
+    "道路",
+    "车速",
+    "公里",
+    "以内",
+    "交警",
+    "加油站",
+    "停车",
+    "堵车",
+    "街道",
+    "十字路口",
+    "停车场",
+    "车位",
+    "乘坐",
+    "换乘",
+    "距离",
+    "电动车",
+    "乘",
+    "大巴",
+    "乘客",
+    "动车"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "一百 公里 以内",
+      "gloss": "under a hundred kilometres (an hour)"
+    },
+    {
+      "s": "由于 英国 的 公交车 很 贵 ， 因此",
+      "gloss": "because buses are expensive in Britain,"
+    }
+  ]
+}

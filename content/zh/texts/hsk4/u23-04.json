@@ -1,0 +1,81 @@
+{
+  "id": "hsk4-u23-04-wan-hui",
+  "level": "HSK4",
+  "unit": 23,
+  "order": 4,
+  "title": "告别晚会",
+  "titleEn": "The farewell party",
+  "blurbEn": "Every group does a turn, and the teacher sums up the month. 一方面 … 另一方面, 随着, 各.",
+  "grammarRefs": [
+    "yifangmian-suizhe"
+  ],
+  "body": "最后 一 天 ， 学校 举办 了 一 个 晚会 。 这 是 我们 班 最后 一 次 活动 。 晚会 在 学校 的 大 楼 里 举行 ， 各个 班 的 学生 都 来 了 ， 来 了 一 屋子 人 。\n\n晚会 之前 ， 老师 让 我们 每 五 个 人 一 组 ， 一共 三 个 小组 ， 每 个 小组 要 准备 一 项 节目 。 老师 把 节目 的 顺序 列 在 一 张 表 上 ： 第一 是 唱 歌 ， 第二 是 跳舞 ， 最后 是 我们 组 。\n\n我们 组 做 中国 菜 ！ 我 做 了 西红柿 鸡蛋 ， 加上 大卫 的 饺子 ， 大家 全都 很 喜欢 。 我们 一共 做 了 一 桌子 菜 。 老师 说 ： “ 想 吃 什么 ， 拿 就是 了 。 ” 全 班 同学 都 说 ， 这 是 他们 吃 过 的 最 好吃 的 中国 菜 。\n\n吃 饭 之前 ， 老师 说 ： “ 各位 同学 ， 你们 是 从 世界 各地 来 的 。 这 一 个 月 ， 一 方面 ， 你们 学 了 英文 ； 另 一 方面 ， 你们 也 交 了 很 多 朋友 。 随着 你们 的 英文 越来越 好 ， 你们 会 看 到 一 个 更 大 的 世界 。 ”\n\n随着 音乐 响 起来 ， 大家 都 开始 跳舞 了 。 各种 国家 的 歌 ， 我们 都 唱 了 。 另外 ， 学校 还 给 了 每 个 人 一 张 会员 卡 ， 说 以后 可以 加入 学校 的 网上 学习 班 。\n\n我 去 拿 饮料 的 时候 ， 顺便 给 大家 拍 了 很 多 照片 。 老师 说 ， 各 组 的 节目 都 很 好 。 大家 随便 坐 ， 随便 吃 ， 一直 玩 到 十二 点 。 那 天 晚上 ， 我 很 晚 才 睡 。",
+  "translationEn": "On the last day the school held a party. It was our class's last event. The party was in the school's main building, and students from every class came: the room was packed.\n\nBeforehand the teacher put us into groups of five, three groups in all, and each group had to prepare a turn. She listed the order on a sheet: first singing, then dancing, and last our group.\n\nOur group made Chinese food! I made tomato and egg, and with David's dumplings as well, everyone loved it. We made a whole tableful of food. The teacher said: \"Whatever you want, just help yourselves.\" The whole class said it was the best Chinese food they'd ever had.\n\nBefore we ate, the teacher said: \"Everyone, you've come here from all over the world. This month, on the one hand, you've learnt English; on the other, you've made lots of friends. As your English gets better and better, you'll see a bigger world.\"\n\nAs the music started, everyone began to dance. We sang songs from every country there. The school also gave each of us a membership card and said we could join its online classes later.\n\nThe teacher said every group's turn had been great. When I went to get drinks I took lots of photos of everyone while I was at it. Everyone sat where they liked and ate what they liked, and we partied until midnight. I didn't get to bed till very late that night.",
+  "newLemmas": [
+    "举办",
+    "举行",
+    "各个",
+    "组",
+    "小组",
+    "项",
+    "顺序",
+    "列",
+    "加上",
+    "全都",
+    "全",
+    "各位",
+    "各地",
+    "另",
+    "随着",
+    "各种",
+    "另外",
+    "会员",
+    "加入",
+    "顺便",
+    "各",
+    "随便"
+  ],
+  "glosses": {
+    "活动": {
+      "lemma": "活动",
+      "gloss": "event, activity",
+      "pos": "noun",
+      "py": "huó dòng"
+    }
+  },
+  "phrases": [
+    {
+      "s": "每 五 个 人 一 组",
+      "gloss": "in groups of five"
+    },
+    {
+      "s": "一 屋子 人",
+      "gloss": "a roomful of people"
+    },
+    {
+      "s": "一 桌子 菜",
+      "gloss": "a tableful of food"
+    },
+    {
+      "s": "拿 就是 了",
+      "gloss": "just help yourselves"
+    },
+    {
+      "s": "一 方面",
+      "gloss": "on the one hand",
+      "at": 149
+    },
+    {
+      "s": "另 一 方面",
+      "gloss": "on the other hand"
+    },
+    {
+      "s": "随着 音乐 响 起来",
+      "gloss": "as the music started"
+    },
+    {
+      "s": "随便 坐 ， 随便 吃",
+      "gloss": "sat and ate as they liked"
+    }
+  ]
+}

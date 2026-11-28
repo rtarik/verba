@@ -1,0 +1,52 @@
+{
+  "id": "hsk4-u16-05-ya-li",
+  "level": "HSK4",
+  "unit": 16,
+  "order": 5,
+  "title": "压力",
+  "titleEn": "Stress",
+  "blurbEn": "Exam season, bad dreams and a friend who drags you to the gym.",
+  "grammarRefs": [
+    "wulun-dou"
+  ],
+  "body": "期末 快要 到 了 ， 大家 的 压力 都 很 大 。 图书馆 里 ， 从 早晨 到 夜晚 都 是 人 。 我 也 很 紧张 ， 每 天 都 学习 到 半 夜 。\n\n晚上 我 往往 睡 不 好 ， 老是 做梦 。 有 一 次 ， 我 梦 见 自己 考试 迟到 了 ， 试题 一 个 也 不 会 。 我 一下 就 醒 了 ， 那 时候 才 早上 五 点 。 白天 上课 的 时候 ， 我 很 困 ， 老师 说 的 话 我 都 没 听 进去 。 我 在 日记 里 写 ： “ 压力 太 大 了 ， 不管 怎么样 ， 我 不 能 再 这样 下去 了 。 ” 我 觉得 有 什么 东西 压 着 我 。\n\n小 王 说 ： “ 你 应该 放松 一下 。 跟 我 去 健身房 吧 ！ 运动 能 减轻 压力 。 ” 学校 有 一 个 健身房 ， 学生 去 不 要 钱 。 小 王 每 天 都 去 健身 ， 无论 多 忙 都 去 。 他 去 健身 ， 是 为了 减 体重 。 他 说 ： “ 我 的 梦想 是 减 十 公斤 ！ ” 他 不断 地 运动 ， 一 个 月 就 减 了 五 公斤 。\n\n我 跟 他 去 了 几 次 。 运动 以后 ， 我 觉得 舒服 多 了 ， 晚上 也 睡 得 好 了 ， 很 少 做梦 。 小 王 的 体重 也 减 了 不 少 ， 他 高兴 极 了 。 现在 ， 我 每 个 星期 都 跟 他 去 三 次 健身房 。 考试 那 天 ， 我 一点儿 也 不 紧张 。",
+  "translationEn": "The end of term is nearly here, and everyone is under a lot of pressure. The library is full from early morning till night. I'm nervous too, and study till midnight every day.\n\nAt night I often sleep badly and keep dreaming. Once I dreamt I was late for an exam and couldn't do a single question. I woke with a start; it was only five in the morning. In class during the day I was sleepy and didn't take in anything the teacher said. I wrote in my diary: \"Too much pressure. Whatever happens, I can't go on like this.\" I felt as if something was weighing on me.\n\nXiao Wang said: \"You ought to relax. Come to the gym with me! Exercise takes the pressure off.\" The university has a gym, free for students. Xiao Wang works out every day, however busy he is. He works out to lose weight. He says: \"My dream is to lose ten kilos!\" He keeps at it, and in a month he's lost five.\n\nI went with him a few times. After exercising I felt much better, slept better at night and hardly dreamt. Xiao Wang lost quite a bit of weight too and was delighted. Now I go to the gym with him three times a week. On the day of the exam I wasn't nervous at all.",
+  "newLemmas": [
+    "压力",
+    "早晨",
+    "夜晚",
+    "紧张",
+    "夜",
+    "往往",
+    "老是",
+    "做梦",
+    "梦",
+    "醒",
+    "困",
+    "日记",
+    "压",
+    "放松",
+    "健身房",
+    "减轻",
+    "健身",
+    "减",
+    "体重",
+    "梦想",
+    "不断"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "梦 见",
+      "gloss": "dreamt (of)"
+    },
+    {
+      "s": "压 着 我",
+      "gloss": "weighing on me"
+    },
+    {
+      "s": "无论 多 忙 都 去",
+      "gloss": "goes however busy he is"
+    }
+  ]
+}

@@ -327,7 +327,14 @@
         "即使…也 and 就是…也"
       ],
       "summaryEn": "University life: conditions that change nothing.",
-      "textIds": []
+      "textIds": [
+        "hsk4-u16-01-kao-da-xue",
+        "hsk4-u16-02-shang-ke",
+        "hsk4-u16-03-fang-jian",
+        "hsk4-u16-04-da-gong",
+        "hsk4-u16-05-ya-li",
+        "hsk4-u16-06-bi-ye-yi-hou"
+      ]
     },
     {
       "unit": 17,
@@ -341,7 +348,14 @@
         "要是…否则"
       ],
       "summaryEn": "Reasons and consequences.",
-      "textIds": []
+      "textIds": [
+        "hsk4-u17-01-ji-chang",
+        "hsk4-u17-02-lv-guan",
+        "hsk4-u17-03-jing-dian",
+        "hsk4-u17-04-jiao-tong",
+        "hsk4-u17-05-gan-mao-le",
+        "hsk4-u17-06-gan-fei-ji"
+      ]
     },
     {
       "unit": 18,
@@ -355,7 +369,14 @@
         "并且"
       ],
       "summaryEn": "Adding and escalating.",
-      "textIds": []
+      "textIds": [
+        "hsk4-u18-01-pai-qiu",
+        "hsk4-u18-02-hua-ju",
+        "hsk4-u18-03-xiao-shuo",
+        "hsk4-u18-04-hu-lian-wang",
+        "hsk4-u18-05-mei-shi",
+        "hsk4-u18-06-guo-nian"
+      ]
     },
     {
       "unit": 19,
@@ -368,7 +389,14 @@
         "然而 不过 却"
       ],
       "summaryEn": "Contrast and concession.",
-      "textIds": []
+      "textIds": [
+        "hsk4-u19-01-wo-de-jia",
+        "hsk4-u19-02-xin-qing",
+        "hsk4-u19-03-wu-hui",
+        "hsk4-u19-04-ai-qing",
+        "hsk4-u19-05-xing-ge",
+        "hsk4-u19-06-yi-jian"
+      ]
     },
     {
       "unit": 20,
@@ -382,7 +410,14 @@
         "千万 确实 差点儿"
       ],
       "summaryEn": "Surprise, insistence and doubt.",
-      "textIds": []
+      "textIds": [
+        "hsk4-u20-01-zhao-huo",
+        "hsk4-u20-02-ti-jian",
+        "hsk4-u20-03-huan-bao",
+        "hsk4-u20-04-xiu-li",
+        "hsk4-u20-05-shei-chi-de",
+        "hsk4-u20-06-mai-dong-xi"
+      ]
     },
     {
       "unit": 21,
@@ -395,7 +430,14 @@
         "把 with 了 and with counts"
       ],
       "summaryEn": "Making things happen, and being made to.",
-      "textIds": []
+      "textIds": [
+        "hsk4-u21-01-ban-gong-shi",
+        "hsk4-u21-02-kai-hui",
+        "hsk4-u21-03-gong-chang",
+        "hsk4-u21-04-ban-jia",
+        "hsk4-u21-05-zu-fang-zi",
+        "hsk4-u21-06-guang-jie"
+      ]
     },
     {
       "unit": 22,
@@ -409,7 +451,14 @@
         "之 与 将: first written register"
       ],
       "summaryEn": "Explaining and arguing in order.",
-      "textIds": []
+      "textIds": [
+        "hsk4-u22-01-di-yi-jie-ke",
+        "hsk4-u22-02-xiao-li-de-yan-jiu",
+        "hsk4-u22-03-zhong-guo-de-bian-hua",
+        "hsk4-u22-04-jin-zhi-xi-yan",
+        "hsk4-u22-05-xue-han-yu",
+        "hsk4-u22-06-ji-zhe"
+      ]
     },
     {
       "unit": 23,
@@ -423,7 +472,14 @@
         "一A一B 有A有B"
       ],
       "summaryEn": "Numbers in the news, and first set phrases. Finishes HSK 4.",
-      "textIds": []
+      "textIds": [
+        "hsk4-u23-01-shu-zi",
+        "hsk4-u23-02-kao-shi",
+        "hsk4-u23-03-dong-wu-yuan",
+        "hsk4-u23-04-wan-hui",
+        "hsk4-u23-05-zai-jian-ying-guo",
+        "hsk4-u23-06-hui-jia"
+      ]
     },
     {
       "unit": 24,

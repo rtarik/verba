@@ -1,0 +1,52 @@
+{
+  "id": "hsk4-u18-02-hua-ju",
+  "level": "HSK4",
+  "unit": 18,
+  "order": 2,
+  "title": "甚至连我都哭了",
+  "titleEn": "Even I cried",
+  "blurbEn": "A play, a first taste of Beijing opera and a singer in the metro. 甚至.",
+  "grammarRefs": [
+    "bujin-shenzhi"
+  ],
+  "body": "上 个 星期 ， 李月 请 我 去 剧院 观看 一 场 话剧 。 这 是 一 个 很 有名 的 作品 ， 讲 的 是 一百 年 以前 北京 一 家 人 的 故事 。\n\n演员 都 演 得 非常 好 。 有 一 个 老 演员 已经 八十 岁 了 ， 可是 他 的 声音 很 大 ， 甚至 坐 在 最 后面 的 观众 也 听 得 很 清楚 。 最后 ， 故事 里 的 爷爷 走 了 — — 我 本来 以为 自己 不 会 哭 ， 可是 最后 甚至 我 也 哭 了 。 演出 结束 以后 ， 观众 都 站 了 起来 。 这 场 话剧 真 精彩 ！\n\n李月 说 ： “ 我 更 喜欢 京剧 。 ” 京剧 是 中国 很 老 的 艺术 ， 演员 不仅 要 唱 ， 还 要 跳 、 要 打 。 我 以前 觉得 京剧 没意思 ， 甚至 一 次 也 没 看 过 。 剧院 的 大厅 里 有 一 幅 画 ， 画 的 是 一 个 京剧 演员 。 我 在 那 幅 画 前面 站 了 很 久 。 李月 说 ： “ 下 次 我们 去 看 京剧 吧 ！ ”\n\n回 学校 的 时候 ， 在 地铁 站 ， 一 个 年轻 的 歌手 在 唱 歌 。 他 的 歌声 非常 好听 。 听众 不 多 ， 可是 他 唱 得 很 认真 。 李月 说 ： “ 他 的 演唱 比 很 多 有名 的 歌手 还 好 。 ” 我们 甚至 在 那儿 听 了 半 个 小时 。 走 的 时候 ， 李月 给 了 他 二十 块 钱 。",
+  "translationEn": "Last week Li Yue invited me to the theatre to see a play. It's a very famous work, the story of a Beijing family a hundred years ago.\n\nThe actors were all superb. One of them was already eighty, but his voice was so strong that even the audience in the back row could hear every word. At the end the grandfather in the story dies. I had thought I wouldn't cry, but in the end even I cried. When the performance was over, the whole audience stood up. What a brilliant play!\n\nLi Yue said: \"I prefer Beijing opera.\" Beijing opera is a very old Chinese art: the performers don't just sing; they dance and fight too. I used to think Beijing opera was boring, and had never even seen it once. In the theatre lobby there was a painting of a Beijing opera performer. I stood in front of it for a long time. Li Yue said: \"Next time let's go and see an opera!\"\n\nOn the way back, a young singer was singing in the metro station. His singing was lovely. There weren't many listeners, but he sang his heart out. Li Yue said: \"He sings better than lots of famous singers.\" We even stood there listening for half an hour. As we left, Li Yue gave him twenty yuan.",
+  "newLemmas": [
+    "剧院",
+    "观看",
+    "话剧",
+    "作品",
+    "演员",
+    "演",
+    "甚至",
+    "观众",
+    "演出",
+    "精彩",
+    "京剧",
+    "艺术",
+    "幅",
+    "歌手",
+    "歌声",
+    "听众",
+    "演唱"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "甚至 坐 在 最 后面 的 观众 也",
+      "gloss": "even the audience in the back row"
+    },
+    {
+      "s": "爷爷 走 了",
+      "gloss": "the grandfather passes away"
+    },
+    {
+      "s": "甚至 我 也 哭 了",
+      "gloss": "even I cried"
+    },
+    {
+      "s": "甚至 一 次 也 没 看 过",
+      "gloss": "had never even seen it once"
+    }
+  ]
+}

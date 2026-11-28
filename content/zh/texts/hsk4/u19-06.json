@@ -1,0 +1,49 @@
+{
+  "id": "hsk4-u19-06-yi-jian",
+  "level": "HSK4",
+  "unit": 19,
+  "order": 6,
+  "title": "不是不想，而是不能",
+  "titleEn": "Not unwilling, unable",
+  "blurbEn": "A plan to study in Britain, and parents who disagree. Unit 19 put together.",
+  "grammarRefs": [
+    "bushi-ershi",
+    "jinguan-que"
+  ],
+  "body": "我 想 暑假 去 英国 学 英文 ， 就 把 这 个 想法 告诉 了 父母 。 爸爸 反对 ， 妈妈 却 同意 。\n\n爸爸 的 意见 是 ： 去 英国 太 贵 了 。 妈妈 的 看法 完全 相反 ： “ 学 外语 ， 最 好 的 办法 就 是 去 那个 国家 。 ” 他们 俩 的 想法 有 很 大 的 区别 。 爸爸 说 ： “ 我 不 是 不 想 让 你 去 ， 而 是 不 能 。 我们 家 的 钱 不 够 。 ”\n\n我 说 ： “ 我 可以 打工 ， 自己 赚 一 半 。 ” 爸爸 想 了 很 久 ， 最后 答应 了 。 不过 ， 他 有 一 个 要求 ： 不 允许 我 一 个 人 去 很 远 的 地方 旅游 。 尽管 我 很 想 去 很 多 地方 ， 我 也 没有 拒绝 。\n\n以前 ， 爸爸 常常 批评 我 ， 很 少 表扬 我 。 可是 这 次 ， 他 却 鼓励 我 ： “ 去 吧 ， 努力 学 。 ” 我 很 感动 。 没有 父母 的 同意 ， 我 无法 去 英国 。\n\n我 给 大卫 发 了 邮件 。 他 说 ， 他 的 父母 以前 也 有 同样 的 问题 ： 他 想 来 中国 ， 他们 的 说法 跟 我 爸爸 的 完全 相同 ， 也 是 “ 不 是 不 想 ， 而 是 不 能 ” 。 然而 ， 最后 他 还是 来 了 。 他 说 ： “ 欢迎 你 来 英国 ！ 这 次 你 不 是 来 旅游 ， 而 是 来 学习 ！ ” 现在 ， 我 每 天 都 在 咖啡店 打工 ， 已经 开始 准备 了 。",
+  "translationEn": "I wanted to go to Britain in the summer holidays to study English, so I told my parents the idea. Dad was against it, but Mum agreed.\n\nDad's objection was that Britain is too expensive. Mum's view was the complete opposite: \"The best way to learn a foreign language is to go to the country.\" The two of them saw it very differently. Dad said: \"It's not that I don't want you to go; we can't afford it. We haven't got enough money.\"\n\nI said: \"I can get a job and earn half myself.\" Dad thought for a long time and in the end agreed. But he had one condition: I wasn't allowed to travel far on my own. Although I really wanted to go lots of places, I didn't refuse.\n\nDad used to criticise me a lot and hardly ever praised me. But this time he encouraged me: \"Go, and study hard.\" I was very touched. Without my parents' agreement I couldn't go to Britain.\n\nI emailed David. He said his parents had had the same problem: when he wanted to come to China, they said exactly the same as my dad: \"It's not that we don't want to; we can't.\" However, in the end he came. He said: \"Welcome to Britain! This time you're not coming as a tourist but to study!\" Now I work at the café every day, and I've already started getting ready.",
+  "newLemmas": [
+    "想法",
+    "反对",
+    "意见",
+    "看法",
+    "完全",
+    "相反",
+    "区别",
+    "答应",
+    "允许",
+    "拒绝",
+    "批评",
+    "表扬",
+    "鼓励",
+    "无法",
+    "同样",
+    "说法",
+    "相同"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "不 是 不 想 让 你 去 ， 而 是 不 能",
+      "gloss": "it’s not that I don’t want you to go; I can’t"
+    },
+    {
+      "s": "不 是 不 想 ， 而 是 不 能",
+      "gloss": "not unwilling, unable"
+    },
+    {
+      "s": "尽管 我 很 想 去 很 多 地方 ， 我 也",
+      "gloss": "although I really wanted to go lots of places,"
+    }
+  ]
+}

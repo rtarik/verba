@@ -395,7 +395,29 @@ Each step is one commit and leaves the site working.
   stacked descriptions). Five pages gained sections: 谁…谁 and "somewhere" (question words),
   不比 and 早到一个小时 (comparisons), 把…给, 一会儿…一会儿, and 打不开/完成不了 (potential
   complements). 不必 is HSK 4 in the word list, so 不用 stands in for it.
-- [ ] 12. HSK 4 (8 units), then **audit**
+- [x] 12. HSK 4 (8 units), then **audit**
+  *Done.* Units 16–23 add 48 texts, following the narrator through a year of university: exams
+  and roommates, a trip to Britain, a part-time office job, his sister's first flat, then a
+  summer course in Britain and the flight home. The grammar covers 无论/不管, 即使, 既然/由于,
+  要是…否则, 不仅…甚至, 连/并, 不是…而是, 尽管…却, 难道/竟然, 差点儿/千万, causatives with
+  让/叫/使, 让/叫 passives, longer 把 sentences, 首先…其次, 对于/作为/按照, 不如/相比, the
+  written words 自/将/由/与/之/已, fractions, percentages and 倍, 之前/之后/来得及/恐怕,
+  一方面…另一方面/随着/各, and 有说有笑/一问一答/多么/任何. There are 22 HSK 4 grammar pages
+  (orders 700–910). Every text is within the HSK 4 limits (26 words, 10 characters, 300–550
+  characters long). 438 new characters, 1,099 in all.
+  **Words:** HSK 4 is at **990 of 990**, and every word is used in a text. The suffixes 感
+  and 者 (in 历史感 and 学习者) are counted like names, as 员 and 子 were at HSK 3. 好好 and 台
+  came early. 说不定 is HSK 5 in the word list but an HSK 4 grammar point, so it is taught here.
+  有的是 and 不怎么 are not on the word list. Some characters needed extra readings: 差 chāi,
+  打 dá, 嗯 ǹg, and 得 děi, which is glossed per text in the two texts that use it.
+  **Official grammar audit (95 HSK 4 points):** these structures were not used anywhere, so they
+  were added to existing texts: 一打, 一屋子/一桌子/一脸, 当…时, 将 for 把, 无儿无女, 有的是,
+  说不定, 不怎么, 一天比一天, 在…方面, 够…的, 拿…来说, 再也不, 怎么也想不起来, 为了…而,
+  过一天是一天, 有什么好担心的, 汉语是汉语, 去也得去, 拿就是了, 还功夫呢, 你忙你的吧,
+  让你多说你就多说, 说什么也得, 买就买吧, 好看是好看就是, 谁不想…呢, 洗一洗, 说了一顿,
+  把…往…扔, 选我做, 首先…然后, 连…也…更, 不是…就是, …好让…, 不睡觉也要, and 三百来个.
+  Two new pages cover the spoken patterns and the remaining connectors. Six pages gained
+  sections.
 - [ ] 13. HSK 5 (10 units), then **audit**
 - [ ] 14. HSK 6 (10 units), then a **final audit**
 

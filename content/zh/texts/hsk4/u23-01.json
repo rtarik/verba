@@ -1,0 +1,80 @@
+{
+  "id": "hsk4-u23-01-shu-zi",
+  "level": "HSK4",
+  "unit": 23,
+  "order": 1,
+  "title": "我们班的数字",
+  "titleEn": "Our class in numbers",
+  "blurbEn": "A class survey and a British supermarket: halves, thirds, twice as much, about. 分之, 倍, 左右.",
+  "grammarRefs": [
+    "fenzhi-bei"
+  ],
+  "body": "最后 一 个 星期 ， 英文 老师 让 我们 调查 一下 我们 班 的 情况 ， 再 用 数字 说 出来 。\n\n我们 班 共 有 十五 个 学生 。 我 先 调查 了 大家 的 国籍 ： 其中 十 个 人 是 从 亚洲 来 的 ， 五 个 人 来自 别的 地方 。 也 就 是 说 ， 三 分 之 二 的 学生 是 亚洲 人 。 多数 是 亚洲 人 ， 少数 不 是 。 我们 班 有 五 个 男 学生 ， 十 个 女 学生 ， 女 学生 的 人数 是 男 学生 的 两 倍 。\n\n我 又 问 了 大家 每 天 学习 多 长 时间 。 根据 我 的 调查 ， 大家 每 天 大约 学习 六 个 小时 ， 最 多 的 达到 了 十 个 小时 。 百 分 之 八十 的 学生 都 觉得 ， 英国 的 天气 太 冷 了 。 七 月份 的 气温 只 有 二十 摄氏度 左右 ， 我 家 那里 常常 超过 三十五 度 。\n\n下课 以后 ， 我 去 超市 买 东西 。 我 要 买 毛巾 和 牙膏 ， 还 想 买 一些 吃 的 。 英国 的 超市 很 大 ， 东西 的 数量 很 多 ， 可是 没有 馒头 。 我 买 了 一 千克 西红柿 、 两 包 饼干 、 一 打 鸡蛋 ， 还 有 五百 克 鸡 肉 。 东西 的 价格 约 是 中国 的 三 倍 ， 我 带 的 钱 差不多 全部 花 完 了 。\n\n我 发现 ， 英国 人 每 天 吃 大量 的 面包 ， 只 吃 少量 的 米饭 。 所有 的 同学 都 说 ， 他们 最 想 自己 国家 的 饭 。 我 把 这些 数字 写 在 了 一 张 表 上 ， 老师 说 ： “ 你 的 调查 做 得 很 好 。 ” ",
+  "translationEn": "In the last week our English teacher had us survey our class and present the results in numbers.\n\nThere are fifteen students in our class. First I looked at nationality: ten come from Asia and five from elsewhere. In other words, two thirds of the students are Asian: a majority Asian, a minority not. We have five male and ten female students, so there are twice as many women as men.\n\nThen I asked everyone how long they study each day. According to my survey, people study about six hours a day, and the most is ten. Eighty per cent of the students think the British weather is far too cold. In July it's only about twenty degrees Celsius; back home it's often over thirty-five.\n\nAfter class I went to the supermarket. I needed a towel and toothpaste, and some food. British supermarkets are big and have plenty of everything, but no steamed buns. I bought a kilo of tomatoes, two packets of biscuits, a dozen eggs and five hundred grams of chicken. Prices are about three times what they are in China, and I spent nearly all the money I had on me.\n\nI've noticed that British people eat a lot of bread and only a little rice. All my classmates say what they miss most is the food from home. I put all these figures in a table, and the teacher said: \"That's a very good survey.\" ",
+  "newLemmas": [
+    "数字",
+    "共",
+    "国籍",
+    "多数",
+    "少数",
+    "人数",
+    "倍",
+    "大约",
+    "达到",
+    "月份",
+    "摄氏度",
+    "左右",
+    "超过",
+    "毛巾",
+    "牙膏",
+    "数量",
+    "馒头",
+    "千克",
+    "西红柿",
+    "饼干",
+    "克",
+    "约",
+    "全部",
+    "大量",
+    "少量",
+    "所有"
+  ],
+  "glosses": {
+    "打": {
+      "lemma": "打",
+      "gloss": "dozen",
+      "pos": "measure word",
+      "py": "dá"
+    }
+  },
+  "phrases": [
+    {
+      "s": "三 分 之 二",
+      "gloss": "two thirds"
+    },
+    {
+      "s": "一 打 鸡蛋",
+      "gloss": "a dozen eggs"
+    },
+    {
+      "s": "百 分 之 八十",
+      "gloss": "eighty per cent"
+    },
+    {
+      "s": "两 倍",
+      "gloss": "twice (as many)"
+    },
+    {
+      "s": "也 就 是 说",
+      "gloss": "in other words"
+    },
+    {
+      "s": "二十 摄氏度 左右",
+      "gloss": "about twenty degrees Celsius"
+    },
+    {
+      "s": "三 倍",
+      "gloss": "three times"
+    }
+  ]
+}

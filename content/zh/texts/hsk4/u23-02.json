@@ -1,0 +1,88 @@
+{
+  "id": "hsk4-u23-02-kao-shi",
+  "level": "HSK4",
+  "unit": 23,
+  "order": 2,
+  "title": "最后的考试",
+  "titleEn": "The final exam",
+  "blurbEn": "Thirty seconds to spare, a broken computer and a patient teacher. 之前, 之后, 来得及, 恐怕.",
+  "grammarRefs": [
+    "zhiqian-zhihou",
+    "more-connectors-hsk4"
+  ],
+  "body": "英文 课 的 最后 一 个 星期 有 考试 。 老师 给 了 我们 一 张 时间表 ， 上面 写 着 每 次 考试 的 日期 和 时间 。 这 个 学校 每 年 夏天 都 有 一 期 暑假 班 ， 考试 一直 都 在 七 月 末 。\n\n考试 之前 ， 我 不 是 在 教室 学习 ， 就是 在 房间 复习 ， 每 天 都 学习 到 很 晚 。 我 想 ： 我 不 睡觉 也 要 把 这些 词 都 记 好 。 我 偶尔 跟 大卫 去 喝 咖啡 。 这 个 月 的 日子 过 得 真 快 。\n\n老师 说 ： “ 考试 的 时候 ， 首先 要 看 好 题 ， 然后 再 写 。 ” 考试 那 天 ， 我 差点儿 迟到 。 我 到 的 时候 ， 离 考试 开始 只 有 三十 秒 了 。 还 好 ， 来得及 。 门口 写 着 ： “ 考 完 请 从 此 门 出去 。 ”\n\n考试 中间 ， 楼 里 的 电脑 坏 了 ， 考试 只好 暂停 了 二十 分钟 。 老师 的 脾气 很 好 ， 她 说 ： “ 请 大家 稍 等 。 别 着急 ， 时间 来得及 。 ” 我 一边 等 ， 一边 复习 。 同时 ， 我 也 很 担心 ： 恐怕 我 考 得 不 好 。 二十 分钟 之后 ， 考试 再次 开始 了 。\n\n写 文章 的 时候 ， 我 觉得 自己 很 笨 ， 很 多 词 怎么 也 想 不 起来 。 考试 前后 一共 用 了 四 个 小时 。\n\n此次 考试 的 成绩 暂时 还 不 知道 ， 老师 说 ， 年底 之前 会 寄 给 我们 。 老师 还 说 ： “ 在 二十一 世纪 ， 会 说 外语 的 人 有 更 多 的 机会 。 你们 这 一 个 月 很 努力 ， 你们 和 我 之间 也 成 了 朋友 。 ” 我 很 感动 。 有 的 同学 说 ： “ 恐怕 以后 很 难 再 见面 了 。 ” 老师 说 ： “ 我们 还 可以 在 网上 见 ， 以后 机会 有的是 。 ” ",
+  "translationEn": "The last week of the English course had exams. The teacher gave us a timetable with the date and time of each one. The school runs one summer course every year, and the exams have always been at the end of July.\n\nBefore the exams I was either studying in the classroom or revising in my room, till late every day. I thought: I'll learn all these words even if I don't sleep. I and now and then went for a coffee with David. The days this month flew by.\n\nThe teacher said: \"In the exam, first read the questions carefully, then write.\" On exam day I was nearly late. When I arrived there were only thirty seconds to go. Luckily, I made it. A sign at the door said: \"After the exam, please leave by this door.\"\n\nIn the middle of the exam the computers in the building broke, and the exam had to be paused for twenty minutes. The teacher is very even-tempered. She said: \"Please wait a moment. Don't worry, there's enough time.\" I revised while I waited, worrying at the same time that I might do badly. Twenty minutes later the exam started again.\n\nWhen I was writing the essay I felt really stupid; I couldn't remember lots of words. The whole exam took four hours from start to finish.\n\nWe don't know the results yet. The teacher said they'll be posted to us before the end of the year. She added: \"In the twenty-first century, people who speak foreign languages have more opportunities. You've worked very hard this month, and we've become friends.\" I was very touched. One classmate said: \"I'm afraid it'll be hard to see each other again.\" The teacher said: \"We can still meet online. There'll be plenty of chances.\" ",
+  "newLemmas": [
+    "时间表",
+    "日期",
+    "期",
+    "末",
+    "之前",
+    "偶尔",
+    "日子",
+    "秒",
+    "此",
+    "暂停",
+    "脾气",
+    "稍",
+    "同时",
+    "恐怕",
+    "之后",
+    "再次",
+    "笨",
+    "前后",
+    "此次",
+    "暂时",
+    "年底",
+    "世纪",
+    "之间",
+    "成",
+    "有的是"
+  ],
+  "glosses": {
+    "成": {
+      "lemma": "成",
+      "gloss": "to become",
+      "pos": "verb",
+      "py": "chéng"
+    }
+  },
+  "phrases": [
+    {
+      "s": "一 期 暑假 班",
+      "gloss": "a summer course (one term of it)"
+    },
+    {
+      "s": "日子 过 得 真 快",
+      "gloss": "the days flew by"
+    },
+    {
+      "s": "从 此 门 出去",
+      "gloss": "leave by this door"
+    },
+    {
+      "s": "想 不 起来",
+      "gloss": "can’t remember"
+    },
+    {
+      "s": "不 是 在 教室 学习 ， 就是 在 房间 复习",
+      "gloss": "either studying in class or revising in my room"
+    },
+    {
+      "s": "不 睡觉 也 要",
+      "gloss": "even if I don’t sleep"
+    },
+    {
+      "s": "机会 有的是",
+      "gloss": "there’ll be plenty of chances"
+    },
+    {
+      "s": "考试 前后",
+      "gloss": "the exam from start to finish"
+    },
+    {
+      "s": "成 了 朋友",
+      "gloss": "became friends"
+    }
+  ]
+}

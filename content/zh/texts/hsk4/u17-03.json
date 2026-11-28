@@ -1,0 +1,52 @@
+{
+  "id": "hsk4-u17-03-jing-dian",
+  "level": "HSK4",
+  "unit": 17,
+  "order": 3,
+  "title": "于是我们去了山里",
+  "titleEn": "So we went to the hills",
+  "blurbEn": "Bridges in the city, then woods, stars and an early start. 于是.",
+  "grammarRefs": [
+    "jiran-youyu"
+  ],
+  "body": "第一 天 ， 大卫 说 ： “ 今天 我 做 你 的 导游 ！ ” 我们 先 参观 了 城市 里 的 几 个 景点 ： 一 个 历史 很 长 的 大学 、 一 个 很 大 的 公园 ， 还 有 一 条 河 。 河 上 有 很 多 桥 ， 我们 在 桥 上 照 了 很 多 照片 。 大卫 问 ： “ 中国 的 河 也 这么 多 吗 ？ ” 我 说 ： “ 中国 有 很 多 大 江 大 河 。 长江 是 中国 最 长 的 江 ， 比 这 条 河 长 多 了 。 ”\n\n在 城市 里 游玩 了 两 天 ， 我 想 去 看看 大自然 。 于是 ， 我们 坐 火车 去 了 一 个 景区 。 那里 有 山 ， 有 森林 ， 风景 漂亮 极 了 。 我们 在 树林 里 走 了 很 久 。 已经 是 冬天 了 ， 树 上 没有 叶子 了 ， 草地 上 都 是 黄色 的 叶子 。 天 上 的 云 很 白 ， 阳光 很 好 。 大卫 说 ： “ 英国 的 冬天 很 少 有 这么 好 的 阳光 。 ”\n\n晚上 ， 我们 住 在 山 下 的 一 个 小 旅馆 里 。 外面 没有 一点儿 灯 光 ， 天 上 的 星星 特别 多 ， 特别 清楚 。 我 说 ： “ 在 北京 ， 我 很 少 看见 星星 。 这样 的 美景 ， 我 会 一直 记得 。 ”\n\n大卫 说 ： “ 明天 早上 ， 我们 去 山 上 看 太阳 出来 吧 ！ ” 于是 ， 我们 五 点 就 起床 了 。 山 上 的 景色 真 漂亮 。 这 次 旅行 ， 我 最 喜欢 的 就 是 这 个 早上 。",
+  "translationEn": "On the first day David said: \"Today I'm your guide!\" First we visited a few sights in the city: a university with a long history, a big park, and a river. There were lots of bridges over the river, and we took lots of photos on them. David asked: \"Does China have this many rivers too?\" I said: \"China has lots of great rivers. The Yangtze is China's longest, much longer than this one.\"\n\nAfter two days of sightseeing in the city, I wanted to see some nature. So we took the train to a scenic area. There were hills and forests, and the scenery was gorgeous. We walked in the woods for a long time. It was already winter: the trees had no leaves left, and the grass was covered in yellow leaves. The clouds were white and the sun was out. David said: \"We hardly ever get sunshine like this in a British winter.\"\n\nThat night we stayed in a small inn at the foot of the hill. There wasn't a single light outside, and the stars were especially many and especially clear. I said: \"In Beijing I hardly ever see stars. I'll always remember scenery like this.\"\n\nDavid said: \"Tomorrow morning, let's go up the hill and watch the sun rise!\" So we got up at five. The view from the top was beautiful. What I liked best about the whole trip was that morning.",
+  "newLemmas": [
+    "导游",
+    "参观",
+    "景点",
+    "桥",
+    "江",
+    "游玩",
+    "大自然",
+    "于是",
+    "景区",
+    "森林",
+    "风景",
+    "树林",
+    "叶子",
+    "云",
+    "阳光",
+    "光",
+    "星星",
+    "美景",
+    "景色",
+    "旅行"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "于是 ， 我们",
+      "gloss": "so we",
+      "at": 98
+    },
+    {
+      "s": "大 江 大 河",
+      "gloss": "great rivers"
+    },
+    {
+      "s": "灯 光",
+      "gloss": "light (from lamps)"
+    }
+  ]
+}

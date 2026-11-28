@@ -1,0 +1,64 @@
+{
+  "id": "hsk4-u18-04-hu-lian-wang",
+  "level": "HSK4",
+  "unit": 18,
+  "order": 4,
+  "title": "互联网",
+  "titleEn": "The internet",
+  "blurbEn": "Shopping online, a mother learning to share videos, and friends you meet on the net.",
+  "grammarRefs": [
+    "bujin-shenzhi"
+  ],
+  "body": "现在 ， 互联网 让 我们 的 生活 变 得 非常 方便 。 我 每 天 都 上网 ： 看 新闻 、 看 视频 、 购物 。 网上 的 信息 太 多 了 ， 可是 并 不 都 是 对 的 。\n\n我 很 喜欢 网购 。 网上 的 商品 很 多 ， 不仅 便宜 ， 而且 很 方便 。 想 买 什么 ， 在 网上 查找 一下 就 能 找 到 。 购买 以前 ， 我 会 先 查看 商品 的 图片 ， 看看 别人 怎么 说 。 两 天 以后 ， 快递 就 送 到 学校 门口 了 。 我 甚至 在 网上 买 过 水果 和 鸡蛋 。\n\n妈妈 以前 不 太 会 上网 。 有 一 次 ， 她 给 我 发送 了 一 个 短信 ： “ 网页 上 的 视频 怎么 播放 ？ ” 我 回复 她 ： “ 点 一下 就 可以 了 。 ” 现在 ， 她 不仅 会 看 视频 ， 还 常常 给 我 转发 消息 。 她 看 到 有意思 的 消息 ， 就 马上 转 给 爸爸 。 可是 有的 消息 并 不 是 真 的 。\n\n我 在 网上 认识 了 很 多 网友 。 我们 在 线上 聊天儿 ， 有 时候 也 在 线下 见面 。 我 的 一 个 网友 是 美国人 ， 她 不光 会 说 中文 ， 还 会 写 很 多 汉字 。 我 教 她 中文 ， 她 教 我 英文 。 我们 虽然 没 见 过 面 ， 可是 已经 是 好 朋友 了 。 互联网 真 是 太 方便 了 ！",
+  "translationEn": "These days the internet makes our lives very convenient. I go online every day: news, videos, shopping. There's so much information online, but not all of it is actually true.\n\nI love shopping online. There are lots of products, and they're not only cheap but very convenient too. Whatever you want, a quick search online and you've found it. Before buying, I look at the pictures of the product first and see what other people say. Two days later the delivery arrives at the university gate. I've even bought fruit and eggs online.\n\nMum didn't use to be much good with the internet. Once she sent me a text: \"How do you play the video on the web page?\" I replied: \"Just click it.\" Now she doesn't just watch videos; she often forwards me messages too. When she sees an interesting piece of news, she passes it on to Dad straight away. But some of the news isn't actually true.\n\nI've made lots of friends online. We chat online and sometimes meet in person. One of them is American. She can not only speak Chinese but write lots of characters too. I teach her Chinese and she teaches me English. We've never met, but we're already good friends. The internet really is wonderfully convenient!",
+  "newLemmas": [
+    "互联网",
+    "视频",
+    "购物",
+    "信息",
+    "网购",
+    "商品",
+    "查找",
+    "购买",
+    "查看",
+    "图片",
+    "快递",
+    "发送",
+    "短信",
+    "网页",
+    "播放",
+    "回复",
+    "转发",
+    "消息",
+    "转",
+    "网友",
+    "线上",
+    "线下"
+  ],
+  "glosses": {
+    "点": {
+      "lemma": "点",
+      "gloss": "to click, to tap",
+      "pos": "verb",
+      "py": "diǎn"
+    }
+  },
+  "phrases": [
+    {
+      "s": "不仅 便宜 ， 而且 很 方便",
+      "gloss": "not only cheap but convenient too"
+    },
+    {
+      "s": "不仅 会 看 视频 ， 还",
+      "gloss": "doesn’t just watch videos, but also"
+    },
+    {
+      "s": "并 不 是 真 的",
+      "gloss": "isn’t actually true"
+    },
+    {
+      "s": "转 给",
+      "gloss": "pass on to"
+    }
+  ]
+}

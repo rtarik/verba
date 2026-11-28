@@ -1,0 +1,51 @@
+{
+  "id": "hsk4-u16-01-kao-da-xue",
+  "level": "HSK4",
+  "unit": 16,
+  "order": 1,
+  "title": "考大学",
+  "titleEn": "Getting into university",
+  "blurbEn": "The gaokao, choosing a major, and a scholarship to aim for. 无论 and 不管.",
+  "grammarRefs": [
+    "wulun-dou"
+  ],
+  "body": "去年 夏天 ， 我 参加 了 高考 。 在 中国 ， 高考 是 一 件 大 事 。 每 年 六 月 ， 有 一千 多 万 考生 参加 高考 。 考试 一共 进行 两 天 。 不管 天气 怎么样 ， 考生 的 爸爸 妈妈 都 在 学校 门口 等 着 。\n\n报考 大学 以前 ， 我 想 了 很 久 。 我 本来 想 学 历史 ， 可是 爸爸 说 ： “ 学 历史 以后 找 工作 不 容易 。 ” 妈妈 说 ： “ 无论 你 学 什么 专业 ， 我们 都 同意 。 ” 最后 ， 我 选择 了 英文 专业 。 我 的 理想 是 以后 做 一 个 英文 老师 。 不论 别人 怎么 说 ， 我 都 觉得 这 是 最 好 的 选择 。\n\n七 月 ， 分数 出来 了 。 我 的 分数 比 学校 要求 的 高 二十 分 ， 我 合格 了 ！ 我 进入 了 北京 的 一 个 大学 ， 读 本科 。 这 个 大学 很 大 ， 有 二十 多 个 学院 。 我 是 外语 学院 的 学生 。\n\n八 月 ， 我 收到 了 大学 的 信 。 信 里 写 着 ： 九 月 一 号 入学 ， 先 报名 ， 再 去 银行 办 学费 。 学费 一 年 五千 块 。 学校 还 有 奖学金 ， 成绩 最 好 的 学生 能 拿 到 。 我 想 ： 不管 多 难 ， 我 都 要 努力 学习 。\n\n我 是 去年 九 月 入 的 学 。 现在 ， 我 已经 是 一 个 大学生 了 ！",
+  "translationEn": "Last summer I sat the gaokao. In China the gaokao is a big deal. Every June more than ten million candidates take it. The exam runs for two days in all. Whatever the weather, the candidates' parents wait at the school gates.\n\nBefore applying to universities, I thought for a long time. At first I wanted to study history, but Dad said: \"Finding a job afterwards isn't easy with history.\" Mum said: \"Whatever you study, we're fine with it.\" In the end I chose English. My dream is to be an English teacher one day. Whatever anyone says, I think it was the best choice.\n\nIn July the marks came out. Mine were twenty points above what the university asked for: I'd passed! I got into a university in Beijing, for an undergraduate degree. It's a big university with more than twenty colleges. I'm a student at the School of Foreign Languages.\n\nIn August I got a letter from the university. It said: start on 1 September, register first, then go to the bank to pay the fees. The fees are five thousand yuan a year. The university also has scholarships, for the students with the best marks. I thought: however hard it is, I'm going to work hard.\n\nI started university last September. Now I'm a university student!",
+  "newLemmas": [
+    "高考",
+    "考生",
+    "进行",
+    "不管",
+    "报考",
+    "本来",
+    "无论",
+    "专业",
+    "理想",
+    "不论",
+    "分数",
+    "合格",
+    "进入",
+    "本科",
+    "学院",
+    "入学",
+    "报名",
+    "学费",
+    "奖学金",
+    "入"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "不管 天气 怎么样",
+      "gloss": "whatever the weather"
+    },
+    {
+      "s": "无论 你 学 什么 专业 ， 我们 都 同意",
+      "gloss": "whatever you study, we’re fine with it"
+    },
+    {
+      "s": "入 的 学",
+      "gloss": "started (university): 入学 split by 是…的"
+    }
+  ]
+}

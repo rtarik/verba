@@ -1,0 +1,63 @@
+{
+  "id": "hsk4-u18-05-mei-shi",
+  "level": "HSK4",
+  "unit": 18,
+  "order": 5,
+  "title": "连汤都喝完了",
+  "titleEn": "He even finished the soup",
+  "blurbEn": "Snack street, spicy food and the tastes of China. 连 and 甚至 again.",
+  "grammarRefs": [
+    "lian-bing",
+    "bujin-shenzhi"
+  ],
+  "body": "我们 学校 后面 有 一 条 小吃 街 ， 那里 有 很 多 地方 的 美食 。 早餐 ， 我 常常 在 那里 吃 两 个 包子 ， 喝 一 杯 酸奶 。 午餐 和 晚餐 ， 我 一般 在 食堂 吃 中餐 。 我 很 少 吃 快餐 ， 因为 快餐 的 油 和 盐 都 太 多 了 。\n\n中国 很 大 ， 每 个 地方 的 味道 都 不 一样 。 有人 说 ， 南方 人 爱 吃 甜 的 ， 北方 人 爱 吃 咸 的 。 有 的 地方 的 人 很 爱 吃 辣 的 ， 甚至 连 早饭 都 是 辣 的 。\n\n小 王 非常 能 吃 辣 。 有 一 次 ， 我们 去 吃 一 个 很 辣 的 菜 ， 我 吃 了 一 口 就 哭 了 ， 他 连 汤 都 喝 完 了 ！ 那 家 饭馆 的 鱼 也 很 鲜 ， 每 次 去 ， 我们 都 要 两 份 。\n\n小吃 街 上 最 香 的 是 烤 肉 。 那里 还 有 一 个 汤 很 有名 ， 又 酸 又 辣 ， 味 很 重 。 小 王 说 ： “ 生活 有 酸 、 甜 、 苦 、 辣 ， 吃 东西 也 一样 。 ” 我 说 ： “ 我 只 要 甜 的 ， 不 要 苦 的 ！ ” 小 王 笑 了 ： “ 下 次 我 带 你 去 吃 更 辣 的 ！ ” 我 说 ： “ 我 不 去 ！ ”\n\n晚上 学习 的 时候 ， 我 喜欢 吃 一点儿 零食 ， 喝 一 杯 果汁 。 妈妈 说 ： “ 少 吃 零食 ， 多 吃 水果 。 ” 可是 我 觉得 ， 零食 不仅 好吃 ， 还 能 让 我 很 高兴 。 你 呢 ？",
+  "translationEn": "Behind our university there's a snack street with food from all over. For breakfast I often have two steamed buns there and a yoghurt. For lunch and dinner I usually eat Chinese food in the canteen. I rarely eat fast food, because it has too much oil and salt.\n\nChina is big, and every place has its own flavours. Some say southerners like sweet food and northerners like salty food. In some places people love spicy food so much that even breakfast is spicy.\n\nXiao Wang can eat really spicy food. Once we went for a very hot dish; I had one mouthful and burst into tears, and he even finished the soup! The fish at that restaurant is lovely and fresh too, and every time we go we order two portions.\n\nThe best smell on snack street is the roast meat. There's also a famous soup there, sour and spicy, with a strong taste. Xiao Wang says: \"Life is sour, sweet, bitter and hot, and so is food.\" I said: \"I only want the sweet, not the bitter!\" Xiao Wang laughed: \"Next time I'll take you for something even hotter!\" I said: \"I'm not going!\"\n\nWhen I study in the evening I like a few snacks and a glass of juice. Mum says: \"Fewer snacks, more fruit.\" But I think snacks are not just tasty; they make me happy too. What about you?",
+  "newLemmas": [
+    "小吃",
+    "美食",
+    "早餐",
+    "酸奶",
+    "午餐",
+    "晚餐",
+    "中餐",
+    "快餐",
+    "油",
+    "盐",
+    "味道",
+    "有人",
+    "咸",
+    "辣",
+    "汤",
+    "鲜",
+    "份",
+    "香",
+    "烤",
+    "酸",
+    "味",
+    "苦",
+    "零食",
+    "果汁"
+  ],
+  "glosses": {
+    "有人": {
+      "lemma": "有人",
+      "gloss": "some people, someone",
+      "pos": "pronoun",
+      "py": "yǒu rén"
+    }
+  },
+  "phrases": [
+    {
+      "s": "甚至 连 早饭 都 是 辣 的",
+      "gloss": "even breakfast is spicy"
+    },
+    {
+      "s": "连 汤 都 喝 完 了",
+      "gloss": "even finished the soup"
+    },
+    {
+      "s": "味 很 重",
+      "gloss": "has a strong taste"
+    }
+  ]
+}

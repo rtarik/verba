@@ -1,0 +1,67 @@
+{
+  "id": "hsk4-u22-01-di-yi-jie-ke",
+  "level": "HSK4",
+  "unit": 22,
+  "order": 1,
+  "title": "第一节课",
+  "titleEn": "The first class",
+  "blurbEn": "A summer course in Britain and a teacher with a plan. 首先 … 其次.",
+  "grammarRefs": [
+    "shouxian-qici"
+  ],
+  "body": "暑假 ， 我 终于 来 到 了 英国 。 我 要 在 一 个 大学 学习 一 个 月 的 英文 。 我们 班 有 十五 个 学生 ， 是 从 不同 的 国家 来 的 。 我们 的 老师 是 一 位 博士 ， 她 已经 教 了 二十 年 英文 ， 对 学生 很 有 耐心 。\n\n第一 节 课 ， 她 没有 马上 教 我们 新 的 知识 ， 先 问 我们 ： “ 你们 觉得 ， 学 外语 最 重要 的 是 什么 ？ ” 有 人 说 是 词 ， 有 人 说 是 语法 。\n\n老师 说 ： “ 大家 都 知道 外语 的 重要 性 。 我 觉得 ， 首先 ， 要 打 好 基础 。 基本 的 词 和 语法 一定 要 学 得 正确 、 准确 。 其次 ， 要 养成 好 的 习惯 ， 每 天 都 积累 一点儿 。 一 天 学 十 个 词 ， 一 年 就 能够 学 三千 多 个 。 最后 ， 要 多 说 ， 别 怕 说 错 。 ”\n\n她 还 说 ： “ 学习 的 条件 很 重要 ， 可是 最 重要 的 还是 你 自己 。 你 能 不 能 学 好 ， 要 看 你 是否 重视 ， 能 不 能 继续 下去 。 ”\n\n下课 以后 ， 她 给 了 我们 一 张 很 详细 的 表 ， 上面 写 着 每 个 星期 要 学 的 东西 。 她 让 我们 回 去 仔细 看看 。 她 说 ， 这 张 表 是 她 专门 为 我们 班 做 的 。\n\n我 发现 ， 在 教育 方面 ， 英国 跟 中国 有 很 多 不同 ， 可是 基本上 也 一样 ： 好 老师 都 很 重视 学生 。 我 想 ， 大学 毕业 以后 ， 我 要 继续 读 硕士 ， 也许 以后 还 能 读 博士 。 姐姐 常常 说 ： “ 老师 让 你 多 说 ， 你 就 多 说 。 ” 我 想 ， 她 说 得 对 。",
+  "translationEn": "This summer I finally made it to Britain. I'm spending a month at a university studying English. There are fifteen students in our class, from different countries. Our teacher has a doctorate; she's been teaching English for twenty years and is very patient with her students.\n\nIn the first class she didn't start teaching us anything new straight away. First she asked us: \"What do you think matters most in learning a foreign language?\" Some said words, some said grammar.\n\nShe said: \"You all know how important foreign languages are. I think, first of all, you need a solid foundation. The basic words and grammar have to be learnt correctly and precisely. Second, you need good habits: build up a little every day. Ten words a day is over three thousand in a year. Finally, talk a lot and don't be afraid of mistakes.\"\n\nShe went on: \"Good conditions for study matter, but what matters most is you. Whether you learn well depends on whether you take it seriously and whether you can keep going.\"\n\nAfter class she gave us a very detailed chart of what to learn each week and told us to look it over carefully at home. She said she'd made it specially for our class.\n\nI've noticed that British education differs from Chinese education in many ways, but at bottom it's the same: good teachers care about their students. I think that after I graduate I'll go on to do a master's, and maybe one day a doctorate. My sister always says: \"If the teacher tells you to talk more, then talk more.\" I think she's right.",
+  "newLemmas": [
+    "博士",
+    "耐心",
+    "知识",
+    "性",
+    "首先",
+    "基础",
+    "基本",
+    "正确",
+    "准确",
+    "其次",
+    "养成",
+    "积累",
+    "能够",
+    "条件",
+    "重视",
+    "继续",
+    "详细",
+    "仔细",
+    "专门",
+    "教育",
+    "方面",
+    "基本上",
+    "硕士"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "打 好 基础",
+      "gloss": "build a solid foundation"
+    },
+    {
+      "s": "有 人 说",
+      "gloss": "some say",
+      "at": 74
+    },
+    {
+      "s": "继续 下去",
+      "gloss": "keep going"
+    },
+    {
+      "s": "读 硕士",
+      "gloss": "do a master’s degree"
+    },
+    {
+      "s": "在 教育 方面",
+      "gloss": "in education"
+    },
+    {
+      "s": "老师 让 你 多 说 ， 你 就 多 说",
+      "gloss": "if the teacher says talk more, talk more"
+    }
+  ]
+}

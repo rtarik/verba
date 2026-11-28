@@ -1,0 +1,48 @@
+{
+  "id": "hsk4-u17-01-ji-chang",
+  "level": "HSK4",
+  "unit": 17,
+  "order": 1,
+  "title": "由于天气原因",
+  "titleEn": "Because of the weather",
+  "blurbEn": "A visa, a delayed flight and a missing suitcase. 由于…因此.",
+  "grammarRefs": [
+    "jiran-youyu"
+  ],
+  "body": "放假 以后 ， 我 要 去 英国 看 大卫 。 去 英国 要 有 签证 ， 我 就 去 英国 使馆 办理 。 办 签证 要 很 多 证件 ： 护照 、 身份证 、 学生 证 、 银行 卡 … … 在 使馆 办事 的 人 很 多 ， 我 等 了 三 个 小时 。 两 个 星期 以后 ， 我 拿 到 了 签证 。\n\n出发 那 天 ， 我 早上 六 点 就 到 了 机场 。 机场 很 大 ， 我 找 了 很 久 才 找 到 入口 。 安检 的 人 很 多 ， 我 等 了 半 个 小时 。 到 了 登机 的 地方 ， 一 个 女 的 说 ： “ 由于 北京 下 大 雪 ， 航班 晚点 两 个 小时 。 ” 因此 ， 我 只 能 在 机场 等 着 。 我 给 大卫 发 了 一 个 邮件 ： “ 由于 天气 不 好 ， 我 会 晚 到 两 个 小时 。 ”\n\n下午 一 点 ， 我们 终于 登机 了 。 飞机 上 人 不 多 ， 我 旁边 的 地方 是 空 的 。 飞 了 十一 个 小时 ， 飞机 在 英国 降落 了 。\n\n下 飞机 以后 ， 我 去 取 行李 。 可是 我 的 箱子 没有 出来 ！ 工作 的 人 告诉 我 ： “ 由于 你 的 航班 晚点 ， 你 的 箱子 还 在 北京 ， 因此 明天 才 能 到 。 ” 我 没有 办法 ， 只 能 先 走 。\n\n在 出口 ， 大卫 在 等 我 。 他 笑 着 说 ： “ 欢迎 你 来 英国 ！ 你 的 箱子 呢 ？ ” ",
+  "translationEn": "After the holidays started, I was going to Britain to see David. You need a visa to go to Britain, so I went to the British embassy to apply. A visa takes lots of documents: passport, ID card, student card, bank card… Lots of people were at the embassy, and I waited three hours. Two weeks later I had my visa.\n\nOn the day I left, I was at the airport by six in the morning. The airport is huge, and it took me ages to find the entrance. The queue for security was long, and I waited half an hour. When I got to the boarding area, a woman said: \"Because of heavy snow in Beijing, the flight is delayed by two hours.\" So I had to wait at the airport. I emailed David: \"Because of the weather, I'll be two hours late.\"\n\nAt one in the afternoon we finally boarded. There weren't many people on the plane, and the seat next to me was empty. After eleven hours the plane landed in Britain.\n\nOff the plane, I went to collect my luggage. But my suitcase didn't come out! A member of staff told me: \"Because your flight was delayed, your case is still in Beijing, so it won't get here till tomorrow.\" There was nothing I could do, so I left without it.\n\nDavid was waiting at the exit. He smiled and said: \"Welcome to Britain! Where's your case?\"",
+  "newLemmas": [
+    "签证",
+    "使馆",
+    "办理",
+    "证件",
+    "身份证",
+    "证",
+    "办事",
+    "入口",
+    "安检",
+    "登机",
+    "由于",
+    "航班",
+    "因此",
+    "空",
+    "降落",
+    "取",
+    "出口"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "由于 北京 下 大 雪",
+      "gloss": "because of heavy snow in Beijing"
+    },
+    {
+      "s": "因此 ， 我 只 能",
+      "gloss": "so I had to"
+    },
+    {
+      "s": "是 空 的",
+      "gloss": "was empty"
+    }
+  ]
+}

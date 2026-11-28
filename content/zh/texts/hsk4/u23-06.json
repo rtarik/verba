@@ -1,0 +1,71 @@
+{
+  "id": "hsk4-u23-06-hui-jia",
+  "level": "HSK4",
+  "unit": 23,
+  "order": 6,
+  "title": "回家",
+  "titleEn": "Home again",
+  "blurbEn": "A brave traveller on the plane, a map of China and Mum at the airport. 任何, 一A一B.",
+  "grammarRefs": [
+    "you-a-you-b"
+  ],
+  "body": "从 英国 回 中国 ， 中间 要 转机 一 次 。 在 飞机 上 ， 一 个 很 活泼 的 英国 女孩儿 坐 在 我 旁边 。 她 说 她 要 去 中国 西部 旅游 。\n\n她 拿 出 一 张 地图 ， 指 着 上面 问 我 ： “ 这 是 中国 的 南部 还是 北部 ？ ” 我 说 ： “ 这 是 西部 。 北京 在 北部 ， 我 的 老家 在 东部 。 ” 我们 一 问 一 答 ， 说 了 很 久 。\n\n她 说 ： “ 我 一 个 人 去 。 ” 我 说 ： “ 你 真 勇敢 ！ ” 她 说 ： “ 一 个 人 旅行 很 浪漫 。 ” 我 给 了 她 我 的 电话 ， 说 ： “ 你 在 中国 有 任何 问题 ， 都 可以 给 我 打 电话 。 ”\n\n当 飞机 到 北京 时 ， 已经 是 晚上 了 。 姐姐 和 妈妈 已经 在 等 我 了 。 妈妈 一 脸 高兴 ， 拉 着 我 的 胳膊 ， 看 了 半 天 ， 说 ： “ 瘦 了 ！ ” 姐姐 笑 着 问 ： “ 英文 考试 通过 了 吗 ？ ” 我 说 ： “ 成绩 还 不 知道 ， 可是 我 觉得 没 问题 。 ”\n\n现在 机场 的 交通 很 方便 ， 坐 地铁 一 个 小时 就 到 家 了 。 大卫 下 个 月 来 中国 ， 我 说 什么 也 得 带 他 去 我 的 老家 。 在 家 里 待 了 一 个 星期 以后 ， 我 回 到 了 学校 。 小 王 还是 不怎么 爱 学习 ， 小 李 还是 那么 忙 ， 李 月 还是 那么 喜欢 排球 。\n\n一 年 以前 ， 我 刚 上 大学 的 时候 ， 什么 都 不 懂 。 现在 ， 我 在 公司 工作 过 ， 去 过 英国 ， 交 了 很 多 朋友 。 我 想 ， 这 一 年 ， 是 我 变化 最 大 的 一 年 。",
+  "translationEn": "Flying from Britain back to China, you change planes once. On the plane a very lively British girl sat next to me. She said she was going travelling in western China.\n\nShe took out a map, pointed at it and asked me: \"Is this the south of China or the north?\" I said: \"That's the west. Beijing is in the north, and my home town is in the east.\" We went on question and answer for a long time.\n\nShe said: \"I'm going on my own.\" I said: \"You're brave!\" She said: \"Travelling alone is romantic.\" I gave her my number and said: \"If you have any problems at all in China, just ring me.\"\n\nWhen the plane got to Beijing it was already evening. My sister and Mum were already waiting. Mum, beaming all over her face, held my arm, looked at me for a long time and said: \"You've lost weight!\" My sister grinned and asked: \"Did you pass your English exam?\" I said: \"I don't have the results yet, but I think it went fine.\"\n\nGetting to and from the airport is easy now: an hour on the underground and you're home. David is coming to China next month, and whatever happens I'm taking him to my home town. After a week at home I went back to university. Xiao Wang still isn't very keen on studying, Xiao Li as busy as ever, and Li Yue as keen on volleyball as ever.\n\nA year ago, when I'd just started university, I didn't understand anything. Now I've worked in a company, been to Britain and made lots of friends. I think this was the year I changed most.",
+  "newLemmas": [
+    "转机",
+    "活泼",
+    "西部",
+    "指",
+    "南部",
+    "东部",
+    "勇敢",
+    "浪漫",
+    "任何",
+    "胳膊",
+    "通过",
+    "交通",
+    "不怎么"
+  ],
+  "glosses": {
+    "得": {
+      "lemma": "得",
+      "gloss": "must, have to",
+      "pos": "verb",
+      "py": "děi"
+    }
+  },
+  "phrases": [
+    {
+      "s": "转机 一 次",
+      "gloss": "change planes once"
+    },
+    {
+      "s": "当 飞机 到 北京 时",
+      "gloss": "when the plane got to Beijing"
+    },
+    {
+      "s": "一 脸 高兴",
+      "gloss": "beaming all over her face"
+    },
+    {
+      "s": "说 什么 也 得",
+      "gloss": "whatever happens, I have to"
+    },
+    {
+      "s": "一 问 一 答",
+      "gloss": "question and answer"
+    },
+    {
+      "s": "有 任何 问题",
+      "gloss": "have any problems at all"
+    },
+    {
+      "s": "看 了 半 天",
+      "gloss": "looked for a long time"
+    },
+    {
+      "s": "变化 最 大 的 一 年",
+      "gloss": "the year I changed most"
+    }
+  ]
+}

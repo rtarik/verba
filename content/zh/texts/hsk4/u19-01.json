@@ -1,0 +1,63 @@
+{
+  "id": "hsk4-u19-01-wo-de-jia",
+  "level": "HSK4",
+  "unit": 19,
+  "order": 1,
+  "title": "我的家庭",
+  "titleEn": "My family",
+  "blurbEn": "Parents, grandparents and a brother who looks just like Dad. Family words.",
+  "grammarRefs": [
+    "lian-bing"
+  ],
+  "body": "我 的 家庭 不 大 ： 父母 、 姐姐 、 我 和 弟弟 。 爷爷 奶奶 住 在 我们 家 附近 。\n\n我 的 父亲 和 母亲 是 中学 同学 。 父亲 是 一 个 很 安静 的 男士 ， 不 爱 说话 ； 母亲 很 爱 说话 。 爸爸 今年 五十 岁 ， 已经 是 中年 人 了 。 爷爷 奶奶 是 老年 人 ， 可是 他们 的 身体 都 很 好 。 爷爷 有 两 个 孙子 、 一 个 孙女 。 他 最 喜欢 孙女 ， 就 是 我 姐姐 。\n\n弟弟 今年 十五 岁 ， 是 一 个 少年 了 。 他 跟 爸爸 长 得 很 像 ， 大家 都 说 他们 父子 俩 像 兄弟 。 姐姐 跟 妈妈 很 像 ， 她们 母女 俩 常常 一起 去 商场 。 姐姐 小时候 ， 父女 俩 每 个 周末 都 去 公园 。 我 呢 ？ 我 跟 妈妈 最 好 。 每 次 我 回 家 ， 我们 母子 俩 都 要 聊 到 半 夜 。\n\n我 的 童年 很 快乐 。 那 时候 ， 我们 家 附近 有 一 个 儿童 公园 ， 我 每 天 都 去 。 小学 的 时候 ， 学校 常常 请 家长 去 学校 ， 每 次 都 是 妈妈 去 。\n\n现在 我 是 一 个 青年 了 。 上 大学 的 时候 ， 报名 要 写 姓名 、 年龄 、 性别 。 我 写 ： 男 ， 十九 岁 。 在 我们 学院 ， 女性 比 男性 多 很 多 ， 连 老师 也 是 女 的 多 。",
+  "translationEn": "My family isn't big: my parents, my sister, me and my little brother. Grandpa and Grandma live near us.\n\nMy father and mother were at secondary school together. My father is a very quiet man who doesn't say much; my mother loves to talk. Dad is fifty this year, middle-aged now. Grandpa and Grandma are old, but they're both in good health. Grandpa has two grandsons and one granddaughter. His favourite is the granddaughter: my sister.\n\nMy brother is fifteen this year, a teenager now. He looks very like Dad, and everyone says father and son look like brothers. My sister is very like Mum, and mother and daughter often go shopping together. When my sister was little, she and Dad went to the park every weekend. And me? I'm closest to Mum. Every time I go home, the two of us talk till midnight.\n\nI had a happy childhood. There was a children's park near our home, and I went every day. At primary school the school often asked parents in, and it was always Mum who went.\n\nNow I'm a young man. When I started university, the form asked for name, age and sex. I wrote: male, nineteen. At our school there are many more women than men; even most of the teachers are women.",
+  "newLemmas": [
+    "家庭",
+    "父母",
+    "父亲",
+    "母亲",
+    "男士",
+    "中年",
+    "老年",
+    "孙子",
+    "孙女",
+    "少年",
+    "父子",
+    "俩",
+    "兄弟",
+    "母女",
+    "父女",
+    "母子",
+    "童年",
+    "儿童",
+    "家长",
+    "青年",
+    "年龄",
+    "性别",
+    "女性",
+    "男性"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "父子 俩",
+      "gloss": "father and son"
+    },
+    {
+      "s": "母女 俩",
+      "gloss": "mother and daughter"
+    },
+    {
+      "s": "父女 俩",
+      "gloss": "father and daughter"
+    },
+    {
+      "s": "母子 俩",
+      "gloss": "mother and son"
+    },
+    {
+      "s": "长 得 很 像",
+      "gloss": "looks very like"
+    }
+  ]
+}

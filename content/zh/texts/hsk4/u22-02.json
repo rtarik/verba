@@ -1,0 +1,64 @@
+{
+  "id": "hsk4-u22-02-xiao-li-de-yan-jiu",
+  "level": "HSK4",
+  "unit": 22,
+  "order": 2,
+  "title": "小李的研究",
+  "titleEn": "Xiao Li’s research",
+  "blurbEn": "Xiao Li’s team builds a website for learning languages, and I test it from Britain. 用来, 用于.",
+  "grammarRefs": [
+    "duiyu-zuowei"
+  ],
+  "body": "小 李 学 的 是 科学 ， 他 跟 老师 一起 做 研究 。 他们 在 研究 一 种 新 的 技术 ， 用来 帮助 人 学习 外语 。\n\n我 在 英国 的 时候 ， 他 在 网上 给 我 发 了 一 个 消息 ： “ 我们 推出 了 一 个 学 外语 的 网站 。 你 每 天 说 几 句 英文 ， 它 就 能 告诉 你 哪里 说 得 不 对 。 这 个 网站 能 给 外语 学习 者 提供 很 多 帮助 。 你 在 英国 ， 可以 帮 我们 试 一下 ， 看看 效果 怎么样 。 ”\n\n我 试 了 一 个 星期 。 网站 每 天 早上 都 会 给 我 发出 一 个 提醒 ， 让 我 别 忘 了 练习 。 我 发现 ， 这 个 方式 很 有效 。 以前 我 学 英文 的 做法 是 一 个 人 看 书 ， 现在 可以 一边 说 ， 一边 改 。 我 的 英文 有 了 很 大 的 改变 。\n\n后来 出现 了 一 个 问题 ： 用 的 人 太 多 了 ， 网站 常常 打 不 开 ， 给 小 李 打 电话 也 打 不 通 。 小 李 他们 只好 把 一 次 考试 推迟 了 ， 还 取消 了 一 次 会 。\n\n小 李 说 ： “ 研究 的 过程 很 难 ， 可是 我们 也 获得 了 很 多 经验 。 ” 两 个 月 以后 ， 他们 的 研究 取得 了 成功 ， 网站 还 得 了 学校 的 奖 。 他们 想 把 这 种 技术 用于 别的 方面 ， 比如 学 数学 。\n\n老师 说 ： “ 科技 能 改变 我们 的 生活 ， 这 就 是 科学 的 作用 。 ” 我 想 ， 以后 学 外语 的 人 ， 能 更 快 地 获取 知识 了 。",
+  "translationEn": "Xiao Li studies science, and he does research with his professor. They're working on a new technology for helping people learn foreign languages.\n\nWhile I was in Britain he sent me a message online: \"We've launched a website for learning languages. You say a few sentences of English every day and it tells you where you went wrong. It can give language learners a lot of help. You're in Britain, so you can try it for us and see how well it works.\"\n\nI tried it for a week. Every morning the site sent me a reminder not to forget to practise. I found the method really works. I used to learn English by reading books on my own; now I can speak and correct myself as I go. My English has changed a lot.\n\nThen a problem came up: too many people were using it, the site often wouldn't open, and Xiao Li's phone was always engaged. Xiao Li's team had to postpone an exam and cancel a meeting.\n\nXiao Li said: \"The research is hard, but we've learnt a lot from it.\" Two months later their research paid off, and the site won a university prize. They want to use the technology for other things too, such as learning maths.\n\nThe professor said: \"Science and technology can change our lives. That's what science is for.\" I think that in future language learners will be able to pick things up faster.",
+  "newLemmas": [
+    "科学",
+    "研究",
+    "技术",
+    "用来",
+    "推出",
+    "句",
+    "者",
+    "提供",
+    "效果",
+    "发出",
+    "方式",
+    "有效",
+    "做法",
+    "改",
+    "改变",
+    "出现",
+    "通",
+    "推迟",
+    "取消",
+    "过程",
+    "获得",
+    "取得",
+    "用于",
+    "科技",
+    "获取"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "用来 帮助 人 学习 外语",
+      "gloss": "for helping people learn foreign languages"
+    },
+    {
+      "s": "打 不 开",
+      "gloss": "won’t open"
+    },
+    {
+      "s": "一边 说 ， 一边 改",
+      "gloss": "speak and correct as I go"
+    },
+    {
+      "s": "取得 了 成功",
+      "gloss": "paid off, succeeded"
+    },
+    {
+      "s": "得 了 学校 的 奖",
+      "gloss": "won a university prize"
+    }
+  ]
+}

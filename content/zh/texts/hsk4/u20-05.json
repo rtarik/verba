@@ -1,0 +1,67 @@
+{
+  "id": "hsk4-u20-05-shei-chi-de",
+  "level": "HSK4",
+  "unit": 20,
+  "order": 5,
+  "title": "究竟是谁吃的？",
+  "titleEn": "Who ate them?",
+  "blurbEn": "Snacks keep disappearing, and everyone is a suspect. 难道, 究竟, 到底.",
+  "grammarRefs": [
+    "nandao-jingran",
+    "chadianr-qianwan"
+  ],
+  "body": "最近 ， 我们 房间 发生 了 一 件 奇怪 的 事 ： 我 放 在 桌子 上 的 零食 ， 每 天 都 少 一些 。 究竟 是 谁 吃 的 呢 ？\n\n我 先 怀疑 小 李 。 他 最 爱 吃 零食 ， 而且 常常 半 夜 才 睡 。 我 问 他 ： “ 是 不 是 你 吃 了 我 的 零食 ？ ” 他 生气 地 说 ： “ 难道 你 怀疑 我 吗 ？ 我 确实 爱 吃 零食 ， 可是 我 从来 不 吃 别人 的 东西 ！ ” 我 又 估计 是 小 王 。 可是 小 王 在 减 体重 ， 也许 不 是 他 。 那 到底 是 谁 呢 ？ 这 件 事 实在 太 复杂 了 ， 我 想 不 出来 。\n\n李月 说 ： “ 这 个 问题 一点儿 也 不 复杂 。 你 要 实际 一点儿 ： 晚上 别 睡 ， 看看 就 知道 了 。 ”\n\n那 天 晚上 ， 我 没 睡 。 半 夜 两 点 ， 我 听见 桌子 底下 有 声音 。 我 打开 灯 一 看 ， 原来 是 一 只 小 猫 ！ 它 从 窗户 进来 ， 吃 我 的 零食 。 结果 ， 不 是 小 李 ， 也 不 是 小 王 ， 而 是 一 只 猫 。 我 的 判断 完全 错 了 。 第二 天 ， 我 跟 小 李 说 ： “ 对不起 ， 我 不 该 怀疑 你 。 ”\n\n实际上 ， 那 只 猫 很 可爱 。 到 了 月 底 ， 它 每 天 晚上 都 来 ， 我们 也 给 它 买 了 吃 的 。 也许 它 也 是 我们 房间 的 一 员 了 。 小 王 说 ： “ 千万 别 让 老师 知道 ！ ” 我 猜 他 肯定 也 很 喜欢 它 。",
+  "translationEn": "Recently something strange has been happening in our room: the snacks I leave on my desk get fewer every day. Who on earth is eating them?\n\nFirst I suspected Xiao Li. He loves snacks more than anyone, and often doesn't go to bed till the middle of the night. I asked him: \"Was it you who ate my snacks?\" He said angrily: \"Surely you don't suspect me? I do love snacks, but I never eat other people's things!\" Then I reckoned it was Xiao Wang. But Xiao Wang is losing weight, so maybe it wasn't him. So who on earth was it? The whole thing was just too complicated; I couldn't work it out.\n\nLi Yue said: \"It's not complicated at all. Be practical: don't sleep tonight, keep watch, and you'll know.\"\n\nThat night I didn't sleep. At two in the morning I heard a noise under the desk. I switched on the light, and it turned out to be a little cat! It was coming in through the window and eating my snacks. So it wasn't Xiao Li or Xiao Wang but a cat. I'd got it completely wrong. The next day I said to Xiao Li: \"Sorry, I shouldn't have suspected you.\"\n\nIn fact the cat is lovely. By the end of the month it was coming every night, and we bought it food too. Maybe it's one of our room now. Xiao Wang says: \"Whatever you do, don't let the teachers find out!\" I bet he loves it too.",
+  "newLemmas": [
+    "究竟",
+    "怀疑",
+    "难道",
+    "确实",
+    "估计",
+    "也许",
+    "到底",
+    "实在",
+    "复杂",
+    "实际",
+    "底下",
+    "原来",
+    "结果",
+    "判断",
+    "实际上",
+    "底",
+    "员",
+    "千万",
+    "猜",
+    "肯定"
+  ],
+  "glosses": {
+    "员": {
+      "lemma": "员",
+      "gloss": "member",
+      "pos": "noun",
+      "py": "yuán"
+    }
+  },
+  "phrases": [
+    {
+      "s": "究竟 是 谁 吃 的 呢",
+      "gloss": "who on earth is eating them?"
+    },
+    {
+      "s": "难道 你 怀疑 我 吗",
+      "gloss": "surely you don’t suspect me?"
+    },
+    {
+      "s": "到底 是 谁 呢",
+      "gloss": "who on earth was it?"
+    },
+    {
+      "s": "一 员",
+      "gloss": "one of (us), a member"
+    },
+    {
+      "s": "千万 别",
+      "gloss": "whatever you do, don’t"
+    }
+  ]
+}

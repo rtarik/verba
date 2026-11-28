@@ -1,0 +1,50 @@
+{
+  "id": "hsk4-u16-03-fang-jian",
+  "level": "HSK4",
+  "unit": 16,
+  "order": 3,
+  "title": "我们的房间",
+  "titleEn": "Our room",
+  "blurbEn": "Four students, one room, and very different habits. 不管 again.",
+  "grammarRefs": [
+    "wulun-dou"
+  ],
+  "body": "开学 那 天 ， 我 带 着 两 个 大 箱子 来 到 学校 。 箱子 太 重 了 ， 一 个 同学 帮 我 把 它们 搬 上 了 楼 。\n\n我 的 房间 在 三 层 ， 住 着 四 个 人 。 房间 不 大 ， 但是 有 空调 ， 还 有 一 个 卫生间 。 我们 四 个 人 的 习惯 很 不 一样 。 小 王 很 爱 干净 ， 每 天 都 收拾 房间 。 小 李 很 懒 ， 他 的 床 上 总是 很 乱 ： 衣服 、 书 、 吃 的 东西 ， 什么 都 有 。 他 回 到 房间 ， 脱 了 鞋 就 上 床 。 小 王 说 ： “ 你 能 不 能 整理 一下 ？ ” 小 李 没 答 ， 他 已经 睡觉 了 。\n\n后来 我们 决定 ： 每 个 人 一 个 星期 打扫 一 次 房间 ， 不管 多 忙 都 要 做 。 垃圾 要 放 进 垃圾 桶 里 ， 不 能 放 在 桌子 上 。\n\n学校 的 食堂 很 大 ， 菜 又 便宜 又 好吃 。 有 一 天 ， 我 在 食堂 买 了 一 条 鱼 ， 那 条 鱼 是 活 的 ， 现在 就 给 你 做 。 小 李 买 了 一 个 鸡蛋 ， 可是 鸡蛋 是 生 的 ！ 他 只 能 重新 买 了 一 个 。\n\n吃 完 饭 ， 我们 常常 去 操场 跑步 。 晚上 十一 点 ， 我们 关 灯 ， 大家 说 ： “ 晚安 ！ ” 虽然 小 李 很 懒 ， 但是 他 人 很 好 。 不管 谁 需要 帮助 ， 他 都 会 帮忙 。 周末 ， 小 王 常常 帮 小 李 收拾 床 。 小 李 说 ： “ 谢谢 ！ 下 次 我 自己 来 。 ” 可是 下 次 ， 他 的 床 上 还是 很 乱 。",
+  "translationEn": "On the first day of term I arrived with two big suitcases. They were far too heavy, and another student helped me carry them upstairs.\n\nMy room is on the third floor, and four of us live in it. It's not big, but it has air conditioning and its own bathroom. The four of us have very different habits. Xiao Wang loves things clean and tidies the room every day. Xiao Li is lazy, and his bed is always a mess: clothes, books, food, everything. He comes back to the room, kicks off his shoes and gets into bed. Xiao Wang says: \"Could you sort things out a bit?\" Xiao Li doesn't answer: he's already asleep.\n\nLater we decided that each of us would clean the room once a week, however busy we were. Rubbish goes in the bin, not on the desks.\n\nThe university canteen is big, and the food is cheap and good. One day I bought a fish in the canteen; the fish was alive, and they cooked it for you there and then. Xiao Li bought an egg, but it was raw! He had to buy another one.\n\nAfter eating we often go running on the sports ground. At eleven at night we turn off the light and everyone says: \"Good night!\" Xiao Li may be lazy, but he's a good person. Whoever needs help, he'll lend a hand. At weekends Xiao Wang often helps Xiao Li tidy his bed. Xiao Li says: \"Thanks! Next time I'll do it myself.\" But next time his bed is just as messy.",
+  "newLemmas": [
+    "重",
+    "收拾",
+    "懒",
+    "乱",
+    "脱",
+    "整理",
+    "答",
+    "垃圾",
+    "桶",
+    "食堂",
+    "活",
+    "生",
+    "重新",
+    "操场",
+    "晚安"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "不管 多 忙 都 要 做",
+      "gloss": "have to do it however busy we are"
+    },
+    {
+      "s": "不管 谁 需要 帮助 ， 他 都 会 帮忙",
+      "gloss": "whoever needs help, he’ll lend a hand"
+    },
+    {
+      "s": "是 活 的",
+      "gloss": "is alive"
+    },
+    {
+      "s": "是 生 的",
+      "gloss": "is raw"
+    }
+  ]
+}

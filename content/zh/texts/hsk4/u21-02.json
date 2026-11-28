@@ -1,0 +1,76 @@
+{
+  "id": "hsk4-u21-02-kai-hui",
+  "level": "HSK4",
+  "unit": 21,
+  "order": 2,
+  "title": "我的咖啡让同事喝了",
+  "titleEn": "A colleague drank my coffee",
+  "blurbEn": "A planning meeting, a funny boss and a missing coffee. 让 and 叫 for \"make\" and \"by\".",
+  "grammarRefs": [
+    "rang-shi"
+  ],
+  "body": "星期一 早上 ， 王 经理 通知 大家 ： 下午 两 点 开会 。 他 让 我 提醒 大家 ， 千万 别 迟到 。\n\n会 上 ， 大家 讨论 了 下 个 月 的 计划 。 公司 下 个 月 有 一 个 很 大 的 活动 ， 要 请 一百 多 个 客人 。 王 经理 说 ： “ 这 次 活动 的 关键 是 安排 。 大家 有 什么 好 主意 ， 都 可以 提出 来 。 ”\n\n一 个 同事 建议 ： “ 我们 可以 请 客人 吃 一 顿 中国 菜 。 ” 大家 都 很 支持 ， 还 选 我 做 这 次 活动 的 负责人 。 又 有 一 个 同事 问 ： “ 能否 请 一 个 有名 的 歌手 来 唱 歌 ？ ” 王 经理 说 ： “ 这 个 我们 要 商量 一下 ， 看看 是否 有 钱 。 ”\n\n王 经理 很 幽默 ， 他 的 话 常常 叫 大家 笑 起来 。 可是 他 对 工作 很 认真 。 最后 ， 他 总结 了 一下 这 次 会 的 重点 ， 说 ： “ 我 保证 ， 这 次 活动 一定 会 很 精彩 。 大家 想 去 也 得 去 ， 不 想 去 也 得 去 ！ ”\n\n会 开 完 了 ， 我 发现 ， 我 的 咖啡 让 同事 喝 了 ！ 他 说 ： “ 对不起 ， 我 以为 是 我 的 。 ” 王 经理 笑 着 说 ： “ 这 是 今天 会 上 最 大 的 问题 ！ ” 大家 又 笑 了 。 那 个 同事 马上 去 给 我 买 了 一 杯 新 的 咖啡 ， 还 说 ： “ 下 次 开会 ， 我 一定 先 看看 杯子 上 的 名字 。 ” 这 次 开会 给 我 的 印象 很 深 ： 原来 ， 开会 也 可以 这么 轻松 。",
+  "translationEn": "On Monday morning Mr Wang told everyone there'd be a meeting at two in the afternoon. He had me remind everyone not to be late, whatever they did.\n\nAt the meeting everyone discussed next month's plan. The company has a big event next month, with over a hundred guests. Mr Wang said: \"The key to this event is the arrangements. If anyone has a good idea, put it forward.\"\n\nOne colleague suggested: \"We could treat the guests to a Chinese meal.\" Everyone was in favour, and they chose me to be in charge of the event. Another colleague asked: \"Could we get a famous singer to come and sing?\" Mr Wang said: \"We'll need to talk that over and see whether there's the money.\"\n\nMr Wang is very funny; what he says often makes everyone laugh. But he takes his work very seriously. At the end he summed up the main points of the meeting and said: \"I promise you, this event is going to be brilliant. Like it or not, you're all coming!\"\n\nWhen the meeting was over, I found that a colleague had drunk my coffee! He said: \"Sorry, I thought it was mine.\" Mr Wang laughed: \"That's the biggest problem from today's meeting!\" Everyone laughed again. The colleague went straight out and bought me a new coffee, saying: \"Next meeting I'll check the name on the cup first.\" The meeting made a deep impression on me: it turns out meetings can be this relaxed.",
+  "newLemmas": [
+    "通知",
+    "提醒",
+    "讨论",
+    "计划",
+    "关键",
+    "安排",
+    "主意",
+    "提出",
+    "建议",
+    "顿",
+    "支持",
+    "能否",
+    "商量",
+    "是否",
+    "幽默",
+    "总结",
+    "重点",
+    "保证",
+    "深",
+    "轻松"
+  ],
+  "glosses": {
+    "活动": {
+      "lemma": "活动",
+      "gloss": "event, activity",
+      "pos": "noun",
+      "py": "huó dòng"
+    },
+    "得": {
+      "lemma": "得",
+      "gloss": "must, have to",
+      "pos": "verb",
+      "py": "děi"
+    }
+  },
+  "phrases": [
+    {
+      "s": "让 我 提醒 大家",
+      "gloss": "had me remind everyone"
+    },
+    {
+      "s": "叫 大家 笑 起来",
+      "gloss": "makes everyone laugh"
+    },
+    {
+      "s": "让 同事 喝 了",
+      "gloss": "was drunk by a colleague"
+    },
+    {
+      "s": "印象 很 深",
+      "gloss": "made a deep impression"
+    },
+    {
+      "s": "选 我 做",
+      "gloss": "chose me to be"
+    },
+    {
+      "s": "想 去 也 得 去 ， 不 想 去 也 得 去",
+      "gloss": "like it or not, you have to go"
+    }
+  ]
+}

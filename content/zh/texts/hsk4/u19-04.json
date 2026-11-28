@@ -1,0 +1,55 @@
+{
+  "id": "hsk4-u19-04-ai-qing",
+  "level": "HSK4",
+  "unit": 19,
+  "order": 4,
+  "title": "不是鲜花，而是一本书",
+  "titleEn": "Not flowers, but a book",
+  "blurbEn": "Grandma tells the story of how she met Grandpa. 不是…而是 again.",
+  "grammarRefs": [
+    "bushi-ershi"
+  ],
+  "body": "奶奶 常常 给 我 讲 她 和 爷爷 的 爱情 故事 。\n\n五十 年 以前 ， 奶奶 是 一 个 美丽 的 姑娘 ， 爷爷 是 一 个 很 帅 的 小伙子 。 他们 是 在 一 个 晚会 上 认识 的 。 那 天 ， 爷爷 请 奶奶 跳舞 。 奶奶 说 ： “ 我 不 会 跳 。 ” 爷爷 说 ： “ 没关系 ， 我 教 你 。 ” 从此 ， 他们 就 常常 约会 。\n\n那 时候 没有 手机 ， 也 不 流行 送 鲜花 。 爷爷 第一 次 约会 送 给 奶奶 的 ， 不 是 鲜花 ， 而 是 一 本 书 。 奶奶 笑 着 说 ： “ 你 爷爷 不 是 不 想 送 花 ， 而 是 没有 钱 ！ ”\n\n后来 ， 他们 结婚 了 。 那 时候 的 生活 不 容易 ， 可是 爷爷 一直 陪 着 奶奶 。 有 一 年 奶奶 生病 了 ， 爷爷 每 天 都 在 医院 陪 她 。 奶奶 是 一 个 很 有 爱心 的 人 ， 常常 帮助 邻居 。 爷爷 说 ， 他 最 爱 的 ， 不 是 奶奶 漂亮 ， 而 是 她 的 爱心 。\n\n奶奶 说 ： “ 时间 像 河 水 一样 ， 很 快 就 流 走 了 。 这 一生 ， 我 最 难忘 的 回忆 ， 就 是 那 个 晚会 。 ” 爷爷 抱 着 奶奶 说 ： “ 有 你 ， 我 很 幸福 。 我 永远 爱 你 。 ” 奶奶 已经 七十 多 岁 了 ， 可是 在 爷爷 心 里 ， 她 还是 最 美 的 。 我 想 ， 这 就 是 美好 的 爱情 。",
+  "translationEn": "Grandma often tells me the story of her and Grandpa.\n\nFifty years ago Grandma was a beautiful girl, and Grandpa a handsome young man. They met at a party. That evening Grandpa asked Grandma to dance. Grandma said: \"I can't dance.\" Grandpa said: \"Never mind, I'll teach you.\" From then on, they went out together often.\n\nThere were no mobile phones then, and giving flowers wasn't the fashion. What Grandpa gave Grandma on their first date wasn't flowers but a book. Grandma says with a laugh: \"It wasn't that your grandpa didn't want to give me flowers; he just had no money!\"\n\nLater they married. Life wasn't easy in those days, but Grandpa was always by Grandma's side. One year Grandma was ill, and Grandpa kept her company in hospital every day. Grandma is a very kind person who often helps the neighbours. Grandpa says what he loves most isn't that she's pretty, but her kindness.\n\nGrandma says: \"Time flows away like river water. The most unforgettable memory of my whole life is that party.\" Grandpa hugs her and says: \"With you, I'm very happy. I'll love you for ever.\" Grandma is over seventy, but to Grandpa she's still the most beautiful. I think that's what a wonderful love is.",
+  "newLemmas": [
+    "爱情",
+    "美丽",
+    "姑娘",
+    "帅",
+    "小伙子",
+    "从此",
+    "约会",
+    "流行",
+    "鲜花",
+    "陪",
+    "爱心",
+    "流",
+    "一生",
+    "难忘",
+    "回忆",
+    "抱",
+    "幸福",
+    "永远",
+    "美",
+    "美好"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "不 是 鲜花 ， 而 是 一 本 书",
+      "gloss": "not flowers but a book"
+    },
+    {
+      "s": "不 是 不 想 送 花 ， 而 是 没有 钱",
+      "gloss": "it wasn’t that he didn’t want to give flowers; he had no money"
+    },
+    {
+      "s": "流 走 了",
+      "gloss": "flowed away"
+    },
+    {
+      "s": "陪 着",
+      "gloss": "by (her) side"
+    }
+  ]
+}

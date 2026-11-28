@@ -1,0 +1,54 @@
+{
+  "id": "hsk4-u19-02-xin-qing",
+  "level": "HSK4",
+  "unit": 19,
+  "order": 2,
+  "title": "这个星期的心情",
+  "titleEn": "This week’s moods",
+  "blurbEn": "Pride, regret, disappointment and a phone call home. Words for feelings.",
+  "grammarRefs": [
+    "lian-bing"
+  ],
+  "body": "这 个 星期 ， 我 的 心情 像 天气 一样 ， 变化 很 大 。\n\n星期一 ， 老师 在 课堂 上 读 了 我 的 作文 。 她 说 ： “ 这 篇 作文 十分 感人 。 ” 同学 都 看 着 我 ， 我 很 害羞 ， 不 知道 该 看 哪儿 。 可是 我 的 内心 很 得意 ， 甚至 有点儿 骄傲 。\n\n星期二 ， 天气 很 好 ， 我 去 操场 跑步 ， 心情 也 很 好 。\n\n星期三 ， 小 李 的 床 上 又 是 很 乱 。 我 很 烦 ， 就 跟 他 说 ： “ 你 太 懒 了 ！ 我 最 讨厌 懒 人 ！ ” 他 很 生气 ， 一 天 都 没 跟 我 说话 。 我 很 后悔 。\n\n星期四 ， 期中 考试 的 成绩 出来 了 。 我 的 分数 不 高 ， 我 很 失望 。 我 从来 没有 考 得 这么 差 。 我 的 心 很 乱 ， 什么 都 不 想 做 ， 饭 也 不 想 吃 。\n\n晚上 ， 我 给 妈妈 打 电话 。 妈妈 说 ： “ 每 个 人 都 有 烦恼 。 别 伤心 ， 要 学 会 面对 自己 的 问题 。 一 次 考试 不 好 没关系 ， 你 是 我们 的 骄傲 。 ” 听 了 妈妈 的 话 ， 我 很 感动 。\n\n星期五 ， 我 请 小 李 吃 了 一 个 冰激凌 ， 跟 他 说 ： “ 对不起 。 ” 他 笑 了 ， 说 ： “ 你 说 得 对 ， 我 是 太 懒 了 。 ” 我们 俩 的 感情 比 以前 更 好 了 。 周末 ， 我 的 心情 又 愉快 起来 了 。",
+  "translationEn": "This week my mood was like the weather: it kept changing.\n\nOn Monday the teacher read my essay out in class. She said: \"This essay is very moving.\" Everyone was looking at me; I was so shy I didn't know where to look. But inside I was very pleased with myself, even a bit proud.\n\nOn Tuesday the weather was lovely; I went running on the sports ground and felt great.\n\nOn Wednesday Xiao Li’s bed was a mess again. I was fed up and said to him: \"You're so lazy! I can't stand lazy people!\" He was angry and didn't speak to me all day. I really regretted it.\n\nOn Thursday the mid-term results came out. My marks weren't good, and I was very disappointed. I'd never done so badly. My mind was in turmoil, and I didn't feel like doing anything, not even eating.\n\nIn the evening I phoned Mum. She said: \"Everyone has worries. Don't be sad; you have to learn to face your problems. One bad exam doesn't matter; you're our pride and joy.\" Hearing that, I was very touched.\n\nOn Friday I bought Xiao Li an ice cream and said: \"Sorry.\" He smiled and said: \"You're right, I am too lazy.\" The two of us get on even better than before. By the weekend I was in a good mood again.",
+  "newLemmas": [
+    "心情",
+    "十分",
+    "感人",
+    "害羞",
+    "内心",
+    "得意",
+    "骄傲",
+    "烦",
+    "讨厌",
+    "后悔",
+    "失望",
+    "从来",
+    "心",
+    "烦恼",
+    "伤心",
+    "面对",
+    "感动",
+    "感情",
+    "愉快"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "不 知道 该 看 哪儿",
+      "gloss": "didn’t know where to look"
+    },
+    {
+      "s": "从来 没有 考 得 这么 差",
+      "gloss": "had never done so badly"
+    },
+    {
+      "s": "你 是 我们 的 骄傲",
+      "gloss": "you’re our pride and joy"
+    },
+    {
+      "s": "愉快 起来",
+      "gloss": "cheered up"
+    }
+  ]
+}

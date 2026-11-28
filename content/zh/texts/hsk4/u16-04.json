@@ -1,0 +1,52 @@
+{
+  "id": "hsk4-u16-04-da-gong",
+  "level": "HSK4",
+  "unit": 16,
+  "order": 4,
+  "title": "就是下雨，我也坐公交车",
+  "titleEn": "Even when it rains, I take the bus",
+  "blurbEn": "A part-time job, a monthly budget and learning to save. 就是…也.",
+  "grammarRefs": [
+    "jishi-ye"
+  ],
+  "body": "上 大学 以后 ， 我 不 想 再 跟 爸爸 妈妈 要 钱 了 ， 就 开始 打工 。 我 在 学校 旁边 的 一 个 咖啡店 工作 ， 每 个 星期 去 三 次 。 一 个 小时 的 工资 是 二十五 块 ， 一 个 月 我 能 赚 一千 多 块 。 这 是 我 第一 次 有 自己 的 收入 ！ 暑假 的 时候 ， 我 每 天 都 去 打工 。\n\n以前 ， 我 的 零花钱 都 是 妈妈 给 的 ， 我 常常 觉得 不够 用 。 现在 我 知道 了 ， 赚 钱 很 不 容易 。\n\n大学 生活 的 费用 不 少 ： 吃 饭 、 买 书 、 手机 费 、 车 费 … … 我 算 了 一下 ， 每 个 月 至少 要 一千五百 块 。 我 的 工资 不 够 ， 所以 我 不得不 节约 。 我 不 再 打车 了 ， 就是 下雨 ， 我 也 坐 公交车 。 衣服 能 穿 就 穿 ， 不 买 新 的 。 吃 的 东西 ， 不 能 浪费 。 这样 ， 每 个 月 我 能 省 三百 块 ， 我 把 这 些 钱 存 在 银行 里 。\n\n现在 我 很 少 用 现金 ， 买 东西 的 时候 ， 一般 都 是 扫码 。 扫码 太 方便 了 ， 有 时候 我 都 不 知道 自己 用 了 多少 钱 。 所以 我 每 天 晚上 都 算 一下 。 我 的 零钱 都 放 在 一 个 杯子 里 。\n\n妈妈 说 ： “ 你 不 用 打工 ， 我们 可以 给 你 钱 。 ” 我 说 ： “ 就是 你们 给 我 钱 ， 我 也 想 自己 赚 。 ” 妈妈 笑 了 ： “ 你 是 大人 了 ！ ”",
+  "translationEn": "Once I got to university I didn't want to ask Mum and Dad for money any more, so I got a part-time job. I work in a café next to the university, three times a week. The pay is twenty-five yuan an hour, and I can earn over a thousand a month. It's the first time I've had an income of my own! In the summer holidays I work there every day.\n\nMy pocket money used to come from Mum, and I often felt it wasn't enough. Now I know how hard it is to earn money.\n\nUniversity life isn't cheap: food, books, phone bills, fares… I worked it out: I need at least 1,500 a month. My pay isn't enough, so I have no choice but to save. I don't take taxis any more: even when it rains, I take the bus. I wear clothes as long as they'll do and don't buy new ones. And no wasting food. That way I can save three hundred a month, which I put in the bank.\n\nThese days I hardly ever use cash; when I buy something, I usually scan a code. Scanning is so convenient that sometimes I don't even know how much I've spent. So every evening I work it out. I keep my small change in a cup.\n\nMum said: \"You don't need a job. We can give you money.\" I said: \"Even if you give me money, I want to earn my own.\" Mum laughed: \"You're a grown-up now!\"",
+  "newLemmas": [
+    "打工",
+    "工资",
+    "赚",
+    "收入",
+    "暑假",
+    "零花钱",
+    "不够",
+    "费用",
+    "费",
+    "算",
+    "至少",
+    "够",
+    "不得不",
+    "节约",
+    "就是",
+    "浪费",
+    "省",
+    "存",
+    "现金",
+    "扫码",
+    "零钱"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "就是 下雨 ， 我 也 坐 公交车",
+      "gloss": "even when it rains, I take the bus"
+    },
+    {
+      "s": "就是 你们 给 我 钱 ， 我 也",
+      "gloss": "even if you give me money, I still"
+    },
+    {
+      "s": "能 穿 就 穿",
+      "gloss": "wear them as long as they’ll do"
+    }
+  ]
+}

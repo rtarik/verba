@@ -1,0 +1,60 @@
+{
+  "id": "hsk4-u21-01-ban-gong-shi",
+  "level": "HSK4",
+  "unit": 21,
+  "order": 1,
+  "title": "在办公室",
+  "titleEn": "At the office",
+  "blurbEn": "A part-time job, a broken printer and twenty copies of everything. 让 and 把 with numbers.",
+  "grammarRefs": [
+    "rang-shi",
+    "ba-2"
+  ],
+  "body": "这 个 学期 ， 我 在 一 个 公司 打工 。 我 的 单位 不 大 ， 一共 有 五 个 部门 ， 我 在 外语 部 。 我们 在 十 层 办公 ， 办公室 门口 挂 着 一 个 牌子 ， 上面 写 着 “ 外语 部 ” 。 部门 的 负责人 是 王 经理 。\n\n第一 天 ， 王 经理 让 我 填写 了 一 张 表格 ， 然后 给 了 我 第一 个 任务 ： 把 二十 份 文件 打印 出来 ， 再 复印 十 份 。 这 是 下午 开会 要 用 的 资料 。\n\n可是 打印机 坏 了 ！ 我 不 知道 怎么办 。 一 个 同事 说 ： “ 别 着急 ， 叫 人 来 修 一下 。 你 先 忙 你 的 吧 。 ” 我 等 了 一 个 小时 ， 打印机 终于 修 好 了 ， 我 把 文件 都 打印 了 。 回 办公室 的 时候 ， 我 走 得 太 快 ， 把 一 份 文件 弄 掉 了 ， 找 了 半 天 才 找 到 。\n\n王 经理 说 ： “ 在 公司 ， 每 个 人 都 有 自己 的 责任 。 你 负责 这些 材料 ， 就 要 把 它们 放 好 。 ” 我 点头 说 ： “ 我 知道 了 。 ”\n\n我们 部门 的 人 都 很 忙 ， 常常 加班 到 晚上 八 九 点 。 王 经理 每 个 月 都 要 出差 ， 去 别的 城市 。 第一 天 下班 的 时候 ， 我 已经 累 得 不 想 说话 了 。 可是 我 觉得 ， 这 个 工作 让 我 学 到 了 很 多 。",
+  "translationEn": "This term I've got a part-time job at a company. My workplace isn't big: five departments in all, and I'm in the foreign languages department. We work on the tenth floor, and there's a sign hanging by the office door that says \"Foreign Languages\". The head of the department is Mr Wang.\n\nOn my first day Mr Wang had me fill in a form, then gave me my first task: print out twenty copies of some documents and photocopy ten more. They were the materials for the afternoon meeting.\n\nBut the printer was broken! I didn't know what to do. A colleague said: \"Don't worry, get someone to come and fix it. You get on with your own work.\" I waited an hour, the printer was finally fixed, and I printed everything. On the way back to the office I was going too fast and dropped one of the documents; it took me ages to find it.\n\nMr Wang said: \"In a company everyone has their own responsibilities. If you're in charge of these materials, you have to keep them properly.\" I nodded: \"I understand.\"\n\nEveryone in our department is very busy and often works late, till eight or nine. Mr Wang goes on a business trip to another city every month. When I finished on my first day, I was so tired I didn't want to talk. But I feel this job has taught me a lot.",
+  "newLemmas": [
+    "单位",
+    "部门",
+    "部",
+    "办公",
+    "挂",
+    "负责人",
+    "填写",
+    "表格",
+    "任务",
+    "文件",
+    "打印",
+    "复印",
+    "资料",
+    "打印机",
+    "掉",
+    "责任",
+    "负责",
+    "材料",
+    "加班",
+    "出差"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "让 我 填写 了 一 张 表格",
+      "gloss": "had me fill in a form"
+    },
+    {
+      "s": "把 二十 份 文件 打印 出来",
+      "gloss": "print out twenty copies of the documents"
+    },
+    {
+      "s": "叫 人 来 修 一下",
+      "gloss": "get someone to come and fix it"
+    },
+    {
+      "s": "把 一 份 文件 弄 掉 了",
+      "gloss": "dropped one of the documents"
+    },
+    {
+      "s": "八 九 点",
+      "gloss": "eight or nine o’clock"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "hsk4-u23-03-dong-wu-yuan",
+  "level": "HSK4",
+  "unit": 23,
+  "order": 3,
+  "title": "去动物园",
+  "titleEn": "A trip to the zoo",
+  "blurbEn": "Bears, a roaring tiger, a queue and a bakery. 有说有笑, 一步一步.",
+  "grammarRefs": [
+    "you-a-you-b"
+  ],
+  "body": "考 完 试 以后 ， 大卫 带 我 去 玩 。 我们 的 目的地 是 城市 北部 的 一 个 动物园 ， 要 坐 一 个 小时 车 。 这 是 我 来 英国 以后 第一 次 外出 旅游 。\n\n动物园 门口 很 多 人 在 排队 买 票 。 我们 排 了 二十 分钟 ， 售票员 说 ： “ 今天 人 多 ， 看 动物 表演 的 座位 都 满 了 。 ” 可惜 ！ 门口 写 着 ： “ 无 票 不 能 进 。 ” 门口 还 有 一 张 图 ， 上面 画 着 每 种 动物 在 哪里 。 我们 一 前 一 后 地 走 了 进去 。\n\n动物园 很 大 ， 里面 有 一 大 片 草地 。 我们 先 去 看 熊 。 熊 很 胖 ， 一 步 一 步 地 走 ， 样子 很 可爱 。 有 人 把 东西 往 里面 扔 ， 动物园 的 人 马上 喊 ： “ 别 扔 东西 ！ ”\n\n然后 我们 去 看 老虎 。 老虎 很 大 ， 我 有点儿 害怕 ， 拉 着 大卫 的 手 。 突然 ， 老虎 叫 了 一 声 ， 声音 非常 响 ， 吸引 了 很 多 人 过来 看 。 动物园 里 还 有 一 座 小 山 ， 我们 爬 上去 ， 看 到 了 整个 城市 。\n\n回 家 的 路上 ， 我们 路过 一 个 面包 店 ， 闻 到 了 很 香 的 味道 ， 就 进去 买 了 两 个 面包 。 吃 完 面包 ， 我们 又 在 公园 里 散步 。 我们 一 路 有 说 有 笑 。\n\n大卫 说 ： “ 我 平时 很 少 出行 ， 这 一 趟 真 有 意思 。 ” 我 说 ： “ 来 英国 的 目的 是 学习 ， 可是 我 觉得 ， 玩 也 很 重要 。 ” ",
+  "translationEn": "After the exams David took me out. Our destination was a zoo to the north of the city, an hour away by bus. It was my first trip out since arriving in Britain.\n\nLots of people were queuing for tickets at the entrance. We queued for twenty minutes, and the woman selling tickets said: \"It's busy today; all the seats for the animal show are taken.\" What a pity! A sign at the gate said: \"No entry without a ticket.\" There was also a map by the entrance showing where each animal was. We walked in one behind the other.\n\nThe zoo is big, with a large stretch of grass inside. First we went to see the bears. They were very fat and walked one slow step at a time; they looked really sweet. Someone threw something in, and a zoo keeper shouted straight away: \"Don't throw things!\"\n\nThen we went to see the tigers. The tiger was huge; I was a bit scared and held on to David's hand. Suddenly the tiger roared. It was so loud it drew a crowd over to look. There's a small hill in the zoo too; we climbed up and could see the whole city.\n\nOn the way home we passed a bakery, smelt something delicious and went in and bought two loaves. After the bread we went for a walk in the park. We talked and laughed the whole way.\n\nDavid said: \"I don't often go out. This trip was really fun.\" I said: \"I came to Britain to study, but I think having fun matters too.\" ",
+  "newLemmas": [
+    "目的地",
+    "北部",
+    "外出",
+    "排队",
+    "排",
+    "售票员",
+    "座位",
+    "可惜",
+    "图",
+    "片",
+    "熊",
+    "步",
+    "扔",
+    "喊",
+    "老虎",
+    "拉",
+    "响",
+    "吸引",
+    "座",
+    "路过",
+    "闻",
+    "散步",
+    "出行",
+    "趟",
+    "目的"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "一 前 一 后",
+      "gloss": "one behind the other"
+    },
+    {
+      "s": "一 大 片 草地",
+      "gloss": "a large stretch of grass"
+    },
+    {
+      "s": "一 步 一 步 地",
+      "gloss": "one step at a time"
+    },
+    {
+      "s": "叫 了 一 声",
+      "gloss": "let out a roar, gave a cry"
+    },
+    {
+      "s": "有 说 有 笑",
+      "gloss": "talking and laughing"
+    },
+    {
+      "s": "这 一 趟",
+      "gloss": "this trip"
+    }
+  ]
+}

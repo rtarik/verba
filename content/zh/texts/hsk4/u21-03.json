@@ -1,0 +1,67 @@
+{
+  "id": "hsk4-u21-03-gong-chang",
+  "level": "HSK4",
+  "unit": 21,
+  "order": 3,
+  "title": "使我们很感动",
+  "titleEn": "It moved us all",
+  "blurbEn": "A visit to a piano factory. 使 for \"make\".",
+  "grammarRefs": [
+    "rang-shi"
+  ],
+  "body": "上 个 星期 ， 王 经理 带 我们 去 参观 了 一 个 钢琴 工厂 。 这 个 厂 很 大 ， 有 五百 多 个 工人 。 工厂 的 一 个 管理 人员 给 我们 介绍 了 这 个 厂 。\n\n他 说 ： “ 我们 的 钢琴 卖 到 了 很 多 国家 。 现在 ， 生意 上 的 竞争 很 大 ， 我们 每 天 都 在 考虑 ， 怎么 使 钢琴 的 质量 更 好 。 谁 不 想 要 一 台 好 钢琴 呢 ？ ” 工厂 每 年 能 做 一万 台 钢琴 ， 这 个 数 使 我 很 吃惊 。\n\n工人 都 很 认真 。 一 个 老 工人 说 ： “ 做 钢琴 ， 手 要 好 ， 心 也 要 好 。 现在 很 多 工厂 都 使用 电脑 ， 可是 我们 还是 用 手 做 。 ” 他 已经 在 这里 工作 了 三十 年 ， 做 的 钢琴 有 一千 多 台 。 他 还 给 我们 弹 了 一下 琴 。 琴 声 非常 好听 ， 使 我们 都 很 感动 。\n\n此外 ， 管理 人员 还 让 我们 看 了 一 张 表 ， 上面 是 每 个 工人 的 表现 。 表现 好 的 工人 ， 每 个 月 都 能 拿 到 奖金 。 他 说 ： “ 这 张 表 能 起到 鼓励 的 作用 。 ” 他 还 说 ： “ 管 一 个 工厂 不 容易 ， 管 人 比 管 钢琴 难 多 了 。 ” 大家 都 笑 了 。\n\n参观 以后 ， 王 经理 让 我们 每 个 人 写 一 篇 总结 ， 说 一下 我们 从中 学 到 了 什么 。 我 写 ： 好 的 东西 ， 都 是 用 心 做 出来 的 。",
+  "translationEn": "Last week Mr Wang took us to visit a piano factory. It's a big one, with over five hundred workers. One of the managers there told us about it.\n\nHe said: \"Our pianos are sold in lots of countries. Competition in the business is fierce now, and every day we think about how to make our pianos better. Who doesn't want a good piano?\" The factory can make ten thousand pianos a year. That number amazed me.\n\nThe workers are all very careful. One old worker said: \"To make a piano you need good hands and a good heart. Lots of factories use computers now, but we still make them by hand.\" He's worked there for thirty years and made over a thousand pianos. He played something for us, too. It sounded beautiful, and it moved us all.\n\nThe manager also showed us a chart of how each worker was doing. Workers who do well get a bonus every month. He said: \"This chart works as encouragement.\" He added: \"Running a factory isn't easy. Managing people is much harder than managing pianos.\" Everyone laughed.\n\nAfter the visit Mr Wang had each of us write a summary of what we'd learnt from it. I wrote: good things are always made with care.",
+  "newLemmas": [
+    "钢琴",
+    "工厂",
+    "厂",
+    "工人",
+    "管理",
+    "人员",
+    "生意",
+    "竞争",
+    "考虑",
+    "使",
+    "数",
+    "使用",
+    "弹",
+    "琴",
+    "此外",
+    "表",
+    "表现",
+    "起到",
+    "作用",
+    "管",
+    "从中"
+  ],
+  "glosses": {
+    "作用": {
+      "lemma": "作用",
+      "gloss": "effect, role",
+      "pos": "noun",
+      "py": "zuò yòng"
+    }
+  },
+  "phrases": [
+    {
+      "s": "使 钢琴 的 质量 更 好",
+      "gloss": "make the pianos better"
+    },
+    {
+      "s": "使 我 很 吃惊",
+      "gloss": "amazed me"
+    },
+    {
+      "s": "使 我们 都 很 感动",
+      "gloss": "moved us all"
+    },
+    {
+      "s": "起到 鼓励 的 作用",
+      "gloss": "work as encouragement"
+    },
+    {
+      "s": "用 心",
+      "gloss": "with care, with your heart"
+    }
+  ]
+}

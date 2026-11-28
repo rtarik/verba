@@ -1,0 +1,74 @@
+{
+  "id": "hsk4-u22-06-ji-zhe",
+  "level": "HSK4",
+  "unit": 22,
+  "order": 6,
+  "title": "记者来了",
+  "titleEn": "A reporter visits",
+  "blurbEn": "A radio reporter interviews me, and my sister hears the programme back home. 首先 … 其次 again.",
+  "grammarRefs": [
+    "shouxian-qici",
+    "shumianyu",
+    "more-connectors-hsk4"
+  ],
+  "body": "一 天 ， 一 个 记者 来 我们 学校 做 调查 。 她 在 一 个 很 著名 的 广播 节目 工作 。 她 想 知道 ， 外国 学生 为什么 来 英国 学习 。 她 说 ， 每 年 都 有 很 多 人 为了 学习 英文 而 来 英国 。\n\n她 问 我 ： “ 你 来 英国 的 原因 是 什么 ？ ” 我 说 ： “ 首先 ， 我 想 提高 英文 水平 。 其次 ， 我 想 了解 英国 的 文化 。 ” 她 又 提 了 很 多 问题 ， 我们 谈 了 一 个 小时 。\n\n她 还 问 我 平时 喜欢 看 什么 。 我 说 ， 我 喜欢 看 英国 的 电视剧 ， 也 常常 收听 英文 广播 ， 因为 这样 对 学习 英文 很 有 帮助 。 我 刚 来 的 时候 ， 连 老师 说 的 话 也 听 不 懂 ， 听 广播 就 更 难 了 。 她 指出 ， 现在 很 多 年轻 人 不 看 电视 了 ， 都 在 网上 看 。 广告 也 越来越 多 地 出现 在 网上 。\n\n最后 ， 她 表示 ， 下 个 星期 六 ， 大家 就 可以 收听 这 个 节目 了 。 她 给 了 我 她 的 电话 ， 说 有 问题 可以 跟 她 联系 。 第二 天 ， 她 给 我 发 了 一 个 消息 ： “ 节目 已 做 好 ， 谢谢 你 的 帮助 。 ”\n\n那 天 晚上 ， 我 做 了 三 道 中国 菜 ， 请 大卫 来 吃 。 我们 一边 吃 ， 一边 听 中文 歌 。 他 说 ， 来 英国 以后 ， 我 交 了 很 多 朋友 。\n\n我 给 姐姐 写 了 一 封 信 ， 提到 了 这 件 事 。 一 个 星期 以后 ， 姐姐 回信 说 ： “ 我 在 网上 听 了 那 个 节目 ， 你 的 英文 说 得 真 好 ！ 我 的 学生 都 很 羡慕 你 。 ” 她 还 给 我 寄 来 了 一 本 书 ， 书 里 有 一百 首 中文 歌 。",
+  "translationEn": "One day a reporter came to our university to do a survey. She works on a well-known radio programme and wanted to know why foreign students come to Britain to study. She said lots of people come to Britain every year just to learn English.\n\nShe asked me: \"What brought you to Britain?\" I said: \"First, I want to improve my English. Second, I want to get to know British culture.\" She asked plenty more questions, and we talked for an hour.\n\nShe also asked what I usually like watching. I said I like British TV series and often listen to English radio, because it really helps with learning English. When I first came I couldn't even understand my teacher, let alone the radio. She pointed out that lots of young people don't watch TV any more; they watch everything online. Advertising is turning up online more and more, too.\n\nFinally she said the programme would be on next Saturday. She gave me her number and said I could contact her if anything came up. The next day she sent me a message: \"The programme's finished. Thank you for your help.\"\n\nThat evening I cooked three Chinese dishes and invited David round to eat. We listened to Chinese songs while we ate. He said I'd made lots of friends since coming to Britain.\n\nI wrote my sister a letter and mentioned it. A week later she wrote back: \"I listened to the programme online. Your English is so good! My students are all jealous of you.\" She also posted me a book with a hundred Chinese songs in it.",
+  "newLemmas": [
+    "记者",
+    "调查",
+    "著名",
+    "广播",
+    "原因",
+    "提",
+    "谈",
+    "电视剧",
+    "收听",
+    "指出",
+    "广告",
+    "表示",
+    "联系",
+    "已",
+    "道",
+    "交",
+    "提到",
+    "回信",
+    "羡慕",
+    "寄",
+    "首"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "做 调查",
+      "gloss": "do a survey"
+    },
+    {
+      "s": "为了 学习 英文 而 来",
+      "gloss": "come just to learn English"
+    },
+    {
+      "s": "连 老师 说 的 话 也 听 不 懂",
+      "gloss": "couldn’t even understand the teacher"
+    },
+    {
+      "s": "提 了 很 多 问题",
+      "gloss": "asked plenty of questions"
+    },
+    {
+      "s": "越来越 多 地",
+      "gloss": "more and more"
+    },
+    {
+      "s": "三 道 中国 菜",
+      "gloss": "three Chinese dishes"
+    },
+    {
+      "s": "交 了 很 多 朋友",
+      "gloss": "made lots of friends"
+    },
+    {
+      "s": "一百 首 中文 歌",
+      "gloss": "a hundred Chinese songs"
+    }
+  ]
+}

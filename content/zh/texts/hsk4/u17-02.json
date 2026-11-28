@@ -1,0 +1,50 @@
+{
+  "id": "hsk4-u17-02-lv-guan",
+  "level": "HSK4",
+  "unit": 17,
+  "order": 2,
+  "title": "既然箱子还没到",
+  "titleEn": "Since the case hasn’t come",
+  "blurbEn": "Checking in, Wi-Fi passwords and borrowed clothes. 既然…就.",
+  "grammarRefs": [
+    "jiran-youyu"
+  ],
+  "body": "大卫 家 不 大 ， 所以 我 在 网上 订 了 一 个 小 旅馆 ， 离 他 家 很 近 。 旅馆 的 网址 是 大卫 给 我 的 。\n\n到 了 旅馆 ， 大厅 里 有 很 多 旅客 。 我 说 ： “ 你好 ， 我 订 了 一 个 房间 ， 今天 入住 。 ” 旅馆 的 人 很 客气 ， 他 看 了 我 的 护照 ， 给 了 我 一 张 卡 ， 说 ： “ 你 的 房间 在 三 层 。 走 的 时候 再 结账 。 ”\n\n我 问 ： “ 可以 上网 吗 ？ ” 他 说 ： “ 可以 ， 上网 是 免费 的 ， 密码 在 卡 上 。 可是 三 层 的 信号 不 太 好 。 ” 我 又 问 ： “ 早饭 收费 吗 ？ ” “ 早饭 也 是 免费 的 ， 在 大厅 后面 。 前方 一百 米 还 有 一 个 超市 。 ”\n\n我 的 箱子 还 没 到 ， 我 没有 衣服 换 。 我 不 想 麻烦 大卫 ， 可是 没有 办法 。 大卫 说 ： “ 既然 你 的 箱子 还 没 到 ， 你 就 先 穿 我 的 衣服 吧 。 别 客气 ！ ” 晚上 ， 我 不 想 打扰 大卫 的 家人 ， 就 一 个 人 在 房间 里 看 电视 。\n\n第二 天 早上 ， 旅馆 的 人 给 我 打 电话 ： “ 你 的 箱子 到 了 ， 我们 直接 送 到 你 的 房间 。 ” 我 非常 感谢 他们 。 大卫 说 ： “ 既然 箱子 到 了 ， 我们 就 出去 玩 吧 ！ ” 每 天 晚上 ， 我们 都 先 定 好 第二 天 去 哪儿 。",
+  "translationEn": "David's home isn't big, so I booked a small hotel online, very near his place. David had given me the hotel's web address.\n\nAt the hotel, the lobby was full of travellers. I said: \"Hello, I've booked a room, checking in today.\" The receptionist was very polite. He looked at my passport, gave me a card and said: \"Your room is on the third floor. You can settle the bill when you leave.\"\n\nI asked: \"Is there internet?\" He said: \"Yes, it's free, and the password is on the card. But the signal on the third floor isn't very good.\" I asked: \"Is breakfast extra?\" \"Breakfast is free too, behind the lobby. And there's a supermarket a hundred metres ahead.\"\n\nMy case still hadn't come, and I had no clothes to change into. I didn't want to bother David, but there was nothing else for it. David said: \"Since your case hasn't come yet, wear my clothes for now. Don't stand on ceremony!\" In the evening I didn't want to disturb David's family, so I watched TV in my room on my own.\n\nThe next morning the hotel phoned me: \"Your case has arrived; we'll bring it straight to your room.\" I was very grateful. David said: \"Now that your case is here, let's go out!\" Every evening we fixed where to go the next day.",
+  "newLemmas": [
+    "订",
+    "旅馆",
+    "网址",
+    "大厅",
+    "旅客",
+    "入住",
+    "客气",
+    "结账",
+    "免费",
+    "密码",
+    "信号",
+    "收费",
+    "前方",
+    "麻烦",
+    "既然",
+    "打扰",
+    "直接",
+    "感谢",
+    "定"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "既然 你 的 箱子 还 没 到 ， 你 就",
+      "gloss": "since your case hasn’t come yet, (you) just"
+    },
+    {
+      "s": "既然 箱子 到 了 ， 我们 就",
+      "gloss": "now that the case is here, let’s"
+    },
+    {
+      "s": "定 好",
+      "gloss": "fix, settle"
+    }
+  ]
+}

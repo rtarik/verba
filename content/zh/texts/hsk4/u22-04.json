@@ -1,0 +1,72 @@
+{
+  "id": "hsk4-u22-04-jin-zhi-xi-yan",
+  "level": "HSK4",
+  "unit": 22,
+  "order": 4,
+  "title": "禁止吸烟",
+  "titleEn": "No smoking",
+  "blurbEn": "A new rule in the student building, and David decides to quit. Written Chinese: 自, 将, 由, 与, 之.",
+  "grammarRefs": [
+    "shumianyu",
+    "spoken-patterns-hsk4"
+  ],
+  "body": "我 住 的 楼 门口 挂 着 一 张 通知 ：\n\n“ 自 下 个 月 一 号 起 ， 学校 将 禁止 在 楼 内 吸 烟 。 这 个 规定 由 学校 管理 部门 负责 。 请 大家 与 我们 一起 ， 让 学校 变 得 更 干净 。 离开 时 ， 请 将 门 关 好 。 ”\n\n大卫 常常 来 我 这里 玩 ， 他 吸 烟 。 他 看 了 通知 ， 说 ： “ 这 个 规定 太 严格 了 ！ 以后 吸 烟 都 要 下 楼 ， 太 不便 了 。 ”\n\n大卫 的 姐姐 是 律师 。 她 说 ： “ 这 个 规定 符合 法律 。 在 英国 ， 法律 禁止 在 公共 的 地方 吸 烟 。 这 是 英国 的 法 ， 不 是 学校 自己 定 的 。 吸 烟 对 身体 不 好 ， 也 让 别人 不 舒服 。 ”\n\n大卫 问 ： “ 你 能 证明 吗 ？ ” 姐姐 说 ： “ 当然 ， 这 是 正式 的 法律 ， 标准 都 写 得 很 清楚 。 学校 的 规定 之 一 是 ， 楼 下 要 有 一 个 吸 烟 的 地方 ， 便于 大家 使用 。 所以 你 不必 担心 ， 这 有 什么 好 担心 的 ？ ”\n\n可是 ， 冬天 那么 冷 ， 每 次 都 下 楼 ， 大卫 受不了 。 他 想 了 很 久 ， 给 自己 定 了 一 个 目标 ： 停止 吸 烟 。 他 把 烟 都 送 给 了 别人 ， 说 ： “ 我 再 也 不 吸 烟 了 ！ 我 将要 做 一 个 新 的 人 ！ ”\n\n一 个 月 以后 ， 他 已经 不 吸 烟 了 。 他 说 ： “ 原来 ， 一 个 规定 能 改变 一 个 人 。 ” 他 姐姐 笑 了 ： “ 改变 你 的 不 是 规定 ， 是 冬天 。 ”",
+  "translationEn": "A notice is hanging by the door of my building:\n\n\"From the first of next month, the university will ban smoking inside the building. The building management office is responsible for this rule. Please join us in making the university cleaner. Please close the door when you leave.\"\n\nDavid often comes round to my place, and he smokes. He read the notice and said: \"That's far too strict! I'll have to go downstairs every time I want a cigarette. What a nuisance.\"\n\nDavid's sister is a lawyer. She said: \"The rule is in line with the law. In Britain the law bans smoking in public places. It's British law, not something the university made up. Smoking is bad for you, and it bothers other people.\"\n\nDavid asked: \"Can you prove it?\" His sister said: \"Of course. It's an official law and the standards are written out clearly. One of the university's rules is that there has to be a smoking area downstairs for people to use. So you needn't worry. What is there to worry about?\"\n\nBut winter is so cold that going downstairs every time was too much for David. After a long think he set himself a goal: stop smoking. He gave all his cigarettes away and said: \"I'm never smoking again! I'm going to be a new man!\"\n\nA month later he really had stopped. \"Who knew a rule could change a person?\" he said. His sister laughed: \"It wasn't the rule that changed you. It was the winter.\" ",
+  "newLemmas": [
+    "自",
+    "将",
+    "禁止",
+    "吸",
+    "烟",
+    "规定",
+    "由",
+    "与",
+    "严格",
+    "不便",
+    "律师",
+    "符合",
+    "法律",
+    "公共",
+    "法",
+    "证明",
+    "正式",
+    "标准",
+    "之",
+    "便于",
+    "不必",
+    "目标",
+    "停止",
+    "将要"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "自 下 个 月 一 号 起",
+      "gloss": "from the first of next month"
+    },
+    {
+      "s": "与 我们 一起",
+      "gloss": "join us, together with us"
+    },
+    {
+      "s": "规定 之 一",
+      "gloss": "one of the rules"
+    },
+    {
+      "s": "将 门 关 好",
+      "gloss": "close the door"
+    },
+    {
+      "s": "有 什么 好 担心 的",
+      "gloss": "what is there to worry about"
+    },
+    {
+      "s": "再 也 不",
+      "gloss": "never again"
+    },
+    {
+      "s": "想 了 很 久",
+      "gloss": "after a long think"
+    }
+  ]
+}

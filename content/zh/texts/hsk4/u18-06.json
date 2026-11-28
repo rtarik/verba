@@ -1,0 +1,66 @@
+{
+  "id": "hsk4-u18-06-guo-nian",
+  "level": "HSK4",
+  "unit": 18,
+  "order": 6,
+  "title": "回老家过年",
+  "titleEn": "New Year at home",
+  "blurbEn": "Red envelopes, relatives and a toast. Unit 18 put together.",
+  "grammarRefs": [
+    "bujin-shenzhi",
+    "lian-bing"
+  ],
+  "body": "寒假 到 了 ， 我 回 老家 过年 。 我 的 家乡 在 南方 的 一 个 小 城市 。 中国 有 很 多 节假日 ， 过年 是 最 重要 的 一 个 。 每 到 过年 ， 连 在 外地 工作 的 人 都 要 回 家 。 有 的 人 过年 去 外地 度假 ， 可是 我 觉得 ， 假日 最 好 跟 家人 在 一起 。\n\n过年 的 时候 ， 家 里 非常 热闹 ， 很 多 亲戚 都 来 了 。 爷爷 奶奶 给 每 个 孩子 一 个 红包 ， 祝 我们 新年 快乐 。 我 已经 是 大学生 了 ， 可是 奶奶 还是 给 了 我 一 个 红包 。\n\n晚上 ， 一 家 人 一起 聚餐 。 桌子 上 不仅 有 鱼 和 肉 ， 还 有 二十 多 个 菜 。 大人 喝 白酒 ， 孩子 喝 汽水 。 爸爸 说 ： “ 来 ， 干杯 ！ 庆祝 新年 的 到来 ！ ” 大家 还 祝贺 我 考 上 了 大学 。 爷爷 不 喝 酒 ， 他 只 喝 茶 。 他 的 茶叶 是 老家 山 上 的 ， 非常 香 。\n\n过 了 几 天 ， 我 跟 中学 的 同学 聚 了 一 次 。 大家 一 年 没 见 了 ， 聊 了 很 久 。 一 个 同学 邀请 我们 去 他 家 参加 聚会 ， 我们 一直 玩 到 半 夜 。\n\n回 北京 的 时候 ， 妈妈 给 我 带 了 很 多 吃 的 ， 甚至 还 有 去年 的 月饼 。 我 说 ： “ 妈 ， 月饼 不 是 八 月 吃 的 吗 ？ ” 妈妈 说 ： “ 你 不 是 最 喜欢 吃 月饼 吗 ？ ” ",
+  "translationEn": "The winter holidays came, and I went home for New Year. My hometown is a small city in the south. China has lots of public holidays, and New Year is the most important. Every New Year, even people working far away come home. Some go away on holiday over New Year, but I think holidays are best spent with family.\n\nAt New Year the house is full of life, and lots of relatives come. Grandpa and Grandma give every child a red envelope and wish us a happy New Year. I'm a university student now, but Grandma still gave me one.\n\nIn the evening the whole family eats together. On the table there's not just fish and meat but over twenty dishes. The adults drink baijiu, the children fizzy drinks. Dad says: \"Come on, cheers! Here's to the New Year!\" Everyone also congratulated me on getting into university. Grandpa doesn't drink alcohol, only tea. His tea leaves come from the hills near home, and they smell wonderful.\n\nA few days later I got together with my old school friends. We hadn't seen each other for a year and talked for ages. One of them invited us to a party at his place, and we stayed till midnight.\n\nWhen I went back to Beijing, Mum packed lots of food for me, even last year's mooncakes. I said: \"Mum, aren't mooncakes for August?\" Mum said: \"Aren't they your favourite?\"",
+  "newLemmas": [
+    "寒假",
+    "老家",
+    "家乡",
+    "节假日",
+    "度假",
+    "假日",
+    "热闹",
+    "亲戚",
+    "红包",
+    "祝",
+    "聚餐",
+    "白酒",
+    "汽水",
+    "干杯",
+    "庆祝",
+    "到来",
+    "祝贺",
+    "茶叶",
+    "聚",
+    "邀请",
+    "聚会",
+    "月饼",
+    "妈"
+  ],
+  "glosses": {
+    "妈": {
+      "lemma": "妈",
+      "gloss": "Mum",
+      "pos": "noun",
+      "py": "mā"
+    }
+  },
+  "phrases": [
+    {
+      "s": "连 在 外地 工作 的 人 都",
+      "gloss": "even people working far away"
+    },
+    {
+      "s": "不仅 有 鱼 和 肉 ， 还",
+      "gloss": "not just fish and meat but also"
+    },
+    {
+      "s": "考 上",
+      "gloss": "got into (by exam)"
+    },
+    {
+      "s": "甚至 还 有",
+      "gloss": "there were even"
+    }
+  ]
+}

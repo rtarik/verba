@@ -1,0 +1,54 @@
+{
+  "id": "hsk4-u20-01-zhao-huo",
+  "level": "HSK4",
+  "unit": 20,
+  "order": 1,
+  "title": "着火了",
+  "titleEn": "Fire!",
+  "blurbEn": "A restaurant fire, an old man and a roommate who turns out to be a hero. 差点儿 and 竟然.",
+  "grammarRefs": [
+    "nandao-jingran",
+    "chadianr-qianwan"
+  ],
+  "body": "那 天 晚上 ， 我 和 小 王 在 学校 附近 吃 饭 。 忽然 ， 有 人 大 叫 ： “ 着火 了 ！ ” 我们 一 看 ， 旁边 的 饭馆 着火 了 ， 火 很 大 ， 很 多 东西 从 楼 上 落 下来 。\n\n饭馆 里 还 有 很 多 人 ， 大家 都 往 外面 跑 。 有 一 个 老人 走 得 很 慢 ， 被 别人 推 了 一下 ， 差点儿 受伤 。\n\n我 还 没 想 好 怎么办 ， 小 王 就 跑 过去 了 。 他 小时候 学 过 功夫 ， 跑 得 很 快 。 他 把 老人 带 了 出来 。 老人 的 手 破 了 ， 流 了 一点儿 血 。 小 王 给 老人 倒 了 一 杯 水 ， 让 他 坐 下 休息 。\n\n我 给 警察 打 了 电话 。 十 分钟 以后 ， 警察 来 了 。 最终 ， 没有 人 受伤 ， 只 有 老人 的 手 破 了 一点儿 。 警察 说 ： “ 着火 的 时候 ， 不 能 坐 电梯 ， 要 走 楼梯 。 你们 刚才 差点儿 就 有 危险 了 。 ”\n\n当时 ， 我 很 害怕 ， 小 王 却 很 冷静 。 我 非常 吃惊 ： 平时 那么 懒 的 小 王 ， 竟然 这么 厉害 ！ 小 王 说 ： “ 我 小时候 想 当 警察 。 ”\n\n妈妈 在 新闻 上 看 到 了 着火 的 事 ， 马上 给 我 打 电话 ， 可是 我 一直 没 听见 。 她 着急 极 了 。 后来 我 给 她 打 过去 ， 她 说 ： “ 你 没事 吧 ？ ” 这 件 事 让 我 知道 了 ： 人 的 安全 最 重要 。",
+  "translationEn": "That evening Xiao Wang and I were eating near the university. Suddenly someone shouted: \"Fire!\" We looked, and the restaurant next door was on fire. It was a big fire, and lots of things were falling from upstairs.\n\nThere were still lots of people in the restaurant, and everyone was running outside. One old man was walking slowly; someone pushed him, and he was nearly hurt.\n\nBefore I'd worked out what to do, Xiao Wang had run over. He learnt kung fu as a boy, and he's fast. He brought the old man out. The old man's hand was cut and bleeding a little. Xiao Wang poured him a glass of water and sat him down to rest.\n\nI called the police. Ten minutes later they arrived. In the end nobody was hurt, apart from the old man's cut hand. A police officer said: \"When there's a fire, don't take the lift; use the stairs. You were nearly in danger just now.\"\n\nAt the time I was scared, but Xiao Wang was calm. I was amazed: lazy old Xiao Wang, so impressive! Xiao Wang said: \"When I was little I wanted to be a policeman.\"\n\nMum saw the fire on the news and phoned me at once, but I didn't hear it. She was frantic. Later I called her back, and she said: \"Are you all right?\" It taught me: people's safety matters most.",
+  "newLemmas": [
+    "忽然",
+    "着火",
+    "火",
+    "落",
+    "推",
+    "差点儿",
+    "受伤",
+    "功夫",
+    "破",
+    "血",
+    "倒",
+    "警察",
+    "最终",
+    "危险",
+    "当时",
+    "吃惊",
+    "竟然",
+    "当"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "差点儿 受伤",
+      "gloss": "was nearly hurt"
+    },
+    {
+      "s": "倒 了 一 杯 水",
+      "gloss": "poured a glass of water"
+    },
+    {
+      "s": "差点儿 就 有 危险 了",
+      "gloss": "were nearly in danger"
+    },
+    {
+      "s": "竟然 这么 厉害",
+      "gloss": "so impressive (to my surprise)"
+    }
+  ]
+}

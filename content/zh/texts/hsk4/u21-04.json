@@ -1,0 +1,82 @@
+{
+  "id": "hsk4-u21-04-ban-jia",
+  "level": "HSK4",
+  "unit": 21,
+  "order": 4,
+  "title": "小王的新工作",
+  "titleEn": "Xiao Wang’s new job",
+  "blurbEn": "Xiao Wang carries boxes for a removals company and learns from an old master. 叫 and 让 for \"by\".",
+  "grammarRefs": [
+    "rang-shi",
+    "ba-2",
+    "spoken-patterns-hsk4"
+  ],
+  "body": "小 王 也 申请 了 一 个 打工 的 工作 ， 在 一 个 搬家 公司 。 他 说 ： “ 我 学 过 功夫 ， 有 力气 ， 干活儿 没 问题 。 ”\n\n第一 天 ， 公司 让 一 个 老 师傅 带 他 。 师傅 姓 张 ， 五十 多 岁 ， 已经 干 了 二十 年 。 小 王 跟 张 师傅 打招呼 以后 ， 就 开始 干活儿 了 。\n\n可是 搬家 比 他 想 的 辛苦 多 了 。 那 天 他们 要 把 一 家 人 的 东西 从 六 层 搬 到 楼 下 ， 楼 里 没有 电梯 。 小 王 一 次 想 搬 三 个 箱子 ， 结果 一 个 箱子 叫 他 弄 掉 了 ， 里面 的 碗 破 了 两 个 。 他 很 不好意思 ， 跟 客人 解释 ： “ 我 不 是 故意 的 。 ” 客人 接受 了 他 的 道歉 。 张 师傅 笑 着 说 ： “ 还 功夫 呢 ！ ” 回 公司 以后 ， 经理 把 他 说 了 一 顿 。\n\n张 师傅 说 ： “ 干 这个 ， 不 能 只 用 力气 。 你 要 先 想 好 ， 再 搬 。 ” 接着 ， 他 教 小 王 怎么 搬 东西 才 不 会 累 。 张 师傅 说 ： “ 刚 开始 都 有 困难 ， 熟 了 就 好 了 。 ”\n\n晚上 回 房间 ， 小 王 说 ： “ 这 个 工作 真 够 累 的 ！ 我 受不了 了 ， 明天 不 去 了 。 ” 我 说 ： “ 你 平常 不 是 说 ， 男人 不 能 放弃 吗 ？ 你 不 能 过 一 天 是 一 天 啊 。 ” 他 想 了 想 ， 第二 天 还是 去 了 。\n\n一 个 月 以后 ， 小 王 已经 适应 了 这 个 工作 ， 对 搬家 的 日常 工作 也 很 熟悉 了 。 每 次 都 很 顺利 ， 很 少 失败 。 他 说 ： “ 我 失去 了 很 多 睡觉 的 时间 ， 可是 我 瘦 了 五 公斤 ！ ” 张 师傅 说 ： “ 好好 干 ， 你 会 成功 的 。 ”",
+  "translationEn": "Xiao Wang applied for a part-time job too, at a removals company. He said: \"I've done kung fu, I'm strong, I'll have no trouble with the work.\"\n\nOn the first day the company had an old master look after him. Master Zhang is in his fifties and has been doing the job for twenty years. Xiao Wang said hello to him and got to work.\n\nBut moving people was much harder than he'd thought. That day they had to move a family's things from the sixth floor down to the street, and there was no lift. Xiao Wang tried to carry three boxes at once, and one of them got dropped; two bowls inside broke. He was very embarrassed and explained to the customer: \"I didn't do it on purpose.\" The customer accepted his apology. Master Zhang grinned: \"Some kung fu!\" Back at the company, the manager gave him a telling-off.\n\nMaster Zhang said: \"In this job you can't rely on strength alone. Think first, then lift.\" Then he showed Xiao Wang how to carry things without wearing himself out. \"Everyone finds it hard at first,\" he said. \"Once you're used to it you'll be fine.\"\n\nBack in the dorm that evening Xiao Wang said: \"This job is really exhausting! I can't take it. I'm not going tomorrow.\" I said: \"Don't you always say a man never gives up? You can't just take each day as it comes.\" He thought about it and went the next day after all.\n\nA month later Xiao Wang had got used to the job and knew the day-to-day work well. Every move went smoothly, and he hardly ever got anything wrong. He said: \"I've lost a lot of sleep, but I've lost five kilos too!\" Master Zhang said: \"Keep it up and you'll do well.\" ",
+  "newLemmas": [
+    "申请",
+    "力气",
+    "干活儿",
+    "师傅",
+    "打招呼",
+    "辛苦",
+    "解释",
+    "故意",
+    "接受",
+    "接着",
+    "困难",
+    "熟",
+    "受不了",
+    "平常",
+    "放弃",
+    "适应",
+    "日常",
+    "熟悉",
+    "顺利",
+    "失败",
+    "失去",
+    "成功"
+  ],
+  "glosses": {
+    "搬家": {
+      "lemma": "搬家",
+      "gloss": "moving house, removals",
+      "pos": "verb",
+      "py": "bān jiā"
+    }
+  },
+  "phrases": [
+    {
+      "s": "把 一 家 人 的 东西 从 六 层 搬 到 楼 下",
+      "gloss": "move a family’s things from the sixth floor down"
+    },
+    {
+      "s": "叫 他 弄 掉 了",
+      "gloss": "got dropped by him"
+    },
+    {
+      "s": "想 了 想",
+      "gloss": "thought about it"
+    },
+    {
+      "s": "还 功夫 呢",
+      "gloss": "some kung fu (that was)!"
+    },
+    {
+      "s": "把 他 说 了 一 顿",
+      "gloss": "gave him a telling-off"
+    },
+    {
+      "s": "真 够 累 的",
+      "gloss": "really exhausting"
+    },
+    {
+      "s": "过 一 天 是 一 天",
+      "gloss": "take each day as it comes"
+    },
+    {
+      "s": "好好 干",
+      "gloss": "keep it up, work hard"
+    }
+  ]
+}

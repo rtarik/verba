@@ -1,0 +1,48 @@
+{
+  "id": "hsk4-u19-05-xing-ge",
+  "level": "HSK4",
+  "unit": 19,
+  "order": 5,
+  "title": "尽管她很细心",
+  "titleEn": "Careful as she is",
+  "blurbEn": "Strengths, weaknesses and staying calm in a match. 尽管, 然而, 却, 仍然.",
+  "grammarRefs": [
+    "jinguan-que"
+  ],
+  "body": "每 个 人 都 有 优点 ， 也 有 缺点 。\n\n我 的 优点 是 诚实 、 积极 ， 缺点 是 粗心 。 尽管 我 学习 很 努力 ， 考试 的 时候 却 常常 因为 粗心 做 错 题 。 有 一 次 ， 我 仅仅 因为 一 个 小 错误 ， 就 少 了 十 分 。 老师 说 了 很 多 次 ， 我 仍然 是 这样 。\n\n李月 跟 我 很 不 一样 。 她 非常 细心 ， 做 什么 都 很 认真 。 她 排球 打 得 很 厉害 ， 学习 也 很 强 。 我们 班 仅 有 两 个 人 拿 到 了 奖学金 ， 一 个 就 是 她 。 然而 ， 她 也 有 缺点 ： 她 太 着急 了 。 有 一 次 比赛 ， 别 的 队 只 比 我们 多 两 分 ， 她 就 急 得 不 得 了 。 教练 说 ： “ 打 比赛 要 冷静 。 ” 尽管 她 知道 这 个 ， 比赛 的 时候 她 仍 很 着急 。\n\n我 的 弟弟 呢 ？ 他 很 聪明 ， 可是 很 懒 。 尽管 爸爸 常常 说 他 ， 他 仍然 每 天 玩 游戏 。 然而 ， 他 有 一 个 很 大 的 优点 ： 他 很 诚实 。 做 错 了 事 ， 他 从来 都 会 告诉 爸爸 妈妈 。\n\n不过 ， 我 觉得 李月 很 好 。 尽管 她 有 缺点 ， 我 却 觉得 她 是 我 最 好 的 朋友 。 妈妈 说 ： “ 没有 人 只 有 优点 。 知道 自己 的 缺点 ， 才 能 变 得 更 好 。 ” 所以 现在 ， 每 次 考试 以后 ， 我 都 再 看 一 遍 。",
+  "translationEn": "Everyone has strengths and weaknesses.\n\nMy strengths are that I'm honest and positive; my weakness is carelessness. Although I study hard, in exams I often get questions wrong through carelessness. Once I lost ten marks just because of one small mistake. My teacher has told me many times, but I'm still the same.\n\nLi Yue is very different from me. She's very careful and does everything seriously. She's a formidable volleyball player and strong at her studies too. Only two people in our class got scholarships, and she was one of them. However, she has a weakness too: she's too impatient. In one match the other team was only two points ahead of us, and she got terribly anxious. The coach said: \"In a match you have to stay calm.\" Although she knows that, in matches she still gets anxious.\n\nAnd my brother? He's clever but lazy. Although Dad is always on at him, he still plays games every day. However, he has one big strength: he's honest. When he does something wrong, he always tells Mum and Dad.\n\nBut I think Li Yue is great. Although she has her weaknesses, I think she's my best friend. Mum says: \"Nobody has only strengths. Only if you know your weaknesses can you get better.\" So now, after every exam, I check my paper again.",
+  "newLemmas": [
+    "优点",
+    "缺点",
+    "诚实",
+    "积极",
+    "粗心",
+    "尽管",
+    "却",
+    "仅仅",
+    "仍然",
+    "细心",
+    "厉害",
+    "强",
+    "仅",
+    "然而",
+    "冷静",
+    "仍",
+    "不过"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "尽管 我 学习 很 努力 ， 考试 的 时候 却",
+      "gloss": "although I study hard, in exams"
+    },
+    {
+      "s": "急 得 不 得 了",
+      "gloss": "terribly anxious"
+    },
+    {
+      "s": "尽管 她 有 缺点 ， 我 却",
+      "gloss": "although she has her weaknesses, I"
+    }
+  ]
+}

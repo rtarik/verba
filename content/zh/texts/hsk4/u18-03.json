@@ -1,0 +1,58 @@
+{
+  "id": "hsk4-u18-03-xiao-shuo",
+  "level": "HSK4",
+  "unit": 18,
+  "order": 3,
+  "title": "连吃饭的时候都在看",
+  "titleEn": "Reading even at mealtimes",
+  "blurbEn": "A favourite novelist comes to the university. 连…都 and 并不.",
+  "grammarRefs": [
+    "lian-bing"
+  ],
+  "body": "我 很 喜欢 看 小说 。 我 最 喜欢 的 作家 是 一 个 年轻 的 女 作家 。 她 的 小说 都 不 长 ， 可是 内容 很 有趣 ， 我 连 吃 饭 的 时候 都 在 看 。\n\n她 的 第一 本 小说 是 十 年 以前 写 的 。 那 时候 ， 她 还 是 一 个 大学生 ， 连 一 篇 文章 也 没 在 杂志 上 发 过 。 现在 ， 她 的 书 有 很 多 读者 ， 并且 外国 读者 也 越来越 多 。 她 的 文章 常常 很 好笑 ， 像 一 个 笑话 。 可是 她 说 ： “ 我 写 的 东西 并 不 好笑 。 它们 讲 的 都 是 我们 的 生活 。 ”\n\n上 个 月 ， 她 来 了 我们 学校 。 那 天 ， 学校 的 大厅 内 有 三百 多 个 读者 ， 连 校长 都 来 了 。 她 很 爱 开玩笑 ， 常常 让 大家 笑 起来 。 有 一 个 学生 问 ： “ 做 作者 是 不 是 很 无聊 ？ ” 她 说 ： “ 并 不 无聊 ， 可是 也 并 不 容易 。 有 时候 ， 我 一 天 连 一 个 字 都 写 不 出来 。 ”\n\n她 给 我 的 印象 很 好 ： 她 并 不 像 一 个 名人 ， 她 很 像 我们 的 朋友 。 她 还 说 ： “ 文字 能 让 两 个 不 认识 的 人 成为 朋友 。 ” 回 到 房间 ， 我 决定 ： 我 也 要 写 文章 ， 并且 每 天 都 写 。 现在 ， 我 已经 写 了 三 篇 了 ！",
+  "translationEn": "I love reading novels. My favourite writer is a young woman. Her novels are all short, but their content is so interesting that I read them even at mealtimes.\n\nShe wrote her first novel ten years ago. At the time she was still a student and hadn't had a single article in a magazine. Now her books have lots of readers, and more and more of them abroad. Her writing is often funny, like a joke. But she says: \"What I write isn't actually funny. It's all about our lives.\"\n\nLast month she came to our university. That day there were over three hundred readers in the hall; even the head of the university came. She loves to joke and often made everyone laugh. One student asked: \"Is being an author boring?\" She said: \"Not at all. But it isn't easy either. Some days I can't even write a single character.\"\n\nShe made a very good impression on me: she wasn't like a celebrity at all, more like one of our friends. She also said: \"Writing can turn two strangers into friends.\" Back in my room I decided: I'm going to write too, and every day. I've already written three pieces!",
+  "newLemmas": [
+    "小说",
+    "作家",
+    "内容",
+    "有趣",
+    "连",
+    "篇",
+    "文章",
+    "杂志",
+    "读者",
+    "并且",
+    "好笑",
+    "笑话",
+    "并",
+    "内",
+    "开玩笑",
+    "作者",
+    "无聊",
+    "印象",
+    "文字"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "连 吃 饭 的 时候 都 在 看",
+      "gloss": "read even at mealtimes"
+    },
+    {
+      "s": "连 一 篇 文章 也 没",
+      "gloss": "not even a single article"
+    },
+    {
+      "s": "并 不 好笑",
+      "gloss": "isn’t actually funny"
+    },
+    {
+      "s": "连 校长 都 来 了",
+      "gloss": "even the head came"
+    },
+    {
+      "s": "连 一 个 字 都 写 不 出来",
+      "gloss": "can’t even write a single character"
+    }
+  ]
+}

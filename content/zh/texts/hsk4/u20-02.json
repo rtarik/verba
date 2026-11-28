@@ -1,0 +1,57 @@
+{
+  "id": "hsk4-u20-02-ti-jian",
+  "level": "HSK4",
+  "unit": 20,
+  "order": 2,
+  "title": "体检",
+  "titleEn": "The health check",
+  "blurbEn": "Height, weight, a hungry roommate and a doctor’s warning.",
+  "grammarRefs": [
+    "nandao-jingran"
+  ],
+  "body": "开学 的 时候 ， 学校 要求 每 个 学生 都 去 体检 。 体检 以前 不 能 吃 早饭 ， 小 王 一直 说 ： “ 我 饿 死 了 ！ ”\n\n体检 的 地方 人 很 多 。 先 检查 身高 和 体重 ， 然后 看 眼睛 、 耳朵 和 鼻子 。 大夫 让 我 躺 在 床 上 ， 看 了 看 我 的 肚子 ， 又 让 我 抬 手 、 抬头 。 他 还 看 了 看 我 的 皮肤 ， 问 我 ： “ 你 是 不 是 常常 不 睡觉 ？ ” 我 点头 说 ： “ 期末 的 时候 是 。 ”\n\n最后 ， 大夫 说 ： “ 你 的 身体 很 正常 ， 不过 你 太 瘦 了 ， 要 多 吃 一点儿 。 ”\n\n小 王 的 问题 比较 严重 ： 他 的 体重 太 高 了 。 大夫 吃惊 地 说 ： “ 你 每 天 健身 ， 体重 竟然 还 这么 高 ？ ” 小 王 说 ： “ 我 运动 很 多 ， 可是 我 也 吃 得 很 多 。 ” 大夫 说 ： “ 健身 的 时候 ， 动作 要 对 ， 吃 的 也 要 对 。 目前 你 的 问题 不 大 ， 可是 要是 不 注意 ， 以后 会 很 严重 。 生命 只 有 一 次 ， 身体 是 最 重要 的 。 ”\n\n小 王 很 认真 地 点头 。 可是 一 出 门 ， 他 就 说 ： “ 我 饿 死 了 ！ ” 他 身 上 带 着 很 多 零食 ， 一 吃 就 停 不 下来 。 吃 完 了 ， 他 又 去 买 了 一 个 冰激凌 。 我 说 ： “ 你 刚才 不 是 答应 大夫 了 吗 ？ ” 他 说 ： “ 从 明天 开始 ！ ”\n\n晚上 ， 我们 去 操场 跑 了 三 公里 。 跑 完 以后 ， 小 王 全身 都 很 累 ， 可是 他 说 ： “ 真 舒服 ！ ” ",
+  "translationEn": "At the start of term the university requires every student to have a health check. You can't eat breakfast before it, and Xiao Wang kept saying: \"I'm starving!\"\n\nThere were lots of people at the health check. First they check your height and weight, then your eyes, ears and nose. The doctor had me lie on the bed, looked at my stomach, then had me raise my arms and lift my head. He also looked at my skin and asked: \"Do you often go without sleep?\" I nodded: \"At the end of term, yes.\"\n\nIn the end the doctor said: \"You're perfectly healthy, but you're too thin. You need to eat a bit more.\"\n\nXiao Wang's problem was more serious: his weight was too high. The doctor was surprised: \"You work out every day, and your weight is still this high?\" Xiao Wang said: \"I exercise a lot, but I eat a lot too.\" The doctor said: \"When you work out, your movements have to be right, and so does what you eat. At the moment it's not a big problem, but if you're not careful it'll get serious later. You only have one life, and your health matters most.\"\n\nXiao Wang nodded very seriously. But as soon as we were out of the door he said: \"I'm starving!\" He had lots of snacks on him, and once he started eating he couldn't stop. Then he went and bought an ice cream. I said: \"Didn't you just promise the doctor?\" He said: \"From tomorrow!\"\n\nIn the evening we ran three kilometres on the sports ground. Afterwards Xiao Wang ached all over, but he said: \"That feels great!\"",
+  "newLemmas": [
+    "体检",
+    "死",
+    "鼻子",
+    "躺",
+    "肚子",
+    "抬",
+    "抬头",
+    "皮肤",
+    "点头",
+    "正常",
+    "严重",
+    "动作",
+    "目前",
+    "生命",
+    "身",
+    "停",
+    "全身"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "饿 死 了",
+      "gloss": "starving",
+      "at": 22
+    },
+    {
+      "s": "抬 手",
+      "gloss": "raise (your) arms"
+    },
+    {
+      "s": "竟然 还 这么 高",
+      "gloss": "still this high (to my surprise)"
+    },
+    {
+      "s": "身 上 带 着",
+      "gloss": "had on him"
+    },
+    {
+      "s": "停 不 下来",
+      "gloss": "couldn’t stop"
+    }
+  ]
+}

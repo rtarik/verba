@@ -1,0 +1,64 @@
+{
+  "id": "hsk4-u20-06-mai-dong-xi",
+  "level": "HSK4",
+  "unit": 20,
+  "order": 6,
+  "title": "难道是假的？",
+  "titleEn": "Surely it’s not fake?",
+  "blurbEn": "Haggling at the market, a coat in the sales, and Mum paying by phone. Unit 20 put together.",
+  "grammarRefs": [
+    "nandao-jingran",
+    "chadianr-qianwan"
+  ],
+  "body": "周末 ， 我 陪 妈妈 去 市场 买 东西 。 市场 里 的 东西 很 多 ， 价格 也 比 商场 便宜 。 妈妈 先 买 了 两 斤 葡萄 。 她 问 ： “ 葡萄 多少 钱 一 斤 ？ ” 卖 葡萄 的 人 说 ： “ 十 块 。 ” 妈妈 说 ： “ 太 贵 了 ！ 难道 你 的 葡萄 特别 好吃 吗 ？ ” 最后 ， 八 块 一 斤 。 妈妈 很 得意 。\n\n然后 我们 去 了 一 个 商店 。 那 天 很 多 商品 都 打折 ， 店 里 满 是 顾客 。 有 一 件 大衣 降价 了 ： 原来 两千 块 ， 现在 只 要 八百 。 妈妈 说 ： “ 价钱 怎么 这么 低 ？ 难道 是 假 的 吗 ？ ” 卖 衣服 的 人 说 ： “ 这 是 有名 的 牌子 ， 肯定 不 是 假 货 。 我们 不 卖 低价 的 东西 ， 质量 都 很 好 。 ” 他 给 妈妈 量 了 一下 ， 大小 正 合适 。\n\n付 钱 的 时候 ， 妈妈 用 手机 支付 。 我 说 ： “ 妈 ， 你 竟然 会 用 手机 支付 了 ！ ” 妈妈 说 ： “ 难道 我 不 会 吗 ？ 我 又 不 老 ！ ”\n\n可是 回 到 家 ， 妈妈 发现 大衣 有 一 个 地方 破 了 。 店 门口 有 一 个 牌 ， 上面 写 着 ： “ 打折 的 东西 不 能 换 。 ” 妈妈 很 不满 ： “ 以后 千万 别 在 打折 的 时候 买 衣服 ！ ” 爸爸 说 ： “ 高价 的 东西 不 一定 质量 好 ， 低价 的 东西 也 不 一定 质量 差 。 这 件 大衣 确实 很 好看 ， 破 的 地方 很 小 ， 我 帮 你 弄 一下 。 ” 妈妈 笑 了 ： “ 你 ？ 你 连 窗户 都 修 不 好 ！ ” 爸爸 说 ： “ 那 你们 给 我 买 葡萄酒 了 吗 ？ ” ",
+  "translationEn": "At the weekend I went to the market with Mum. There's lots of everything, and prices are lower than in the shopping centre. First Mum bought two jin of grapes. She asked: \"How much are the grapes a jin?\" The grape seller said: \"Ten yuan.\" Mum said: \"Too expensive! Are your grapes something special, then?\" In the end it was eight a jin. Mum was very pleased with herself.\n\nThen we went to a shop. Lots of things were on sale that day, and the shop was packed with customers. One coat had been reduced: it used to be two thousand, and now it was only eight hundred. Mum said: \"Why is the price so low? Surely it's not fake?\" The shop assistant said: \"It's a famous brand; it's definitely not a fake. We don't sell cheap stuff; it's all good quality.\" He measured her, and it was just the right size.\n\nWhen it was time to pay, Mum paid with her phone. I said: \"Mum, you can pay by phone now!\" Mum said: \"Why shouldn't I? I'm not that old!\"\n\nBut back home, Mum found a small tear in the coat. There had been a sign at the shop door: \"Sale items cannot be exchanged.\" Mum was very unhappy: \"Never buy clothes in a sale again!\" Dad said: \"Expensive things aren't always good quality, and cheap things aren't always bad. This coat really does look good, and the tear is tiny. I'll sort it out for you.\" Mum laughed: \"You? You can't even fix a window!\" Dad said: \"So did you buy me any wine?\"",
+  "newLemmas": [
+    "市场",
+    "价格",
+    "葡萄",
+    "打折",
+    "满",
+    "顾客",
+    "降价",
+    "价钱",
+    "假",
+    "牌子",
+    "货",
+    "低价",
+    "质量",
+    "量",
+    "付",
+    "支付",
+    "牌",
+    "不满",
+    "高价",
+    "葡萄酒"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "难道 你 的 葡萄 特别 好吃 吗",
+      "gloss": "are your grapes something special, then?"
+    },
+    {
+      "s": "难道 是 假 的 吗",
+      "gloss": "surely it’s not fake?"
+    },
+    {
+      "s": "满 是 顾客",
+      "gloss": "packed with customers"
+    },
+    {
+      "s": "难道 我 不 会 吗",
+      "gloss": "why shouldn’t I be able to?"
+    },
+    {
+      "s": "我 又 不 老",
+      "gloss": "I’m not (that) old, after all"
+    },
+    {
+      "s": "千万 别",
+      "gloss": "never, whatever you do"
+    }
+  ]
+}

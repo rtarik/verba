@@ -1,0 +1,65 @@
+{
+  "id": "hsk4-u22-03-zhong-guo-de-bian-hua",
+  "level": "HSK4",
+  "unit": 22,
+  "order": 3,
+  "title": "中国的变化",
+  "titleEn": "How China has changed",
+  "blurbEn": "I give my class a talk about China: more, fewer, faster, cheaper.",
+  "grammarRefs": [
+    "buru-xiangbi"
+  ],
+  "body": "英文 课 上 ， 老师 让 每 个 学生 介绍 一下 自己 的 国家 。 我 介绍 了 中国 社会 这 几 十 年 的 变化 。\n\n我 说 ： 中国 是 一 个 有 五十六 个 民族 的 国家 。 这 几 十 年 ， 中国 的 经济 快速 增长 。 城市 越来越 大 ， 住 在 城市 的 人 增加 了 很 多 ， 住 在 农村 的 人 减少 了 。 许多 普通 人 的 生活 都 有 了 很 大 的 变化 。\n\n以前 ， 有 车 的 人 很 少 。 现在 ， 有 车 的 家庭 已经 很 普遍 了 。 火车 也 越来越 快 ， 速度 加快 了 很 多 。 从 北京 到 我 的 老家 ， 以前 要 坐 一 天 火车 ， 现在 只 要 五 个 小时 。\n\n大家 的 生活 也 更 丰富 、 多样 了 。 很 多 人 放假 的 时候 去 外国 旅游 。 一些 东西 的 价格 也 降 了 ， 拿 手机 来 说 ， 价格 降低 了 很 多 。\n\n当然 ， 也 有 问题 。 有 一 部分 城市 的 空气 不 好 。 这 几 年 ， 国家 加强 了 环境 保护 ， 情况 好 多 了 ， 空气 污染 下降 了 。\n\n现在 ， 来 中国 的 外国 人 也 越来越 多 。 我们 大学 每 年 都 有 三百 来 个 国际 学生 。 跟 以前 比 ， 中国 跟 世界 的 关系 更 近 了 。\n\n我 说 完 以后 ， 老师 说 ： “ 谢谢 你 ， 你 介绍 得 很 详细 。 ” 一 个 同学 说 ： “ 我 以后 一定 要 去 中国 看看 ！ ”",
+  "translationEn": "In English class the teacher had each student talk about their own country. I talked about how Chinese society has changed over the last few decades.\n\nI said: China is a country of fifty-six ethnic groups. Over the last few decades its economy has grown fast. Cities keep getting bigger; far more people live in cities, and fewer live in the countryside. The lives of many ordinary people have changed enormously.\n\nPeople with cars used to be rare. Now families with cars are common. Trains keep getting faster too. From Beijing to my home town used to be a day on the train; now it's five hours.\n\nPeople's lives are richer and more varied, too. Lots of people go abroad on holiday. Some things have got cheaper: take phones: they cost far less than they did.\n\nOf course there are problems. The air in some cities is bad. In recent years the country has stepped up environmental protection, things have got much better, and air pollution has come down.\n\nMore and more foreigners come to China now. Our university has three hundred or so international students every year. Compared with the past, China is much closer to the rest of the world.\n\nWhen I'd finished, the teacher said: \"Thank you, that was very thorough.\" A classmate said: \"I'm definitely going to visit China one day!\" ",
+  "newLemmas": [
+    "社会",
+    "民族",
+    "经济",
+    "快速",
+    "增长",
+    "增加",
+    "减少",
+    "许多",
+    "普通",
+    "普遍",
+    "速度",
+    "加快",
+    "丰富",
+    "多样",
+    "降",
+    "降低",
+    "部分",
+    "加强",
+    "情况",
+    "下降",
+    "国际"
+  ],
+  "glosses": {},
+  "phrases": [
+    {
+      "s": "这 几 十 年",
+      "gloss": "over the last few decades",
+      "at": 18
+    },
+    {
+      "s": "有 了 很 大 的 变化",
+      "gloss": "changed enormously"
+    },
+    {
+      "s": "好 多 了",
+      "gloss": "much better"
+    },
+    {
+      "s": "跟 以前 比",
+      "gloss": "compared with the past"
+    },
+    {
+      "s": "拿 手机 来 说",
+      "gloss": "take phones, for example"
+    },
+    {
+      "s": "三百 来 个",
+      "gloss": "three hundred or so"
+    }
+  ]
+}
